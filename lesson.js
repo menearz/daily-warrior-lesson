@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-11-27",
-    "title": "Never Give In",
+    "date": "2026-11-28",
+    "title": "A Very Present Help",
     "image": "./images/2026-09-04.jpg",
     "imageAlt": "Warrior Daily lesson artwork",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Winston Churchill, speech to the boys of Harrow School, 29 October 1941 (International Churchill Society)",
-    "sourceUrl": "https://winstonchurchill.org/resources/speeches/1941-1945-war-leader/never-give-in/",
-    "quote": "Never give in, never, never, never, never, in nothing, great or small, large or petty, never give in except to convictions of honour and good sense.",
-    "lesson": "Churchill spoke these words to schoolboys at Harrow in October 1941, while Britain was still in the middle of the war. The line is famous for the repeated never, but the last part matters just as much. He did not say to hold on to every plan out of pride. He said to yield only to honour and good sense. Stubbornness for its own sake is not strength. Staying with a hard, worthy task after it stops being easy is.",
-    "today": "Pick one hard task you were ready to drop. Ask whether honour or good sense says to stop. If not, work on it for 20 more minutes today.",
+    "source": "Psalm 46:1–2 (King James Version)",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/10",
+    "quote": "God is our refuge and strength, a very present help in trouble. Therefore will not we fear, though the earth be removed, and though the mountains be carried into the midst of the sea;",
+    "lesson": "This psalm pictures the worst case: the earth gives way and the mountains fall into the sea. The writer does not pretend it is not scary. He says that even then, help is close, not far off. Notice the word present. It means help that is here now, in the middle of the trouble. Steady people are not the ones who never face hard days. They are the ones who know where their strength comes from before the hard day arrives.",
+    "today": "Name the one thing that feels like it is shaking under you today. Say out loud what you will lean on, then take the next small step anyway.",
     "lanes": [
-      "warrior",
-      "builder"
+      "faith",
+      "warrior"
     ],
-    "title_es": "Nunca te rindas",
-    "source_es": "Winston Churchill, discurso a los alumnos de Harrow School, 29 de octubre de 1941 (International Churchill Society; traducción fiel al español del original en inglés)",
-    "quote_es": "Nunca te rindas, nunca, nunca, nunca, nunca, en nada, grande o pequeño, importante o trivial, nunca te rindas, salvo ante las convicciones del honor y el buen juicio.",
-    "lesson_es": "Churchill dijo estas palabras a los alumnos de Harrow en octubre de 1941, cuando Gran Bretaña seguía en plena guerra. La frase es famosa por el nunca repetido, pero la última parte importa igual. No dijo que hubiera que aferrarse a cada plan por orgullo. Dijo que solo se cede ante el honor y el buen juicio. La terquedad por sí sola no es fortaleza. Seguir con una tarea difícil y digna cuando deja de ser fácil sí lo es.",
-    "today_es": "Elige una tarea difícil que estabas por dejar. Pregúntate si el honor o el buen juicio dicen que pares. Si no, trabaja en ella 20 minutos más hoy."
+    "title_es": "Una ayuda muy presente",
+    "source_es": "Salmos 46:1–2 (Reina-Valera 1909)",
+    "quote_es": "Dios es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones. Por tanto, no temeremos, aunque la tierra sea removida, y se traspasen los montes al corazón del mar;",
+    "lesson_es": "Este salmo pinta el peor caso: la tierra cede y los montes caen al mar. El autor no finge que no dé miedo. Dice que aun entonces la ayuda está cerca, no lejos. Fíjate en la palabra presente. Es ayuda que está aquí ahora, en medio del problema. Las personas firmes no son las que nunca enfrentan días duros. Son las que saben de dónde viene su fuerza antes de que llegue el día duro.",
+    "today_es": "Nombra lo que sientes que se sacude bajo tus pies hoy. Di en voz alta en qué te vas a apoyar y da el siguiente paso pequeño de todos modos."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};

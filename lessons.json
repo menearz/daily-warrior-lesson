@@ -1,6 +1,27 @@
 {
   "lessons": [
     {
+      "date": "2026-11-28",
+      "title": "A Very Present Help",
+      "image": "./images/2026-09-04.jpg",
+      "imageAlt": "Warrior Daily lesson artwork",
+      "fallback": "./images/2026-09-04.jpg",
+      "source": "Psalm 46:1–2 (King James Version)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/10",
+      "quote": "God is our refuge and strength, a very present help in trouble. Therefore will not we fear, though the earth be removed, and though the mountains be carried into the midst of the sea;",
+      "lesson": "This psalm pictures the worst case: the earth gives way and the mountains fall into the sea. The writer does not pretend it is not scary. He says that even then, help is close, not far off. Notice the word present. It means help that is here now, in the middle of the trouble. Steady people are not the ones who never face hard days. They are the ones who know where their strength comes from before the hard day arrives.",
+      "today": "Name the one thing that feels like it is shaking under you today. Say out loud what you will lean on, then take the next small step anyway.",
+      "lanes": [
+        "faith",
+        "warrior"
+      ],
+      "title_es": "Una ayuda muy presente",
+      "source_es": "Salmos 46:1–2 (Reina-Valera 1909)",
+      "quote_es": "Dios es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones. Por tanto, no temeremos, aunque la tierra sea removida, y se traspasen los montes al corazón del mar;",
+      "lesson_es": "Este salmo pinta el peor caso: la tierra cede y los montes caen al mar. El autor no finge que no dé miedo. Dice que aun entonces la ayuda está cerca, no lejos. Fíjate en la palabra presente. Es ayuda que está aquí ahora, en medio del problema. Las personas firmes no son las que nunca enfrentan días duros. Son las que saben de dónde viene su fuerza antes de que llegue el día duro.",
+      "today_es": "Nombra lo que sientes que se sacude bajo tus pies hoy. Di en voz alta en qué te vas a apoyar y da el siguiente paso pequeño de todos modos."
+    },
+    {
       "date": "2026-11-27",
       "title": "Never Give In",
       "image": "./images/2026-09-04.jpg",
