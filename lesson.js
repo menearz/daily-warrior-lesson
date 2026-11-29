@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-11-28",
-    "title": "A Very Present Help",
-    "image": "./images/2026-09-04.jpg",
-    "imageAlt": "Warrior Daily lesson artwork",
+    "date": "2026-11-29",
+    "title": "We Band of Brothers",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Henry_V_1600_Q_titlepage.JPG",
+    "imageAlt": "Title page of the 1600 quarto of Shakespeare's Henry V",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Psalm 46:1–2 (King James Version)",
-    "sourceUrl": "https://www.gutenberg.org/ebooks/10",
-    "quote": "God is our refuge and strength, a very present help in trouble. Therefore will not we fear, though the earth be removed, and though the mountains be carried into the midst of the sea;",
-    "lesson": "This psalm pictures the worst case: the earth gives way and the mountains fall into the sea. The writer does not pretend it is not scary. He says that even then, help is close, not far off. Notice the word present. It means help that is here now, in the middle of the trouble. Steady people are not the ones who never face hard days. They are the ones who know where their strength comes from before the hard day arrives.",
-    "today": "Name the one thing that feels like it is shaking under you today. Say out loud what you will lean on, then take the next small step anyway.",
+    "source": "William Shakespeare, Henry V, Act 4, Scene 3 (c. 1599), King Henry's speech before Agincourt",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Henry_V_(play)",
+    "quote": "We few, we happy few, we band of brothers; For he to-day that sheds his blood with me Shall be my brother; be he ne'er so vile, This day shall gentle his condition.",
+    "lesson": "Shakespeare puts these words in the mouth of Henry V on the morning of Agincourt, 25 October 1415. His tired army was badly outnumbered, and a soldier had just wished for more men. Henry says he wants fewer. He turns a weak position into a shared bond. Anyone who stands with him today is his brother, whatever his rank. Small teams that trust each other often beat larger ones that do not.",
+    "today": "Name the one or two people who will stand with you in today's hard work. Tell them plainly that you are glad to have them.",
     "lanes": [
-      "faith",
-      "warrior"
+      "warrior",
+      "builder"
     ],
-    "title_es": "Una ayuda muy presente",
-    "source_es": "Salmos 46:1–2 (Reina-Valera 1909)",
-    "quote_es": "Dios es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones. Por tanto, no temeremos, aunque la tierra sea removida, y se traspasen los montes al corazón del mar;",
-    "lesson_es": "Este salmo pinta el peor caso: la tierra cede y los montes caen al mar. El autor no finge que no dé miedo. Dice que aun entonces la ayuda está cerca, no lejos. Fíjate en la palabra presente. Es ayuda que está aquí ahora, en medio del problema. Las personas firmes no son las que nunca enfrentan días duros. Son las que saben de dónde viene su fuerza antes de que llegue el día duro.",
-    "today_es": "Nombra lo que sientes que se sacude bajo tus pies hoy. Di en voz alta en qué te vas a apoyar y da el siguiente paso pequeño de todos modos."
+    "title_es": "Nosotros, banda de hermanos",
+    "source_es": "William Shakespeare, Enrique V, acto 4, escena 3 (h. 1599), discurso del rey Enrique antes de Agincourt (traducción fiel al español de la versión inglesa)",
+    "quote_es": "Nosotros pocos, nosotros felices pocos, nosotros banda de hermanos; pues quien hoy derrame su sangre conmigo será mi hermano; por vil que sea, este día elevará su condición.",
+    "lesson_es": "Shakespeare pone estas palabras en boca de Enrique V la mañana de Agincourt, el 25 de octubre de 1415. Su cansado ejército estaba en gran inferioridad numérica, y un soldado acababa de desear más hombres. Enrique dice que quiere menos. Convierte una posición débil en un vínculo compartido. Quien hoy se mantenga a su lado es su hermano, sea cual sea su rango. Los equipos pequeños que confían entre sí a menudo vencen a otros mayores que no confían.",
+    "today_es": "Nombra a las una o dos personas que estarán contigo en el trabajo duro de hoy. Dile con claridad que te alegra contar con ellas."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
