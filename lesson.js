@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-11-29",
-    "title": "We Band of Brothers",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Henry_V_1600_Q_titlepage.JPG",
-    "imageAlt": "Title page of the 1600 quarto of Shakespeare's Henry V",
+    "date": "2026-11-30",
+    "title": "Keep Your Head",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Kipling_If_%28Doubleday_1910%29.jpg",
+    "imageAlt": "Page from the 1910 Doubleday printing of Rudyard Kipling's poem If",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "William Shakespeare, Henry V, Act 4, Scene 3 (c. 1599), King Henry's speech before Agincourt",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Henry_V_(play)",
-    "quote": "We few, we happy few, we band of brothers; For he to-day that sheds his blood with me Shall be my brother; be he ne'er so vile, This day shall gentle his condition.",
-    "lesson": "Shakespeare puts these words in the mouth of Henry V on the morning of Agincourt, 25 October 1415. His tired army was badly outnumbered, and a soldier had just wished for more men. Henry says he wants fewer. He turns a weak position into a shared bond. Anyone who stands with him today is his brother, whatever his rank. Small teams that trust each other often beat larger ones that do not.",
-    "today": "Name the one or two people who will stand with you in today's hard work. Tell them plainly that you are glad to have them.",
+    "source": "Rudyard Kipling, \"If—,\" in Rewards and Fairies (1910), opening lines",
+    "sourceUrl": "https://en.wikipedia.org/wiki/If%E2%80%94",
+    "quote": "If you can keep your head when all about you / Are losing theirs and blaming it on you, / If you can trust yourself when all men doubt you, / But make allowance for their doubting too;",
+    "lesson": "Kipling published this poem in 1910. He wrote it as advice to a young man, and it was said to be inspired by the calm of Leander Starr Jameson, a Scottish doctor and colonial leader. The poem opens with a plain test: stay steady when others panic, and do not give in to their doubt. He also asks you to be fair to the doubters. Calm is a skill, and it gives everyone around you something solid to lean on.",
+    "today": "When the room gets tense today, slow your breathing and speak last. Then state the facts and the next step in a calm voice.",
     "lanes": [
       "warrior",
       "builder"
     ],
-    "title_es": "Nosotros, banda de hermanos",
-    "source_es": "William Shakespeare, Enrique V, acto 4, escena 3 (h. 1599), discurso del rey Enrique antes de Agincourt (traducción fiel al español de la versión inglesa)",
-    "quote_es": "Nosotros pocos, nosotros felices pocos, nosotros banda de hermanos; pues quien hoy derrame su sangre conmigo será mi hermano; por vil que sea, este día elevará su condición.",
-    "lesson_es": "Shakespeare pone estas palabras en boca de Enrique V la mañana de Agincourt, el 25 de octubre de 1415. Su cansado ejército estaba en gran inferioridad numérica, y un soldado acababa de desear más hombres. Enrique dice que quiere menos. Convierte una posición débil en un vínculo compartido. Quien hoy se mantenga a su lado es su hermano, sea cual sea su rango. Los equipos pequeños que confían entre sí a menudo vencen a otros mayores que no confían.",
-    "today_es": "Nombra a las una o dos personas que estarán contigo en el trabajo duro de hoy. Dile con claridad que te alegra contar con ellas."
+    "title_es": "Conserva la calma",
+    "source_es": "Rudyard Kipling, \"Si—,\" en Rewards and Fairies (1910), versos iniciales (traducción fiel al español de la versión inglesa)",
+    "quote_es": "Si puedes mantener la cabeza cuando a tu alrededor / la pierden todos y te culpan a ti, / si puedes confiar en ti mismo cuando todos dudan de ti, / pero también tomas en cuenta sus dudas;",
+    "lesson_es": "Kipling publicó este poema en 1910. Lo escribió como consejo para un joven, y se dice que lo inspiró la calma de Leander Starr Jameson, un médico escocés y jefe colonial. El poema abre con una prueba sencilla: mantente firme cuando otros se alarman y no cedas a su duda. También te pide ser justo con quienes dudan. La calma es una destreza, y da a quienes te rodean algo sólido en qué apoyarse.",
+    "today_es": "Cuando el ambiente se tense hoy, respira despacio y habla al final. Luego expón los hechos y el siguiente paso con voz tranquila."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
