@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-11-30",
-    "title": "Keep Your Head",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Kipling_If_%28Doubleday_1910%29.jpg",
-    "imageAlt": "Page from the 1910 Doubleday printing of Rudyard Kipling's poem If",
+    "date": "2026-12-01",
+    "title": "Keep It All the Year",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Charles_Dickens-A_Christmas_Carol-Cloth-First_Edition_1843.jpg",
+    "imageAlt": "Cloth cover of the first edition of Charles Dickens's A Christmas Carol, 1843",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Rudyard Kipling, \"If—,\" in Rewards and Fairies (1910), opening lines",
-    "sourceUrl": "https://en.wikipedia.org/wiki/If%E2%80%94",
-    "quote": "If you can keep your head when all about you / Are losing theirs and blaming it on you, / If you can trust yourself when all men doubt you, / But make allowance for their doubting too;",
-    "lesson": "Kipling published this poem in 1910. He wrote it as advice to a young man, and it was said to be inspired by the calm of Leander Starr Jameson, a Scottish doctor and colonial leader. The poem opens with a plain test: stay steady when others panic, and do not give in to their doubt. He also asks you to be fair to the doubters. Calm is a skill, and it gives everyone around you something solid to lean on.",
-    "today": "When the room gets tense today, slow your breathing and speak last. Then state the facts and the next step in a calm voice.",
+    "source": "Charles Dickens, A Christmas Carol (1843), Stave Four, Scrooge's vow to the Ghost of Christmas Yet to Come",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/46",
+    "quote": "I will honour Christmas in my heart, and try to keep it all the year. I will live in the Past, the Present, and the Future. The Spirits of all Three shall strive within me. I will not shut out the lessons that they teach.",
+    "lesson": "Dickens published A Christmas Carol in December 1843. In this scene Scrooge has just read his own name on a neglected grave, and he makes a promise. He does not promise to feel bad. He promises to change how he lives, every day, and to keep the lessons of the past, the present and the future in front of him. A hard lesson only pays off if you act on it after the fear fades. Changing your course is a decision you repeat daily.",
+    "today": "Pick one hard lesson from this year and name it. Then choose one habit you will keep every day this month because of it.",
     "lanes": [
       "warrior",
       "builder"
     ],
-    "title_es": "Conserva la calma",
-    "source_es": "Rudyard Kipling, \"Si—,\" en Rewards and Fairies (1910), versos iniciales (traducción fiel al español de la versión inglesa)",
-    "quote_es": "Si puedes mantener la cabeza cuando a tu alrededor / la pierden todos y te culpan a ti, / si puedes confiar en ti mismo cuando todos dudan de ti, / pero también tomas en cuenta sus dudas;",
-    "lesson_es": "Kipling publicó este poema en 1910. Lo escribió como consejo para un joven, y se dice que lo inspiró la calma de Leander Starr Jameson, un médico escocés y jefe colonial. El poema abre con una prueba sencilla: mantente firme cuando otros se alarman y no cedas a su duda. También te pide ser justo con quienes dudan. La calma es una destreza, y da a quienes te rodean algo sólido en qué apoyarse.",
-    "today_es": "Cuando el ambiente se tense hoy, respira despacio y habla al final. Luego expón los hechos y el siguiente paso con voz tranquila."
+    "title_es": "Consérvalo todo el año",
+    "source_es": "Charles Dickens, Cuento de Navidad (1843), cuarta estrofa, la promesa de Scrooge al Espíritu de las Navidades Futuras (traducción fiel al español de la versión inglesa)",
+    "quote_es": "Honraré la Navidad en mi corazón y trataré de conservarla todo el año. Viviré en el Pasado, el Presente y el Futuro. Los Espíritus de los Tres lucharán dentro de mí. No cerraré la puerta a las lecciones que enseñan.",
+    "lesson_es": "Dickens publicó Cuento de Navidad en diciembre de 1843. En esta escena Scrooge acaba de leer su propio nombre en una tumba abandonada, y hace una promesa. No promete sentirse mal. Promete cambiar su forma de vivir, cada día, y mantener ante sí las lecciones del pasado, el presente y el futuro. Una lección dura solo rinde fruto si actúas cuando el miedo se pasa. Cambiar de rumbo es una decisión que se repite a diario.",
+    "today_es": "Elige una lección dura de este año y ponle nombre. Luego escoge un hábito que mantendrás cada día este mes por esa lección."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
