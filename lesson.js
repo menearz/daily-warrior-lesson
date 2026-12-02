@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-01",
-    "title": "Keep It All the Year",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Charles_Dickens-A_Christmas_Carol-Cloth-First_Edition_1843.jpg",
-    "imageAlt": "Cloth cover of the first edition of Charles Dickens's A Christmas Carol, 1843",
+    "date": "2026-12-02",
+    "title": "Because It Is Hard",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/John_F._Kennedy_speaks_at_Rice_University.jpg",
+    "imageAlt": "President John F. Kennedy speaking at Rice University, Houston, Texas, September 1962",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Charles Dickens, A Christmas Carol (1843), Stave Four, Scrooge's vow to the Ghost of Christmas Yet to Come",
-    "sourceUrl": "https://www.gutenberg.org/ebooks/46",
-    "quote": "I will honour Christmas in my heart, and try to keep it all the year. I will live in the Past, the Present, and the Future. The Spirits of all Three shall strive within me. I will not shut out the lessons that they teach.",
-    "lesson": "Dickens published A Christmas Carol in December 1843. In this scene Scrooge has just read his own name on a neglected grave, and he makes a promise. He does not promise to feel bad. He promises to change how he lives, every day, and to keep the lessons of the past, the present and the future in front of him. A hard lesson only pays off if you act on it after the fear fades. Changing your course is a decision you repeat daily.",
-    "today": "Pick one hard lesson from this year and name it. Then choose one habit you will keep every day this month because of it.",
+    "source": "John F. Kennedy, address at Rice University on the nation's space effort, Houston, Texas, 12 September 1962 (JFK Library)",
+    "sourceUrl": "https://www.jfklibrary.org/learn/about-jfk/historic-speeches/address-at-rice-university-on-the-nations-space-effort",
+    "quote": "We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard, because that goal will serve to organize and measure the best of our energies and skills.",
+    "lesson": "Kennedy spoke these words to a crowd in a Houston stadium in September 1962. America had no rocket that could reach the Moon yet. He did not sell the goal as easy. He said the difficulty was the reason to choose it, because a hard goal gives your work a clear shape and a clear score. People rise to a target they can measure. A goal that is too easy asks nothing of you.",
+    "today": "Pick one hard thing you have been avoiding. Write down how you will know it is done, and do the first hour of it today.",
     "lanes": [
       "warrior",
       "builder"
     ],
-    "title_es": "Consérvalo todo el año",
-    "source_es": "Charles Dickens, Cuento de Navidad (1843), cuarta estrofa, la promesa de Scrooge al Espíritu de las Navidades Futuras (traducción fiel al español de la versión inglesa)",
-    "quote_es": "Honraré la Navidad en mi corazón y trataré de conservarla todo el año. Viviré en el Pasado, el Presente y el Futuro. Los Espíritus de los Tres lucharán dentro de mí. No cerraré la puerta a las lecciones que enseñan.",
-    "lesson_es": "Dickens publicó Cuento de Navidad en diciembre de 1843. En esta escena Scrooge acaba de leer su propio nombre en una tumba abandonada, y hace una promesa. No promete sentirse mal. Promete cambiar su forma de vivir, cada día, y mantener ante sí las lecciones del pasado, el presente y el futuro. Una lección dura solo rinde fruto si actúas cuando el miedo se pasa. Cambiar de rumbo es una decisión que se repite a diario.",
-    "today_es": "Elige una lección dura de este año y ponle nombre. Luego escoge un hábito que mantendrás cada día este mes por esa lección."
+    "title_es": "Porque es difícil",
+    "source_es": "John F. Kennedy, discurso en la Universidad Rice sobre el esfuerzo espacial de la nación, Houston, Texas, 12 de septiembre de 1962 (Biblioteca JFK; traducción fiel al español de la versión inglesa)",
+    "quote_es": "Elegimos ir a la Luna en esta década y hacer las otras cosas, no porque sean fáciles, sino porque son difíciles, porque esa meta servirá para organizar y medir lo mejor de nuestras energías y habilidades.",
+    "lesson_es": "Kennedy pronunció estas palabras ante una multitud en un estadio de Houston en septiembre de 1962. Estados Unidos aún no tenía un cohete capaz de llegar a la Luna. No presentó la meta como fácil. Dijo que la dificultad era la razón para elegirla, porque una meta difícil da forma clara a tu trabajo y una medida clara de éxito. La gente se crece ante un objetivo que puede medir. Una meta demasiado fácil no te exige nada.",
+    "today_es": "Elige una cosa difícil que has estado evitando. Anota cómo sabrás que está hecha y dedica hoy la primera hora a ella."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};

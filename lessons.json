@@ -1,6 +1,27 @@
 {
   "lessons": [
     {
+      "date": "2026-12-02",
+      "title": "Because It Is Hard",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/John_F._Kennedy_speaks_at_Rice_University.jpg",
+      "imageAlt": "President John F. Kennedy speaking at Rice University, Houston, Texas, September 1962",
+      "fallback": "./images/2026-09-04.jpg",
+      "source": "John F. Kennedy, address at Rice University on the nation's space effort, Houston, Texas, 12 September 1962 (JFK Library)",
+      "sourceUrl": "https://www.jfklibrary.org/learn/about-jfk/historic-speeches/address-at-rice-university-on-the-nations-space-effort",
+      "quote": "We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard, because that goal will serve to organize and measure the best of our energies and skills.",
+      "lesson": "Kennedy spoke these words to a crowd in a Houston stadium in September 1962. America had no rocket that could reach the Moon yet. He did not sell the goal as easy. He said the difficulty was the reason to choose it, because a hard goal gives your work a clear shape and a clear score. People rise to a target they can measure. A goal that is too easy asks nothing of you.",
+      "today": "Pick one hard thing you have been avoiding. Write down how you will know it is done, and do the first hour of it today.",
+      "lanes": [
+        "warrior",
+        "builder"
+      ],
+      "title_es": "Porque es difícil",
+      "source_es": "John F. Kennedy, discurso en la Universidad Rice sobre el esfuerzo espacial de la nación, Houston, Texas, 12 de septiembre de 1962 (Biblioteca JFK; traducción fiel al español de la versión inglesa)",
+      "quote_es": "Elegimos ir a la Luna en esta década y hacer las otras cosas, no porque sean fáciles, sino porque son difíciles, porque esa meta servirá para organizar y medir lo mejor de nuestras energías y habilidades.",
+      "lesson_es": "Kennedy pronunció estas palabras ante una multitud en un estadio de Houston en septiembre de 1962. Estados Unidos aún no tenía un cohete capaz de llegar a la Luna. No presentó la meta como fácil. Dijo que la dificultad era la razón para elegirla, porque una meta difícil da forma clara a tu trabajo y una medida clara de éxito. La gente se crece ante un objetivo que puede medir. Una meta demasiado fácil no te exige nada.",
+      "today_es": "Elige una cosa difícil que has estado evitando. Anota cómo sabrás que está hecha y dedica hoy la primera hora a ella."
+    },
+    {
       "date": "2026-12-01",
       "title": "Keep It All the Year",
       "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Charles_Dickens-A_Christmas_Carol-Cloth-First_Edition_1843.jpg",
