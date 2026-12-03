@@ -1,6 +1,27 @@
 {
   "lessons": [
     {
+      "date": "2026-12-03",
+      "title": "Plan Anyway",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Dwight_D._Eisenhower%2C_official_photo_portrait%2C_May_29%2C_1959.jpg",
+      "imageAlt": "Dwight D. Eisenhower, official portrait, 29 May 1959, public domain on Wikimedia Commons",
+      "fallback": "./images/2026-09-04.jpg",
+      "source": "Dwight D. Eisenhower, remarks at the National Defense Executive Reserve Conference, 14 November 1957 (The American Presidency Project)",
+      "sourceUrl": "https://www.presidency.ucsb.edu/documents/remarks-the-national-defense-executive-reserve-conference",
+      "quote": "Plans are worthless, but planning is everything.",
+      "lesson": "Eisenhower led the Allied invasion of Europe, so he knew how plans meet a real fight. He told this to a room of business and government leaders in 1957 and said he had heard the line long ago in the Army. His story was about Leavenworth, where officers studied maps of Alsace-Lorraine and then fought there a few years later. The exact plan never survives an emergency, because an emergency is what you did not expect. But the people who had done the planning knew the ground, the people and the options, so they could think fast. Do the work of planning even when you know the plan will change.",
+      "today": "Pick one thing that could go wrong this week and spend fifteen minutes on it. Write down who you would call, what you would need, and your first move.",
+      "lanes": [
+        "warrior",
+        "builder"
+      ],
+      "title_es": "Planea de todos modos",
+      "source_es": "Dwight D. Eisenhower, palabras en la National Defense Executive Reserve Conference, 14 de noviembre de 1957 (The American Presidency Project) (traducción fiel al español del original en inglés)",
+      "quote_es": "Los planes no valen nada, pero planear lo es todo.",
+      "lesson_es": "Eisenhower dirigió la invasión aliada de Europa, así que sabía cómo chocan los planes con una pelea real. Contó esto en 1957 a un grupo de líderes de empresas y gobierno y dijo que había oído la frase hace mucho en el Ejército. Su historia era sobre Leavenworth, donde los oficiales estudiaban mapas de Alsacia-Lorena y pocos años después combatieron allí. El plan exacto nunca sobrevive a una emergencia, porque una emergencia es lo que no esperabas. Pero quienes habían planeado conocían el terreno, a la gente y las opciones, y podían pensar rápido. Haz el trabajo de planear aunque sepas que el plan va a cambiar.",
+      "today_es": "Elige una cosa que podría salir mal esta semana y dedícale quince minutos. Anota a quién llamarías, qué necesitarías y tu primer paso."
+    },
+    {
       "date": "2026-12-02",
       "title": "Because It Is Hard",
       "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/John_F._Kennedy_speaks_at_Rice_University.jpg",

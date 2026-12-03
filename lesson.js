@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-02",
-    "title": "Because It Is Hard",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/John_F._Kennedy_speaks_at_Rice_University.jpg",
-    "imageAlt": "President John F. Kennedy speaking at Rice University, Houston, Texas, September 1962",
+    "date": "2026-12-03",
+    "title": "Plan Anyway",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Dwight_D._Eisenhower%2C_official_photo_portrait%2C_May_29%2C_1959.jpg",
+    "imageAlt": "Dwight D. Eisenhower, official portrait, 29 May 1959, public domain on Wikimedia Commons",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "John F. Kennedy, address at Rice University on the nation's space effort, Houston, Texas, 12 September 1962 (JFK Library)",
-    "sourceUrl": "https://www.jfklibrary.org/learn/about-jfk/historic-speeches/address-at-rice-university-on-the-nations-space-effort",
-    "quote": "We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard, because that goal will serve to organize and measure the best of our energies and skills.",
-    "lesson": "Kennedy spoke these words to a crowd in a Houston stadium in September 1962. America had no rocket that could reach the Moon yet. He did not sell the goal as easy. He said the difficulty was the reason to choose it, because a hard goal gives your work a clear shape and a clear score. People rise to a target they can measure. A goal that is too easy asks nothing of you.",
-    "today": "Pick one hard thing you have been avoiding. Write down how you will know it is done, and do the first hour of it today.",
+    "source": "Dwight D. Eisenhower, remarks at the National Defense Executive Reserve Conference, 14 November 1957 (The American Presidency Project)",
+    "sourceUrl": "https://www.presidency.ucsb.edu/documents/remarks-the-national-defense-executive-reserve-conference",
+    "quote": "Plans are worthless, but planning is everything.",
+    "lesson": "Eisenhower led the Allied invasion of Europe, so he knew how plans meet a real fight. He told this to a room of business and government leaders in 1957 and said he had heard the line long ago in the Army. His story was about Leavenworth, where officers studied maps of Alsace-Lorraine and then fought there a few years later. The exact plan never survives an emergency, because an emergency is what you did not expect. But the people who had done the planning knew the ground, the people and the options, so they could think fast. Do the work of planning even when you know the plan will change.",
+    "today": "Pick one thing that could go wrong this week and spend fifteen minutes on it. Write down who you would call, what you would need, and your first move.",
     "lanes": [
       "warrior",
       "builder"
     ],
-    "title_es": "Porque es difícil",
-    "source_es": "John F. Kennedy, discurso en la Universidad Rice sobre el esfuerzo espacial de la nación, Houston, Texas, 12 de septiembre de 1962 (Biblioteca JFK; traducción fiel al español de la versión inglesa)",
-    "quote_es": "Elegimos ir a la Luna en esta década y hacer las otras cosas, no porque sean fáciles, sino porque son difíciles, porque esa meta servirá para organizar y medir lo mejor de nuestras energías y habilidades.",
-    "lesson_es": "Kennedy pronunció estas palabras ante una multitud en un estadio de Houston en septiembre de 1962. Estados Unidos aún no tenía un cohete capaz de llegar a la Luna. No presentó la meta como fácil. Dijo que la dificultad era la razón para elegirla, porque una meta difícil da forma clara a tu trabajo y una medida clara de éxito. La gente se crece ante un objetivo que puede medir. Una meta demasiado fácil no te exige nada.",
-    "today_es": "Elige una cosa difícil que has estado evitando. Anota cómo sabrás que está hecha y dedica hoy la primera hora a ella."
+    "title_es": "Planea de todos modos",
+    "source_es": "Dwight D. Eisenhower, palabras en la National Defense Executive Reserve Conference, 14 de noviembre de 1957 (The American Presidency Project) (traducción fiel al español del original en inglés)",
+    "quote_es": "Los planes no valen nada, pero planear lo es todo.",
+    "lesson_es": "Eisenhower dirigió la invasión aliada de Europa, así que sabía cómo chocan los planes con una pelea real. Contó esto en 1957 a un grupo de líderes de empresas y gobierno y dijo que había oído la frase hace mucho en el Ejército. Su historia era sobre Leavenworth, donde los oficiales estudiaban mapas de Alsacia-Lorena y pocos años después combatieron allí. El plan exacto nunca sobrevive a una emergencia, porque una emergencia es lo que no esperabas. Pero quienes habían planeado conocían el terreno, a la gente y las opciones, y podían pensar rápido. Haz el trabajo de planear aunque sepas que el plan va a cambiar.",
+    "today_es": "Elige una cosa que podría salir mal esta semana y dedícale quince minutos. Anota a quién llamarías, qué necesitarías y tu primer paso."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
