@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-03",
-    "title": "Plan Anyway",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Dwight_D._Eisenhower%2C_official_photo_portrait%2C_May_29%2C_1959.jpg",
-    "imageAlt": "Dwight D. Eisenhower, official portrait, 29 May 1959, public domain on Wikimedia Commons",
+    "date": "2026-12-04",
+    "title": "Not All Is Lost",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Paradise_Lost_2.jpg",
+    "imageAlt": "Gustave Doré, 1866 engraving for Milton's Paradise Lost, Book I: Satan rises from the burning lake",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Dwight D. Eisenhower, remarks at the National Defense Executive Reserve Conference, 14 November 1957 (The American Presidency Project)",
-    "sourceUrl": "https://www.presidency.ucsb.edu/documents/remarks-the-national-defense-executive-reserve-conference",
-    "quote": "Plans are worthless, but planning is everything.",
-    "lesson": "Eisenhower led the Allied invasion of Europe, so he knew how plans meet a real fight. He told this to a room of business and government leaders in 1957 and said he had heard the line long ago in the Army. His story was about Leavenworth, where officers studied maps of Alsace-Lorraine and then fought there a few years later. The exact plan never survives an emergency, because an emergency is what you did not expect. But the people who had done the planning knew the ground, the people and the options, so they could think fast. Do the work of planning even when you know the plan will change.",
-    "today": "Pick one thing that could go wrong this week and spend fifteen minutes on it. Write down who you would call, what you would need, and your first move.",
+    "source": "John Milton, Paradise Lost, Book 1, lines 105-109 (1667; Satan speaking to Beelzebub)",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/26",
+    "quote": "What though the field be lost? All is not lost; the unconquerable will, And study of revenge, immortal hate, And courage never to submit or yield: And what is else not to be overcome?",
+    "lesson": "Milton wrote these lines for Satan, just after he has been thrown out of heaven and lies beaten on a lake of fire. Even so, the speech shows how a fighter thinks after a loss. The battle is gone, but his will is not. We should not copy the hate or the revenge, which Milton plainly meant as a warning. What we can copy is the refusal to quit. Milton was blind and had lost his side in politics when he finished the poem. A lost field is not a lost war while your will is still yours.",
+    "today": "Think of one setback you are still treating as final. Name what you still have, then take one small step on it before tonight, with no anger in it.",
     "lanes": [
       "warrior",
-      "builder"
+      "thinker"
     ],
-    "title_es": "Planea de todos modos",
-    "source_es": "Dwight D. Eisenhower, palabras en la National Defense Executive Reserve Conference, 14 de noviembre de 1957 (The American Presidency Project) (traducción fiel al español del original en inglés)",
-    "quote_es": "Los planes no valen nada, pero planear lo es todo.",
-    "lesson_es": "Eisenhower dirigió la invasión aliada de Europa, así que sabía cómo chocan los planes con una pelea real. Contó esto en 1957 a un grupo de líderes de empresas y gobierno y dijo que había oído la frase hace mucho en el Ejército. Su historia era sobre Leavenworth, donde los oficiales estudiaban mapas de Alsacia-Lorena y pocos años después combatieron allí. El plan exacto nunca sobrevive a una emergencia, porque una emergencia es lo que no esperabas. Pero quienes habían planeado conocían el terreno, a la gente y las opciones, y podían pensar rápido. Haz el trabajo de planear aunque sepas que el plan va a cambiar.",
-    "today_es": "Elige una cosa que podría salir mal esta semana y dedícale quince minutos. Anota a quién llamarías, qué necesitarías y tu primer paso."
+    "title_es": "No todo está perdido",
+    "source_es": "John Milton, El paraíso perdido, libro 1, versos 105-109 (1667; habla Satanás a Belcebú; traducción fiel al español de la versión inglesa)",
+    "quote_es": "¿Qué importa que se haya perdido el campo? No todo está perdido; la voluntad invencible, el afán de venganza, el odio inmortal y el valor de no someterse ni rendirse jamás: ¿y qué otra cosa hay que no pueda vencerse?",
+    "lesson_es": "Milton escribió estos versos para Satanás, justo después de ser arrojado del cielo y de yacer derrotado en un lago de fuego. Aun así, el discurso muestra cómo piensa un luchador tras perder. La batalla se ha ido, pero su voluntad no. No debemos copiar el odio ni la venganza, que Milton presentó claramente como una advertencia. Lo que sí podemos copiar es la negativa a rendirse. Milton estaba ciego y había perdido a su bando en la política cuando terminó el poema. Un campo perdido no es una guerra perdida mientras tu voluntad siga siendo tuya.",
+    "today_es": "Piensa en un revés que todavía tratas como definitivo. Nombra lo que aún tienes y da hoy un paso pequeño con ello, sin rabia."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
