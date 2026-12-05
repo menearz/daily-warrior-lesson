@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-04",
-    "title": "Not All Is Lost",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Paradise_Lost_2.jpg",
-    "imageAlt": "Gustave Doré, 1866 engraving for Milton's Paradise Lost, Book I: Satan rises from the burning lake",
+    "date": "2026-12-05",
+    "title": "Dearness Gives Value",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Washington_Crossing_the_Delaware_by_Emanuel_Leutze,_MMA-NYC,_1851.jpg",
+    "imageAlt": "Emanuel Leutze, Washington Crossing the Delaware, 1851 oil painting, public domain",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "John Milton, Paradise Lost, Book 1, lines 105-109 (1667; Satan speaking to Beelzebub)",
-    "sourceUrl": "https://www.gutenberg.org/ebooks/26",
-    "quote": "What though the field be lost? All is not lost; the unconquerable will, And study of revenge, immortal hate, And courage never to submit or yield: And what is else not to be overcome?",
-    "lesson": "Milton wrote these lines for Satan, just after he has been thrown out of heaven and lies beaten on a lake of fire. Even so, the speech shows how a fighter thinks after a loss. The battle is gone, but his will is not. We should not copy the hate or the revenge, which Milton plainly meant as a warning. What we can copy is the refusal to quit. Milton was blind and had lost his side in politics when he finished the poem. A lost field is not a lost war while your will is still yours.",
-    "today": "Think of one setback you are still treating as final. Name what you still have, then take one small step on it before tonight, with no anger in it.",
+    "source": "Thomas Paine, The American Crisis, No. 1, Pennsylvania Journal, 19 December 1776 (Project Gutenberg)",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/3741",
+    "quote": "What we obtain too cheap, we esteem too lightly: it is dearness only that gives every thing its value. Heaven knows how to put a proper price upon its goods.",
+    "lesson": "Paine wrote this in December 1776, when the American army was cold, short of supplies and close to falling apart. His point was plain. Freedom had cost a great deal, and that cost was the reason it was worth keeping. The same is true of small goals. A skill, a body or a business that came easy gets dropped easy. The one you paid for with sweat is the one you will defend. When the work feels expensive, that is the price tag on something worth having.",
+    "today": "Pick the task today that costs you the most effort. Do it first, and tell yourself the effort is what makes it yours.",
     "lanes": [
       "warrior",
       "thinker"
     ],
-    "title_es": "No todo está perdido",
-    "source_es": "John Milton, El paraíso perdido, libro 1, versos 105-109 (1667; habla Satanás a Belcebú; traducción fiel al español de la versión inglesa)",
-    "quote_es": "¿Qué importa que se haya perdido el campo? No todo está perdido; la voluntad invencible, el afán de venganza, el odio inmortal y el valor de no someterse ni rendirse jamás: ¿y qué otra cosa hay que no pueda vencerse?",
-    "lesson_es": "Milton escribió estos versos para Satanás, justo después de ser arrojado del cielo y de yacer derrotado en un lago de fuego. Aun así, el discurso muestra cómo piensa un luchador tras perder. La batalla se ha ido, pero su voluntad no. No debemos copiar el odio ni la venganza, que Milton presentó claramente como una advertencia. Lo que sí podemos copiar es la negativa a rendirse. Milton estaba ciego y había perdido a su bando en la política cuando terminó el poema. Un campo perdido no es una guerra perdida mientras tu voluntad siga siendo tuya.",
-    "today_es": "Piensa en un revés que todavía tratas como definitivo. Nombra lo que aún tienes y da hoy un paso pequeño con ello, sin rabia."
+    "title_es": "Lo caro le da valor",
+    "source_es": "Thomas Paine, La crisis americana, n.º 1, Pennsylvania Journal, 19 de diciembre de 1776 (Project Gutenberg) (traducción fiel al español del original en inglés)",
+    "quote_es": "Lo que obtenemos demasiado barato lo estimamos demasiado poco: solo lo caro le da a cada cosa su valor. El cielo sabe poner un precio justo a sus bienes.",
+    "lesson_es": "Paine escribió esto en diciembre de 1776, cuando el ejército americano tenía frío, pocos suministros y estaba a punto de deshacerse. Su idea era clara. La libertad había costado mucho, y ese costo era la razón por la que valía la pena conservarla. Lo mismo pasa con las metas pequeñas. Una habilidad, un cuerpo o un negocio que llegó fácil se abandona fácil. Lo que pagaste con sudor es lo que defenderás. Cuando el trabajo se siente caro, ese es el precio de algo que vale la pena tener.",
+    "today_es": "Elige hoy la tarea que más esfuerzo te cuesta. Hazla primero y recuerda que el esfuerzo es lo que la hace tuya."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};

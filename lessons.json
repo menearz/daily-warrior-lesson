@@ -1,6 +1,27 @@
 {
   "lessons": [
     {
+      "date": "2026-12-05",
+      "title": "Dearness Gives Value",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Washington_Crossing_the_Delaware_by_Emanuel_Leutze,_MMA-NYC,_1851.jpg",
+      "imageAlt": "Emanuel Leutze, Washington Crossing the Delaware, 1851 oil painting, public domain",
+      "fallback": "./images/2026-09-04.jpg",
+      "source": "Thomas Paine, The American Crisis, No. 1, Pennsylvania Journal, 19 December 1776 (Project Gutenberg)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/3741",
+      "quote": "What we obtain too cheap, we esteem too lightly: it is dearness only that gives every thing its value. Heaven knows how to put a proper price upon its goods.",
+      "lesson": "Paine wrote this in December 1776, when the American army was cold, short of supplies and close to falling apart. His point was plain. Freedom had cost a great deal, and that cost was the reason it was worth keeping. The same is true of small goals. A skill, a body or a business that came easy gets dropped easy. The one you paid for with sweat is the one you will defend. When the work feels expensive, that is the price tag on something worth having.",
+      "today": "Pick the task today that costs you the most effort. Do it first, and tell yourself the effort is what makes it yours.",
+      "lanes": [
+        "warrior",
+        "thinker"
+      ],
+      "title_es": "Lo caro le da valor",
+      "source_es": "Thomas Paine, La crisis americana, n.º 1, Pennsylvania Journal, 19 de diciembre de 1776 (Project Gutenberg) (traducción fiel al español del original en inglés)",
+      "quote_es": "Lo que obtenemos demasiado barato lo estimamos demasiado poco: solo lo caro le da a cada cosa su valor. El cielo sabe poner un precio justo a sus bienes.",
+      "lesson_es": "Paine escribió esto en diciembre de 1776, cuando el ejército americano tenía frío, pocos suministros y estaba a punto de deshacerse. Su idea era clara. La libertad había costado mucho, y ese costo era la razón por la que valía la pena conservarla. Lo mismo pasa con las metas pequeñas. Una habilidad, un cuerpo o un negocio que llegó fácil se abandona fácil. Lo que pagaste con sudor es lo que defenderás. Cuando el trabajo se siente caro, ese es el precio de algo que vale la pena tener.",
+      "today_es": "Elige hoy la tarea que más esfuerzo te cuesta. Hazla primero y recuerda que el esfuerzo es lo que la hace tuya."
+    },
+    {
       "date": "2026-12-04",
       "title": "Not All Is Lost",
       "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Paradise_Lost_2.jpg",
