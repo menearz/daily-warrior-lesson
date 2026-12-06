@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-05",
-    "title": "Dearness Gives Value",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Washington_Crossing_the_Delaware_by_Emanuel_Leutze,_MMA-NYC,_1851.jpg",
-    "imageAlt": "Emanuel Leutze, Washington Crossing the Delaware, 1851 oil painting, public domain",
+    "date": "2026-12-06",
+    "title": "Build Courage Anyway",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MacArthur_Manila.jpg",
+    "imageAlt": "General Douglas MacArthur, wartime photograph, public domain",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Thomas Paine, The American Crisis, No. 1, Pennsylvania Journal, 19 December 1776 (Project Gutenberg)",
-    "sourceUrl": "https://www.gutenberg.org/ebooks/3741",
-    "quote": "What we obtain too cheap, we esteem too lightly: it is dearness only that gives every thing its value. Heaven knows how to put a proper price upon its goods.",
-    "lesson": "Paine wrote this in December 1776, when the American army was cold, short of supplies and close to falling apart. His point was plain. Freedom had cost a great deal, and that cost was the reason it was worth keeping. The same is true of small goals. A skill, a body or a business that came easy gets dropped easy. The one you paid for with sweat is the one you will defend. When the work feels expensive, that is the price tag on something worth having.",
-    "today": "Pick the task today that costs you the most effort. Do it first, and tell yourself the effort is what makes it yours.",
+    "source": "Douglas MacArthur, \"Duty, Honor, Country,\" address accepting the Sylvanus Thayer Award, West Point, 12 May 1962",
+    "sourceUrl": "https://savethewest.com/douglas-macarthurs-speech-to-cadets-at-the-u-s-military-academy-1962/",
+    "quote": "They are your rallying point to build courage when courage seems to fail, to regain faith when there seems to be little cause for faith, to create hope when hope becomes forlorn.",
+    "lesson": "MacArthur gave this speech at West Point in 1962, at 82 years old, to the cadets who would lead the next army. The three words he meant were Duty, Honor, Country. He did not say courage is something you either have or lack. He said you can build it, and that a clear code of conduct is where you start building. When you feel weak, you lean on the code you already chose. Courage follows the habit of doing the right thing anyway.",
+    "today": "Write down your own three words for how you act when it is hard. Read them before the first thing you dread today.",
     "lanes": [
       "warrior",
-      "thinker"
+      "power"
     ],
-    "title_es": "Lo caro le da valor",
-    "source_es": "Thomas Paine, La crisis americana, n.º 1, Pennsylvania Journal, 19 de diciembre de 1776 (Project Gutenberg) (traducción fiel al español del original en inglés)",
-    "quote_es": "Lo que obtenemos demasiado barato lo estimamos demasiado poco: solo lo caro le da a cada cosa su valor. El cielo sabe poner un precio justo a sus bienes.",
-    "lesson_es": "Paine escribió esto en diciembre de 1776, cuando el ejército americano tenía frío, pocos suministros y estaba a punto de deshacerse. Su idea era clara. La libertad había costado mucho, y ese costo era la razón por la que valía la pena conservarla. Lo mismo pasa con las metas pequeñas. Una habilidad, un cuerpo o un negocio que llegó fácil se abandona fácil. Lo que pagaste con sudor es lo que defenderás. Cuando el trabajo se siente caro, ese es el precio de algo que vale la pena tener.",
-    "today_es": "Elige hoy la tarea que más esfuerzo te cuesta. Hazla primero y recuerda que el esfuerzo es lo que la hace tuya."
+    "title_es": "Construye valor igual",
+    "source_es": "Douglas MacArthur, «Deber, Honor, Patria», discurso al recibir el Premio Sylvanus Thayer, West Point, 12 de mayo de 1962 (traducción fiel al español del original en inglés)",
+    "quote_es": "Son vuestro punto de reunión para construir valor cuando el valor parece fallar, para recobrar la fe cuando parece haber poca razón para tener fe, para crear esperanza cuando la esperanza se vuelve desesperada.",
+    "lesson_es": "MacArthur dio este discurso en West Point en 1962, a los 82 años, ante los cadetes que dirigirían el próximo ejército. Las tres palabras a las que se refería eran Deber, Honor, Patria. No dijo que el valor sea algo que se tiene o no se tiene. Dijo que se puede construir, y que un código de conducta claro es donde se empieza a construir. Cuando te sientes débil, te apoyas en el código que ya elegiste. El valor sigue al hábito de hacer lo correcto de todos modos.",
+    "today_es": "Escribe tus propias tres palabras para cómo actúas cuando todo es difícil. Léelas antes de lo primero que temas hoy."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
