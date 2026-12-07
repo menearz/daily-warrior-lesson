@@ -1,6 +1,27 @@
 {
   "lessons": [
     {
+      "date": "2026-12-07",
+      "title": "Fear Is the Real Enemy",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/FDR_in_1933.jpg",
+      "imageAlt": "Franklin D. Roosevelt in 1933, official portrait, public domain",
+      "fallback": "./images/2026-09-04.jpg",
+      "source": "Franklin D. Roosevelt, First Inaugural Address, Washington, D.C., 4 March 1933 (The American Presidency Project)",
+      "sourceUrl": "https://www.presidency.ucsb.edu/documents/inaugural-address-8",
+      "quote": "Let me assert my firm belief that the only thing we have to fear is fear itself: nameless, unreasoning, unjustified terror which paralyzes needed efforts to convert retreat into advance.",
+      "lesson": "Roosevelt spoke these words on the day he took office, with banks closing and about one in four workers jobless. He did not say the danger was fake. He said panic made it worse, because scared people freeze and stop doing the things that could fix the problem. Fear that has no name and no plan is the part that hurts you most. Name the real problem, shrink it to the next step, and move.",
+      "today": "Pick the one thing you are avoiding because it scares you. Write down exactly what you are afraid will happen, then do the first small step before noon.",
+      "lanes": [
+        "warrior",
+        "power"
+      ],
+      "title_es": "El miedo es el verdadero enemigo",
+      "source_es": "Franklin D. Roosevelt, primer discurso inaugural, Washington, D.C., 4 de marzo de 1933 (traducción fiel al español del original en inglés)",
+      "quote_es": "Permitidme afirmar mi firme convicción de que lo único que debemos temer es al miedo mismo: ese terror sin nombre, irracional e injustificado que paraliza los esfuerzos necesarios para convertir la retirada en avance.",
+      "lesson_es": "Roosevelt dijo estas palabras el día que asumió el cargo, con los bancos cerrando y cerca de uno de cada cuatro trabajadores sin empleo. No dijo que el peligro fuera falso. Dijo que el pánico lo empeoraba, porque la gente asustada se paraliza y deja de hacer lo que podría arreglar el problema. El miedo sin nombre y sin plan es lo que más daño hace. Ponle nombre al problema real, redúcelo al siguiente paso y avanza.",
+      "today_es": "Elige lo único que evitas porque te asusta. Escribe exactamente qué temes que pase y da el primer paso pequeño antes del mediodía."
+    },
+    {
       "date": "2026-12-06",
       "title": "Build Courage Anyway",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MacArthur_Manila.jpg",

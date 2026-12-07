@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-06",
-    "title": "Build Courage Anyway",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MacArthur_Manila.jpg",
-    "imageAlt": "General Douglas MacArthur, wartime photograph, public domain",
+    "date": "2026-12-07",
+    "title": "Fear Is the Real Enemy",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/FDR_in_1933.jpg",
+    "imageAlt": "Franklin D. Roosevelt in 1933, official portrait, public domain",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Douglas MacArthur, \"Duty, Honor, Country,\" address accepting the Sylvanus Thayer Award, West Point, 12 May 1962",
-    "sourceUrl": "https://savethewest.com/douglas-macarthurs-speech-to-cadets-at-the-u-s-military-academy-1962/",
-    "quote": "They are your rallying point to build courage when courage seems to fail, to regain faith when there seems to be little cause for faith, to create hope when hope becomes forlorn.",
-    "lesson": "MacArthur gave this speech at West Point in 1962, at 82 years old, to the cadets who would lead the next army. The three words he meant were Duty, Honor, Country. He did not say courage is something you either have or lack. He said you can build it, and that a clear code of conduct is where you start building. When you feel weak, you lean on the code you already chose. Courage follows the habit of doing the right thing anyway.",
-    "today": "Write down your own three words for how you act when it is hard. Read them before the first thing you dread today.",
+    "source": "Franklin D. Roosevelt, First Inaugural Address, Washington, D.C., 4 March 1933 (The American Presidency Project)",
+    "sourceUrl": "https://www.presidency.ucsb.edu/documents/inaugural-address-8",
+    "quote": "Let me assert my firm belief that the only thing we have to fear is fear itself: nameless, unreasoning, unjustified terror which paralyzes needed efforts to convert retreat into advance.",
+    "lesson": "Roosevelt spoke these words on the day he took office, with banks closing and about one in four workers jobless. He did not say the danger was fake. He said panic made it worse, because scared people freeze and stop doing the things that could fix the problem. Fear that has no name and no plan is the part that hurts you most. Name the real problem, shrink it to the next step, and move.",
+    "today": "Pick the one thing you are avoiding because it scares you. Write down exactly what you are afraid will happen, then do the first small step before noon.",
     "lanes": [
       "warrior",
       "power"
     ],
-    "title_es": "Construye valor igual",
-    "source_es": "Douglas MacArthur, «Deber, Honor, Patria», discurso al recibir el Premio Sylvanus Thayer, West Point, 12 de mayo de 1962 (traducción fiel al español del original en inglés)",
-    "quote_es": "Son vuestro punto de reunión para construir valor cuando el valor parece fallar, para recobrar la fe cuando parece haber poca razón para tener fe, para crear esperanza cuando la esperanza se vuelve desesperada.",
-    "lesson_es": "MacArthur dio este discurso en West Point en 1962, a los 82 años, ante los cadetes que dirigirían el próximo ejército. Las tres palabras a las que se refería eran Deber, Honor, Patria. No dijo que el valor sea algo que se tiene o no se tiene. Dijo que se puede construir, y que un código de conducta claro es donde se empieza a construir. Cuando te sientes débil, te apoyas en el código que ya elegiste. El valor sigue al hábito de hacer lo correcto de todos modos.",
-    "today_es": "Escribe tus propias tres palabras para cómo actúas cuando todo es difícil. Léelas antes de lo primero que temas hoy."
+    "title_es": "El miedo es el verdadero enemigo",
+    "source_es": "Franklin D. Roosevelt, primer discurso inaugural, Washington, D.C., 4 de marzo de 1933 (traducción fiel al español del original en inglés)",
+    "quote_es": "Permitidme afirmar mi firme convicción de que lo único que debemos temer es al miedo mismo: ese terror sin nombre, irracional e injustificado que paraliza los esfuerzos necesarios para convertir la retirada en avance.",
+    "lesson_es": "Roosevelt dijo estas palabras el día que asumió el cargo, con los bancos cerrando y cerca de uno de cada cuatro trabajadores sin empleo. No dijo que el peligro fuera falso. Dijo que el pánico lo empeoraba, porque la gente asustada se paraliza y deja de hacer lo que podría arreglar el problema. El miedo sin nombre y sin plan es lo que más daño hace. Ponle nombre al problema real, redúcelo al siguiente paso y avanza.",
+    "today_es": "Elige lo único que evitas porque te asusta. Escribe exactamente qué temes que pase y da el primer paso pequeño antes del mediodía."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
