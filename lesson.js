@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-07",
-    "title": "Fear Is the Real Enemy",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/FDR_in_1933.jpg",
-    "imageAlt": "Franklin D. Roosevelt in 1933, official portrait, public domain",
+    "date": "2026-12-08",
+    "title": "Endure and Conquer",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick_van_Valckenborch_Landschap_met_de_schipbreuk_van_Aeneas.jpg",
+    "imageAlt": "Frederik van Valckenborch, Landscape with the Shipwreck of Aeneas, 1603, public domain",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Franklin D. Roosevelt, First Inaugural Address, Washington, D.C., 4 March 1933 (The American Presidency Project)",
-    "sourceUrl": "https://www.presidency.ucsb.edu/documents/inaugural-address-8",
-    "quote": "Let me assert my firm belief that the only thing we have to fear is fear itself: nameless, unreasoning, unjustified terror which paralyzes needed efforts to convert retreat into advance.",
-    "lesson": "Roosevelt spoke these words on the day he took office, with banks closing and about one in four workers jobless. He did not say the danger was fake. He said panic made it worse, because scared people freeze and stop doing the things that could fix the problem. Fear that has no name and no plan is the part that hurts you most. Name the real problem, shrink it to the next step, and move.",
-    "today": "Pick the one thing you are avoiding because it scares you. Write down exactly what you are afraid will happen, then do the first small step before noon.",
+    "source": "Virgil, Aeneid, Book I, Aeneas to his shipwrecked men on the Libyan shore (John Dryden translation, 1697, Project Gutenberg)",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/228",
+    "quote": "Endure, and conquer! Jove will soon dispose To future good our past and present woes. With me, the rocks of Scylla you have tried; Th’ inhuman Cyclops and his den defied. What greater ills hereafter can you bear? Resume your courage and dismiss your care, An hour will come, with pleasure to relate Your sorrows past, as benefits of Fate.",
+    "lesson": "A storm sent by Juno scattered the Trojan fleet, and Aeneas came ashore in Libya with only seven of his ships. His men were soaked, worn out, and sure their friends were lost. Aeneas climbed a hill to look for the missing ships and saw none. He still went out, hunted seven deer, and shared the meat and wine with his crew. Then he gave them this speech with a cheerful face, while the poem tells us he hid a heavy grief in his heart. He reminded them they had already survived Scylla and the Cyclops, and that one day they would look back on this misery and be glad they remembered it. He led them before he felt ready. You can do the next right thing for the people around you while your own heart is still heavy.",
+    "today": "Do one thing today for someone who depends on you, even if you feel worn down yourself. Keep your face steady and your next step clear.",
     "lanes": [
       "warrior",
-      "power"
+      "builder"
     ],
-    "title_es": "El miedo es el verdadero enemigo",
-    "source_es": "Franklin D. Roosevelt, primer discurso inaugural, Washington, D.C., 4 de marzo de 1933 (traducción fiel al español del original en inglés)",
-    "quote_es": "Permitidme afirmar mi firme convicción de que lo único que debemos temer es al miedo mismo: ese terror sin nombre, irracional e injustificado que paraliza los esfuerzos necesarios para convertir la retirada en avance.",
-    "lesson_es": "Roosevelt dijo estas palabras el día que asumió el cargo, con los bancos cerrando y cerca de uno de cada cuatro trabajadores sin empleo. No dijo que el peligro fuera falso. Dijo que el pánico lo empeoraba, porque la gente asustada se paraliza y deja de hacer lo que podría arreglar el problema. El miedo sin nombre y sin plan es lo que más daño hace. Ponle nombre al problema real, redúcelo al siguiente paso y avanza.",
-    "today_es": "Elige lo único que evitas porque te asusta. Escribe exactamente qué temes que pase y da el primer paso pequeño antes del mediodía."
+    "title_es": "Resiste y vence",
+    "source_es": "Virgilio, Eneida, libro I, Eneas a sus hombres naufragados en la costa de Libia (traducción al inglés de John Dryden, 1697; traducción fiel al español de esa versión inglesa)",
+    "quote_es": "¡Resistid y venced! Júpiter pronto dispondrá para bien futuro nuestros males pasados y presentes. Conmigo habéis probado las rocas de Escila; habéis desafiado al inhumano Cíclope y su guarida. ¿Qué males mayores podréis soportar en adelante? Recobrad el valor y desechad la preocupación; llegará una hora en que será un placer relatar vuestros dolores pasados como beneficios del Destino.",
+    "lesson_es": "Una tormenta enviada por Juno dispersó la flota troyana, y Eneas llegó a la costa de Libia con solo siete de sus naves. Sus hombres estaban empapados, agotados y seguros de que sus amigos se habían perdido. Eneas subió a una colina para buscar las naves desaparecidas y no vio ninguna. Aun así salió, cazó siete ciervos y repartió la carne y el vino con su tripulación. Luego les dio este discurso con rostro alegre, mientras el poema nos dice que escondía un dolor profundo en el corazón. Les recordó que ya habían sobrevivido a Escila y al Cíclope, y que algún día mirarían atrás hacia esta miseria y se alegrarían de recordarla. Los guió antes de sentirse listo. Tú puedes hacer lo correcto por quienes te rodean aunque tu propio corazón siga pesado.",
+    "today_es": "Haz hoy una cosa por alguien que depende de ti, aunque tú mismo te sientas agotado. Mantén el rostro firme y claro tu siguiente paso."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
