@@ -1,6 +1,27 @@
 {
   "lessons": [
     {
+      "date": "2026-12-09",
+      "title": "Never Decline the Danger",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pericles_Pio-Clementino_Inv269_n3.jpg",
+      "imageAlt": "Bust of Pericles, Roman marble copy after Cresilas, inscribed 'Pericles, son of Xanthippus, Athenian', public domain",
+      "fallback": "./images/2026-09-04.jpg",
+      "source": "Pericles, Funeral Oration over the Athenian war dead, Athens, winter 431/430 B.C., as recorded by Thucydides, History of the Peloponnesian War, Book II, Chapter VI (Richard Crawley translation, Project Gutenberg)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/7142",
+      "quote": "These take as your model and, judging happiness to be the fruit of freedom and freedom of valour, never decline the dangers of war.",
+      "lesson": "At the end of the first year of the Peloponnesian War, Athens held a public funeral for the men who had fallen. Pericles was chosen to speak. He pointed to the dead as a model for the living, and he drew a straight line for them: happiness comes from freedom, and freedom comes from valour. So the people listening were told never to turn away from the dangers that stood in front of them. The hard part of any duty is often the moment just before you start it. Pericles told his city that the life it prized depended on people willing to meet that moment.",
+      "today": "Pick one task you have been avoiding because it feels risky or uncomfortable. Start it today and stay with it for twenty minutes before you judge how hard it is.",
+      "lanes": [
+        "warrior",
+        "power"
+      ],
+      "title_es": "No rehuyas el peligro",
+      "source_es": "Pericles, oración fúnebre por los atenienses caídos en la guerra, Atenas, invierno de 431/430 a. C., según la recoge Tucídides, Historia de la guerra del Peloponeso, libro II, capítulo VI (traducción fiel al español de la versión inglesa de Richard Crawley)",
+      "quote_es": "Tomad a estos como modelo y, juzgando que la felicidad es fruto de la libertad y la libertad del valor, no rehuyáis nunca los peligros de la guerra.",
+      "lesson_es": "Al final del primer año de la guerra del Peloponeso, Atenas celebró un funeral público por los hombres que habían caído. Pericles fue elegido para hablar. Señaló a los muertos como modelo para los vivos y les trazó una línea recta: la felicidad viene de la libertad, y la libertad viene del valor. Así, a quienes escuchaban se les dijo que nunca se apartaran de los peligros que tenían delante. La parte difícil de cualquier deber suele ser el momento justo antes de empezarlo. Pericles le dijo a su ciudad que la vida que tanto apreciaba dependía de personas dispuestas a afrontar ese momento.",
+      "today_es": "Elige una tarea que has estado evitando porque te parece arriesgada o incómoda. Empiézala hoy y sigue con ella durante veinte minutos antes de juzgar lo difícil que es."
+    },
+    {
       "date": "2026-12-08",
       "title": "Endure and Conquer",
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick_van_Valckenborch_Landschap_met_de_schipbreuk_van_Aeneas.jpg",

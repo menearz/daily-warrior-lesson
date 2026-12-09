@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-08",
-    "title": "Endure and Conquer",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick_van_Valckenborch_Landschap_met_de_schipbreuk_van_Aeneas.jpg",
-    "imageAlt": "Frederik van Valckenborch, Landscape with the Shipwreck of Aeneas, 1603, public domain",
+    "date": "2026-12-09",
+    "title": "Never Decline the Danger",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pericles_Pio-Clementino_Inv269_n3.jpg",
+    "imageAlt": "Bust of Pericles, Roman marble copy after Cresilas, inscribed 'Pericles, son of Xanthippus, Athenian', public domain",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Virgil, Aeneid, Book I, Aeneas to his shipwrecked men on the Libyan shore (John Dryden translation, 1697, Project Gutenberg)",
-    "sourceUrl": "https://www.gutenberg.org/ebooks/228",
-    "quote": "Endure, and conquer! Jove will soon dispose To future good our past and present woes. With me, the rocks of Scylla you have tried; Th’ inhuman Cyclops and his den defied. What greater ills hereafter can you bear? Resume your courage and dismiss your care, An hour will come, with pleasure to relate Your sorrows past, as benefits of Fate.",
-    "lesson": "A storm sent by Juno scattered the Trojan fleet, and Aeneas came ashore in Libya with only seven of his ships. His men were soaked, worn out, and sure their friends were lost. Aeneas climbed a hill to look for the missing ships and saw none. He still went out, hunted seven deer, and shared the meat and wine with his crew. Then he gave them this speech with a cheerful face, while the poem tells us he hid a heavy grief in his heart. He reminded them they had already survived Scylla and the Cyclops, and that one day they would look back on this misery and be glad they remembered it. He led them before he felt ready. You can do the next right thing for the people around you while your own heart is still heavy.",
-    "today": "Do one thing today for someone who depends on you, even if you feel worn down yourself. Keep your face steady and your next step clear.",
+    "source": "Pericles, Funeral Oration over the Athenian war dead, Athens, winter 431/430 B.C., as recorded by Thucydides, History of the Peloponnesian War, Book II, Chapter VI (Richard Crawley translation, Project Gutenberg)",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/7142",
+    "quote": "These take as your model and, judging happiness to be the fruit of freedom and freedom of valour, never decline the dangers of war.",
+    "lesson": "At the end of the first year of the Peloponnesian War, Athens held a public funeral for the men who had fallen. Pericles was chosen to speak. He pointed to the dead as a model for the living, and he drew a straight line for them: happiness comes from freedom, and freedom comes from valour. So the people listening were told never to turn away from the dangers that stood in front of them. The hard part of any duty is often the moment just before you start it. Pericles told his city that the life it prized depended on people willing to meet that moment.",
+    "today": "Pick one task you have been avoiding because it feels risky or uncomfortable. Start it today and stay with it for twenty minutes before you judge how hard it is.",
     "lanes": [
       "warrior",
-      "builder"
+      "power"
     ],
-    "title_es": "Resiste y vence",
-    "source_es": "Virgilio, Eneida, libro I, Eneas a sus hombres naufragados en la costa de Libia (traducción al inglés de John Dryden, 1697; traducción fiel al español de esa versión inglesa)",
-    "quote_es": "¡Resistid y venced! Júpiter pronto dispondrá para bien futuro nuestros males pasados y presentes. Conmigo habéis probado las rocas de Escila; habéis desafiado al inhumano Cíclope y su guarida. ¿Qué males mayores podréis soportar en adelante? Recobrad el valor y desechad la preocupación; llegará una hora en que será un placer relatar vuestros dolores pasados como beneficios del Destino.",
-    "lesson_es": "Una tormenta enviada por Juno dispersó la flota troyana, y Eneas llegó a la costa de Libia con solo siete de sus naves. Sus hombres estaban empapados, agotados y seguros de que sus amigos se habían perdido. Eneas subió a una colina para buscar las naves desaparecidas y no vio ninguna. Aun así salió, cazó siete ciervos y repartió la carne y el vino con su tripulación. Luego les dio este discurso con rostro alegre, mientras el poema nos dice que escondía un dolor profundo en el corazón. Les recordó que ya habían sobrevivido a Escila y al Cíclope, y que algún día mirarían atrás hacia esta miseria y se alegrarían de recordarla. Los guió antes de sentirse listo. Tú puedes hacer lo correcto por quienes te rodean aunque tu propio corazón siga pesado.",
-    "today_es": "Haz hoy una cosa por alguien que depende de ti, aunque tú mismo te sientas agotado. Mantén el rostro firme y claro tu siguiente paso."
+    "title_es": "No rehuyas el peligro",
+    "source_es": "Pericles, oración fúnebre por los atenienses caídos en la guerra, Atenas, invierno de 431/430 a. C., según la recoge Tucídides, Historia de la guerra del Peloponeso, libro II, capítulo VI (traducción fiel al español de la versión inglesa de Richard Crawley)",
+    "quote_es": "Tomad a estos como modelo y, juzgando que la felicidad es fruto de la libertad y la libertad del valor, no rehuyáis nunca los peligros de la guerra.",
+    "lesson_es": "Al final del primer año de la guerra del Peloponeso, Atenas celebró un funeral público por los hombres que habían caído. Pericles fue elegido para hablar. Señaló a los muertos como modelo para los vivos y les trazó una línea recta: la felicidad viene de la libertad, y la libertad viene del valor. Así, a quienes escuchaban se les dijo que nunca se apartaran de los peligros que tenían delante. La parte difícil de cualquier deber suele ser el momento justo antes de empezarlo. Pericles le dijo a su ciudad que la vida que tanto apreciaba dependía de personas dispuestas a afrontar ese momento.",
+    "today_es": "Elige una tarea que has estado evitando porque te parece arriesgada o incómoda. Empiézala hoy y sigue con ella durante veinte minutos antes de juzgar lo difícil que es."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
