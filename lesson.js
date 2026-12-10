@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-09",
-    "title": "Never Decline the Danger",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pericles_Pio-Clementino_Inv269_n3.jpg",
-    "imageAlt": "Bust of Pericles, Roman marble copy after Cresilas, inscribed 'Pericles, son of Xanthippus, Athenian', public domain",
+    "date": "2026-12-10",
+    "title": "Finish It for the Glory",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Francis_Drake_by_Jodocus_Hondius.jpg",
+    "imageAlt": "Sir Francis Drake, engraved portrait by Jodocus Hondius, c. 1583, public domain",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Pericles, Funeral Oration over the Athenian war dead, Athens, winter 431/430 B.C., as recorded by Thucydides, History of the Peloponnesian War, Book II, Chapter VI (Richard Crawley translation, Project Gutenberg)",
-    "sourceUrl": "https://www.gutenberg.org/ebooks/7142",
-    "quote": "These take as your model and, judging happiness to be the fruit of freedom and freedom of valour, never decline the dangers of war.",
-    "lesson": "At the end of the first year of the Peloponnesian War, Athens held a public funeral for the men who had fallen. Pericles was chosen to speak. He pointed to the dead as a model for the living, and he drew a straight line for them: happiness comes from freedom, and freedom comes from valour. So the people listening were told never to turn away from the dangers that stood in front of them. The hard part of any duty is often the moment just before you start it. Pericles told his city that the life it prized depended on people willing to meet that moment.",
-    "today": "Pick one task you have been avoiding because it feels risky or uncomfortable. Start it today and stay with it for twenty minutes before you judge how hard it is.",
+    "source": "Francis Drake, letter to Sir Francis Walsingham from the Elizabeth Bonaventure off Cape Sagres, 17 May 1587, in Papers relating to the Navy during the Spanish War, 1585-1587, ed. J. S. Corbett, Navy Records Society, 1898, p. 134",
+    "sourceUrl": "https://archive.org/details/papersrelatingt00corbgoog",
+    "quote": "There must be a beginning of any great matter, but the continuing unto the end until it be thoroughly finished yields the true glory.",
+    "lesson": "In May 1587 Drake was off the coast of Portugal. He had already sunk ships in the harbor at Cadiz, and he was writing to Queen Elizabeth's secretary of state, Walsingham, to ask for more ships. He wanted to keep the pressure on Spain. He told Walsingham that starting a great task is only the first step. The glory belongs to the one who carries it through to the end. He pointed to Hannibal, who many thought could have won the war if he had followed up his victories. A strong start feels good, but it settles nothing. The work counts when it is finished.",
+    "today": "Pick one project you started with energy and left half done. Spend thirty focused minutes today moving it closer to finished.",
     "lanes": [
       "warrior",
-      "power"
+      "builder"
     ],
-    "title_es": "No rehuyas el peligro",
-    "source_es": "Pericles, oración fúnebre por los atenienses caídos en la guerra, Atenas, invierno de 431/430 a. C., según la recoge Tucídides, Historia de la guerra del Peloponeso, libro II, capítulo VI (traducción fiel al español de la versión inglesa de Richard Crawley)",
-    "quote_es": "Tomad a estos como modelo y, juzgando que la felicidad es fruto de la libertad y la libertad del valor, no rehuyáis nunca los peligros de la guerra.",
-    "lesson_es": "Al final del primer año de la guerra del Peloponeso, Atenas celebró un funeral público por los hombres que habían caído. Pericles fue elegido para hablar. Señaló a los muertos como modelo para los vivos y les trazó una línea recta: la felicidad viene de la libertad, y la libertad viene del valor. Así, a quienes escuchaban se les dijo que nunca se apartaran de los peligros que tenían delante. La parte difícil de cualquier deber suele ser el momento justo antes de empezarlo. Pericles le dijo a su ciudad que la vida que tanto apreciaba dependía de personas dispuestas a afrontar ese momento.",
-    "today_es": "Elige una tarea que has estado evitando porque te parece arriesgada o incómoda. Empiézala hoy y sigue con ella durante veinte minutos antes de juzgar lo difícil que es."
+    "title_es": "Termínalo por la gloria",
+    "source_es": "Francis Drake, carta a Sir Francis Walsingham desde el Elizabeth Bonaventure, frente al cabo Sagres, 17 de mayo de 1587, en Papers relating to the Navy during the Spanish War, 1585-1587, ed. J. S. Corbett, Navy Records Society, 1898, p. 134 (traducción fiel al español del inglés original)",
+    "quote_es": "Tiene que haber un comienzo para toda gran empresa, pero la gloria verdadera la da perseverar hasta el final, hasta que esté del todo concluida.",
+    "lesson_es": "En mayo de 1587 Drake estaba frente a la costa de Portugal. Ya había hundido barcos en el puerto de Cádiz y escribía a Walsingham, secretario de Estado de la reina Isabel, para pedirle más navíos. Quería mantener la presión sobre España. Le dijo que empezar una gran tarea es solo el primer paso. La gloria es de quien la lleva hasta el final. Señaló a Aníbal, que según muchos habría ganado la guerra si hubiera aprovechado sus victorias. Un buen comienzo se siente bien, pero no resuelve nada. El trabajo cuenta cuando está terminado.",
+    "today_es": "Elige un proyecto que empezaste con energía y dejaste a medias. Dedica hoy treinta minutos de trabajo concentrado a acercarlo a su final."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
