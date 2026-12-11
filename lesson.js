@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-10",
-    "title": "Finish It for the Glory",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Francis_Drake_by_Jodocus_Hondius.jpg",
-    "imageAlt": "Sir Francis Drake, engraved portrait by Jodocus Hondius, c. 1583, public domain",
+    "date": "2026-12-11",
+    "title": "Well Done Beats Well Said",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg",
+    "imageAlt": "Portrait of Benjamin Franklin by Joseph Siffred Duplessis, oil painting",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Francis Drake, letter to Sir Francis Walsingham from the Elizabeth Bonaventure off Cape Sagres, 17 May 1587, in Papers relating to the Navy during the Spanish War, 1585-1587, ed. J. S. Corbett, Navy Records Society, 1898, p. 134",
-    "sourceUrl": "https://archive.org/details/papersrelatingt00corbgoog",
-    "quote": "There must be a beginning of any great matter, but the continuing unto the end until it be thoroughly finished yields the true glory.",
-    "lesson": "In May 1587 Drake was off the coast of Portugal. He had already sunk ships in the harbor at Cadiz, and he was writing to Queen Elizabeth's secretary of state, Walsingham, to ask for more ships. He wanted to keep the pressure on Spain. He told Walsingham that starting a great task is only the first step. The glory belongs to the one who carries it through to the end. He pointed to Hannibal, who many thought could have won the war if he had followed up his victories. A strong start feels good, but it settles nothing. The work counts when it is finished.",
-    "today": "Pick one project you started with energy and left half done. Spend thirty focused minutes today moving it closer to finished.",
+    "source": "Benjamin Franklin, Poor Richard, 1737 (An Almanack for the Year of Christ 1737, Philadelphia, 1736), May sayings, in The Papers of Benjamin Franklin, vol. 2, Founders Online, National Archives",
+    "sourceUrl": "https://founders.archives.gov/documents/Franklin/01-02-02-0028",
+    "quote": "Well done is better than well said.",
+    "lesson": "Franklin printed this line in his almanac for 1737, the fifth year he published it under the name Richard Saunders. It sits among the short sayings for May, between a verse about a miser and a proverb about fine linen. It is seven words long, and it settles an old argument. Talk is cheap, and plans cost nothing. The finished job is what changes anything, and it is what people remember. Franklin was a printer who ran a shop, a newspaper and a fire company, and he judged people by what they got done.",
+    "today": "Pick one thing you have been talking about doing. Skip the announcement and do the first hour of it today.",
     "lanes": [
       "warrior",
       "builder"
     ],
-    "title_es": "Termínalo por la gloria",
-    "source_es": "Francis Drake, carta a Sir Francis Walsingham desde el Elizabeth Bonaventure, frente al cabo Sagres, 17 de mayo de 1587, en Papers relating to the Navy during the Spanish War, 1585-1587, ed. J. S. Corbett, Navy Records Society, 1898, p. 134 (traducción fiel al español del inglés original)",
-    "quote_es": "Tiene que haber un comienzo para toda gran empresa, pero la gloria verdadera la da perseverar hasta el final, hasta que esté del todo concluida.",
-    "lesson_es": "En mayo de 1587 Drake estaba frente a la costa de Portugal. Ya había hundido barcos en el puerto de Cádiz y escribía a Walsingham, secretario de Estado de la reina Isabel, para pedirle más navíos. Quería mantener la presión sobre España. Le dijo que empezar una gran tarea es solo el primer paso. La gloria es de quien la lleva hasta el final. Señaló a Aníbal, que según muchos habría ganado la guerra si hubiera aprovechado sus victorias. Un buen comienzo se siente bien, pero no resuelve nada. El trabajo cuenta cuando está terminado.",
-    "today_es": "Elige un proyecto que empezaste con energía y dejaste a medias. Dedica hoy treinta minutos de trabajo concentrado a acercarlo a su final."
+    "title_es": "Bien hecho vale más que bien dicho",
+    "source_es": "Benjamin Franklin, Poor Richard, 1737 (An Almanack for the Year of Christ 1737, Filadelfia, 1736), dichos de mayo, en The Papers of Benjamin Franklin, vol. 2, Founders Online, National Archives (traducción fiel al español del inglés original)",
+    "quote_es": "Lo bien hecho vale más que lo bien dicho.",
+    "lesson_es": "Franklin imprimió esta frase en su almanaque de 1737, el quinto año que lo publicaba bajo el nombre de Richard Saunders. Está entre los dichos breves de mayo, entre un verso sobre un avaro y un refrán sobre el lino fino. Tiene siete palabras y zanja una vieja discusión. Hablar es barato y los planes no cuestan nada. Lo que cambia las cosas es el trabajo terminado, y es lo que la gente recuerda. Franklin era un impresor que dirigía un taller, un periódico y una compañía de bomberos, y juzgaba a las personas por lo que lograban hacer.",
+    "today_es": "Elige algo de lo que llevas tiempo hablando. Sáltate el anuncio y haz hoy la primera hora de trabajo."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
