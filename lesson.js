@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-11",
-    "title": "Well Done Beats Well Said",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg",
-    "imageAlt": "Portrait of Benjamin Franklin by Joseph Siffred Duplessis, oil painting",
+    "date": "2026-12-12",
+    "title": "Energy Is the Standard",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Alexander_Hamilton_portrait_by_John_Trumbull_1806.jpg",
+    "imageAlt": "Portrait of Alexander Hamilton by John Trumbull, 1806, oil painting",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Benjamin Franklin, Poor Richard, 1737 (An Almanack for the Year of Christ 1737, Philadelphia, 1736), May sayings, in The Papers of Benjamin Franklin, vol. 2, Founders Online, National Archives",
-    "sourceUrl": "https://founders.archives.gov/documents/Franklin/01-02-02-0028",
-    "quote": "Well done is better than well said.",
-    "lesson": "Franklin printed this line in his almanac for 1737, the fifth year he published it under the name Richard Saunders. It sits among the short sayings for May, between a verse about a miser and a proverb about fine linen. It is seven words long, and it settles an old argument. Talk is cheap, and plans cost nothing. The finished job is what changes anything, and it is what people remember. Franklin was a printer who ran a shop, a newspaper and a fire company, and he judged people by what they got done.",
-    "today": "Pick one thing you have been talking about doing. Skip the announcement and do the first hour of it today.",
+    "source": "Alexander Hamilton, writing as Publius, The Federalist No. 70, 18 March 1788 (Project Gutenberg)",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/1404",
+    "quote": "Energy in the Executive is a leading character in the definition of good government.",
+    "lesson": "Hamilton wrote this in March 1788, while New York argued over whether to ratify the Constitution. Critics feared a single leader with real power. He answered that weak, divided leadership fails when it matters: against attack, in running the laws, and in protecting property from mobs. His point was that one person, clearly responsible, acts with speed and can be held to account. Good intentions without energy protect nobody. Hamilton lived this way, writing most of the Federalist essays in a few months while practicing law.",
+    "today": "Pick the one decision you have been passing around or putting off. Make it yourself today and own the result.",
     "lanes": [
       "warrior",
       "builder"
     ],
-    "title_es": "Bien hecho vale más que bien dicho",
-    "source_es": "Benjamin Franklin, Poor Richard, 1737 (An Almanack for the Year of Christ 1737, Filadelfia, 1736), dichos de mayo, en The Papers of Benjamin Franklin, vol. 2, Founders Online, National Archives (traducción fiel al español del inglés original)",
-    "quote_es": "Lo bien hecho vale más que lo bien dicho.",
-    "lesson_es": "Franklin imprimió esta frase en su almanaque de 1737, el quinto año que lo publicaba bajo el nombre de Richard Saunders. Está entre los dichos breves de mayo, entre un verso sobre un avaro y un refrán sobre el lino fino. Tiene siete palabras y zanja una vieja discusión. Hablar es barato y los planes no cuestan nada. Lo que cambia las cosas es el trabajo terminado, y es lo que la gente recuerda. Franklin era un impresor que dirigía un taller, un periódico y una compañía de bomberos, y juzgaba a las personas por lo que lograban hacer.",
-    "today_es": "Elige algo de lo que llevas tiempo hablando. Sáltate el anuncio y haz hoy la primera hora de trabajo."
+    "title_es": "La energía es la medida",
+    "source_es": "Alexander Hamilton, bajo el seudónimo Publius, El Federalista n.º 70, 18 de marzo de 1788 (Project Gutenberg) (traducción fiel al español del inglés original)",
+    "quote_es": "La energía en el Ejecutivo es un rasgo principal en la definición de un buen gobierno.",
+    "lesson_es": "Hamilton escribió esto en marzo de 1788, mientras Nueva York discutía si ratificar la Constitución. Los críticos temían a un solo líder con poder real. Él respondió que un liderazgo débil y dividido falla cuando más importa: ante un ataque, al aplicar las leyes y al proteger la propiedad de las turbas. Su punto era que una sola persona, con responsabilidad clara, actúa con rapidez y puede rendir cuentas. Las buenas intenciones sin energía no protegen a nadie. Hamilton vivió así: escribió la mayoría de los ensayos del Federalista en pocos meses mientras ejercía la abogacía.",
+    "today_es": "Elige la decisión que llevas tiempo pasando a otros o aplazando. Tómala tú hoy y responde por el resultado."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};

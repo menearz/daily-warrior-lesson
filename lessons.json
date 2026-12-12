@@ -1,6 +1,27 @@
 {
   "lessons": [
     {
+      "date": "2026-12-12",
+      "title": "Energy Is the Standard",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Alexander_Hamilton_portrait_by_John_Trumbull_1806.jpg",
+      "imageAlt": "Portrait of Alexander Hamilton by John Trumbull, 1806, oil painting",
+      "fallback": "./images/2026-09-04.jpg",
+      "source": "Alexander Hamilton, writing as Publius, The Federalist No. 70, 18 March 1788 (Project Gutenberg)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/1404",
+      "quote": "Energy in the Executive is a leading character in the definition of good government.",
+      "lesson": "Hamilton wrote this in March 1788, while New York argued over whether to ratify the Constitution. Critics feared a single leader with real power. He answered that weak, divided leadership fails when it matters: against attack, in running the laws, and in protecting property from mobs. His point was that one person, clearly responsible, acts with speed and can be held to account. Good intentions without energy protect nobody. Hamilton lived this way, writing most of the Federalist essays in a few months while practicing law.",
+      "today": "Pick the one decision you have been passing around or putting off. Make it yourself today and own the result.",
+      "lanes": [
+        "warrior",
+        "builder"
+      ],
+      "title_es": "La energía es la medida",
+      "source_es": "Alexander Hamilton, bajo el seudónimo Publius, El Federalista n.º 70, 18 de marzo de 1788 (Project Gutenberg) (traducción fiel al español del inglés original)",
+      "quote_es": "La energía en el Ejecutivo es un rasgo principal en la definición de un buen gobierno.",
+      "lesson_es": "Hamilton escribió esto en marzo de 1788, mientras Nueva York discutía si ratificar la Constitución. Los críticos temían a un solo líder con poder real. Él respondió que un liderazgo débil y dividido falla cuando más importa: ante un ataque, al aplicar las leyes y al proteger la propiedad de las turbas. Su punto era que una sola persona, con responsabilidad clara, actúa con rapidez y puede rendir cuentas. Las buenas intenciones sin energía no protegen a nadie. Hamilton vivió así: escribió la mayoría de los ensayos del Federalista en pocos meses mientras ejercía la abogacía.",
+      "today_es": "Elige la decisión que llevas tiempo pasando a otros o aplazando. Tómala tú hoy y responde por el resultado."
+    },
+    {
       "date": "2026-12-11",
       "title": "Well Done Beats Well Said",
       "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg",
