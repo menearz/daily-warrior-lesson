@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-12",
-    "title": "Energy Is the Standard",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Alexander_Hamilton_portrait_by_John_Trumbull_1806.jpg",
-    "imageAlt": "Portrait of Alexander Hamilton by John Trumbull, 1806, oil painting",
+    "date": "2026-12-13",
+    "title": "Live on Purpose",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Benjamin_D._Maxham_-_Henry_David_Thoreau_-_Restored_-_greyscale_-_straightened.jpg",
+    "imageAlt": "Daguerreotype portrait of Henry David Thoreau by Benjamin D. Maxham, 1856, restored",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Alexander Hamilton, writing as Publius, The Federalist No. 70, 18 March 1788 (Project Gutenberg)",
-    "sourceUrl": "https://www.gutenberg.org/ebooks/1404",
-    "quote": "Energy in the Executive is a leading character in the definition of good government.",
-    "lesson": "Hamilton wrote this in March 1788, while New York argued over whether to ratify the Constitution. Critics feared a single leader with real power. He answered that weak, divided leadership fails when it matters: against attack, in running the laws, and in protecting property from mobs. His point was that one person, clearly responsible, acts with speed and can be held to account. Good intentions without energy protect nobody. Hamilton lived this way, writing most of the Federalist essays in a few months while practicing law.",
-    "today": "Pick the one decision you have been passing around or putting off. Make it yourself today and own the result.",
+    "source": "Henry David Thoreau, Walden, \"Where I Lived, and What I Lived For,\" 1854 (Project Gutenberg)",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/205",
+    "quote": "I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived.",
+    "lesson": "On July 4, 1845, Thoreau moved into a small cabin he built himself beside Walden Pond, about a mile and a half from Concord. He stayed two years, two months and two days. He was not hiding. He was testing what a life needs and what it only collects. Most days drift into habit and noise, and the hard parts get dodged. Thoreau chose to face the basics: work, food, shelter, time. Living on purpose means deciding what counts and cutting the rest.",
+    "today": "Write down the three things that matter most this week. Cancel or skip one thing that does not serve them.",
     "lanes": [
       "warrior",
       "builder"
     ],
-    "title_es": "La energía es la medida",
-    "source_es": "Alexander Hamilton, bajo el seudónimo Publius, El Federalista n.º 70, 18 de marzo de 1788 (Project Gutenberg) (traducción fiel al español del inglés original)",
-    "quote_es": "La energía en el Ejecutivo es un rasgo principal en la definición de un buen gobierno.",
-    "lesson_es": "Hamilton escribió esto en marzo de 1788, mientras Nueva York discutía si ratificar la Constitución. Los críticos temían a un solo líder con poder real. Él respondió que un liderazgo débil y dividido falla cuando más importa: ante un ataque, al aplicar las leyes y al proteger la propiedad de las turbas. Su punto era que una sola persona, con responsabilidad clara, actúa con rapidez y puede rendir cuentas. Las buenas intenciones sin energía no protegen a nadie. Hamilton vivió así: escribió la mayoría de los ensayos del Federalista en pocos meses mientras ejercía la abogacía.",
-    "today_es": "Elige la decisión que llevas tiempo pasando a otros o aplazando. Tómala tú hoy y responde por el resultado."
+    "title_es": "Vive con propósito",
+    "source_es": "Henry David Thoreau, Walden, \"Dónde viví y para qué viví,\" 1854 (Project Gutenberg) (traducción fiel al español del inglés original)",
+    "quote_es": "Me fui a los bosques porque quería vivir deliberadamente, enfrentar solo los hechos esenciales de la vida y ver si no podía aprender lo que tenía que enseñar, y no descubrir, al llegar la hora de morir, que no había vivido.",
+    "lesson_es": "El 4 de julio de 1845, Thoreau se mudó a una pequeña cabaña que construyó él mismo junto a la laguna Walden, a un kilómetro y medio de Concord. Se quedó dos años, dos meses y dos días. No se escondía. Ponía a prueba qué necesita una vida y qué solo acumula. La mayoría de los días se pierden en la rutina y el ruido, y lo difícil se esquiva. Thoreau eligió enfrentar lo básico: trabajo, comida, techo, tiempo. Vivir con propósito es decidir qué cuenta y recortar el resto.",
+    "today_es": "Escribe las tres cosas que más importan esta semana. Cancela u omite una cosa que no las sirva."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
