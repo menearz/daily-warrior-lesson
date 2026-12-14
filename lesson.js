@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-13",
-    "title": "Live on Purpose",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Benjamin_D._Maxham_-_Henry_David_Thoreau_-_Restored_-_greyscale_-_straightened.jpg",
-    "imageAlt": "Daguerreotype portrait of Henry David Thoreau by Benjamin D. Maxham, 1856, restored",
+    "date": "2026-12-14",
+    "title": "Share the Action of Your Time",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Oliver_Wendell_Holmes_Jr_daguerreotype_1861.jpeg",
+    "imageAlt": "Daguerreotype portrait of Oliver Wendell Holmes Jr. in 1861, the year he joined the Union Army",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Henry David Thoreau, Walden, \"Where I Lived, and What I Lived For,\" 1854 (Project Gutenberg)",
-    "sourceUrl": "https://www.gutenberg.org/ebooks/205",
-    "quote": "I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived.",
-    "lesson": "On July 4, 1845, Thoreau moved into a small cabin he built himself beside Walden Pond, about a mile and a half from Concord. He stayed two years, two months and two days. He was not hiding. He was testing what a life needs and what it only collects. Most days drift into habit and noise, and the hard parts get dodged. Thoreau chose to face the basics: work, food, shelter, time. Living on purpose means deciding what counts and cutting the rest.",
-    "today": "Write down the three things that matter most this week. Cancel or skip one thing that does not serve them.",
+    "source": "Oliver Wendell Holmes Jr., Memorial Day address at Keene, New Hampshire, May 30, 1884 (Speeches, 1913)",
+    "sourceUrl": "https://www.thirteen.org/wnet/supremecourt/personality/sources_document10.html",
+    "quote": "I think that, as life is action and passion, it is required of a man that he should share the passion and action of his time at peril of being judged not to have lived.",
+    "lesson": "Holmes was wounded three times as a Union officer in the Civil War. Nineteen years after it ended, he spoke to Union veterans in Keene, New Hampshire, and explained why Memorial Day matters. His answer was that a person is expected to commit to the work of their own time, without being able to see exactly where it ends. Watching from the side feels safe, but he warned it risks a life never really lived. He later served on the U.S. Supreme Court for almost thirty years.",
+    "today": "Pick the one thing in your work, family or community that you have been watching from the sidelines. Take one real step into it today.",
     "lanes": [
       "warrior",
       "builder"
     ],
-    "title_es": "Vive con propósito",
-    "source_es": "Henry David Thoreau, Walden, \"Dónde viví y para qué viví,\" 1854 (Project Gutenberg) (traducción fiel al español del inglés original)",
-    "quote_es": "Me fui a los bosques porque quería vivir deliberadamente, enfrentar solo los hechos esenciales de la vida y ver si no podía aprender lo que tenía que enseñar, y no descubrir, al llegar la hora de morir, que no había vivido.",
-    "lesson_es": "El 4 de julio de 1845, Thoreau se mudó a una pequeña cabaña que construyó él mismo junto a la laguna Walden, a un kilómetro y medio de Concord. Se quedó dos años, dos meses y dos días. No se escondía. Ponía a prueba qué necesita una vida y qué solo acumula. La mayoría de los días se pierden en la rutina y el ruido, y lo difícil se esquiva. Thoreau eligió enfrentar lo básico: trabajo, comida, techo, tiempo. Vivir con propósito es decidir qué cuenta y recortar el resto.",
-    "today_es": "Escribe las tres cosas que más importan esta semana. Cancela u omite una cosa que no las sirva."
+    "title_es": "Comparte la acción de tu tiempo",
+    "source_es": "Oliver Wendell Holmes Jr., discurso del Día de los Caídos en Keene, Nuevo Hampshire, 30 de mayo de 1884 (Speeches, 1913) (traducción fiel al español del inglés original)",
+    "quote_es": "Pienso que, como la vida es acción y pasión, se exige a un hombre que comparta la pasión y la acción de su tiempo, so pena de ser juzgado como alguien que no ha vivido.",
+    "lesson_es": "Holmes fue herido tres veces como oficial de la Unión en la Guerra Civil. Diecinueve años después de terminada, habló ante veteranos de la Unión en Keene, Nuevo Hampshire, y explicó por qué importa el Día de los Caídos. Su respuesta fue que se espera que cada persona se comprometa con el trabajo de su propio tiempo, sin poder ver exactamente dónde termina. Mirar desde un lado parece seguro, pero advirtió que arriesga una vida nunca vivida de verdad. Más tarde sirvió casi treinta años en la Corte Suprema de Estados Unidos.",
+    "today_es": "Elige lo único en tu trabajo, tu familia o tu comunidad que has estado mirando desde afuera. Da hoy un paso real hacia ello."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};

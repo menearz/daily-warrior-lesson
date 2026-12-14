@@ -1,6 +1,27 @@
 {
   "lessons": [
     {
+      "date": "2026-12-14",
+      "title": "Share the Action of Your Time",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Oliver_Wendell_Holmes_Jr_daguerreotype_1861.jpeg",
+      "imageAlt": "Daguerreotype portrait of Oliver Wendell Holmes Jr. in 1861, the year he joined the Union Army",
+      "fallback": "./images/2026-09-04.jpg",
+      "source": "Oliver Wendell Holmes Jr., Memorial Day address at Keene, New Hampshire, May 30, 1884 (Speeches, 1913)",
+      "sourceUrl": "https://www.thirteen.org/wnet/supremecourt/personality/sources_document10.html",
+      "quote": "I think that, as life is action and passion, it is required of a man that he should share the passion and action of his time at peril of being judged not to have lived.",
+      "lesson": "Holmes was wounded three times as a Union officer in the Civil War. Nineteen years after it ended, he spoke to Union veterans in Keene, New Hampshire, and explained why Memorial Day matters. His answer was that a person is expected to commit to the work of their own time, without being able to see exactly where it ends. Watching from the side feels safe, but he warned it risks a life never really lived. He later served on the U.S. Supreme Court for almost thirty years.",
+      "today": "Pick the one thing in your work, family or community that you have been watching from the sidelines. Take one real step into it today.",
+      "lanes": [
+        "warrior",
+        "builder"
+      ],
+      "title_es": "Comparte la acción de tu tiempo",
+      "source_es": "Oliver Wendell Holmes Jr., discurso del Día de los Caídos en Keene, Nuevo Hampshire, 30 de mayo de 1884 (Speeches, 1913) (traducción fiel al español del inglés original)",
+      "quote_es": "Pienso que, como la vida es acción y pasión, se exige a un hombre que comparta la pasión y la acción de su tiempo, so pena de ser juzgado como alguien que no ha vivido.",
+      "lesson_es": "Holmes fue herido tres veces como oficial de la Unión en la Guerra Civil. Diecinueve años después de terminada, habló ante veteranos de la Unión en Keene, Nuevo Hampshire, y explicó por qué importa el Día de los Caídos. Su respuesta fue que se espera que cada persona se comprometa con el trabajo de su propio tiempo, sin poder ver exactamente dónde termina. Mirar desde un lado parece seguro, pero advirtió que arriesga una vida nunca vivida de verdad. Más tarde sirvió casi treinta años en la Corte Suprema de Estados Unidos.",
+      "today_es": "Elige lo único en tu trabajo, tu familia o tu comunidad que has estado mirando desde afuera. Da hoy un paso real hacia ello."
+    },
+    {
       "date": "2026-12-13",
       "title": "Live on Purpose",
       "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Benjamin_D._Maxham_-_Henry_David_Thoreau_-_Restored_-_greyscale_-_straightened.jpg",
