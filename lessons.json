@@ -1,6 +1,27 @@
 {
   "lessons": [
     {
+      "date": "2026-12-15",
+      "title": "Act in the Living Present",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Studio_portrait_of_Henry_Wadsworth_Longfellow%2C_1868_%28PORTRAITS_252%29.jpg",
+      "imageAlt": "Studio portrait of Henry Wadsworth Longfellow, 1868",
+      "fallback": "./images/2026-09-04.jpg",
+      "source": "Henry Wadsworth Longfellow, \"A Psalm of Life,\" in Voices of the Night, 1839 (Wikisource)",
+      "sourceUrl": "https://en.wikisource.org/wiki/Poems_That_Every_Child_Should_Know/A_Psalm_of_Life",
+      "quote": "Trust no Future, howe'er pleasant! Let the dead Past bury its dead! Act,—act in the living Present! Heart within, and God o'erhead!",
+      "lesson": "Longfellow wrote \"A Psalm of Life\" as a young professor, grieving the death of his first wife, and it became one of the most loved poems in America. He tells the reader not to wait on a pleasant future and not to live inside a dead past. The only ground you can stand on is today. Regret and daydreams both pull you away from the work in front of you. Settle your heart, trust God, and move.",
+      "today": "Name one regret and one someday-plan you keep chewing on. Set both down and do the next small task in front of you right now.",
+      "lanes": [
+        "warrior",
+        "builder"
+      ],
+      "title_es": "Actúa en el presente vivo",
+      "source_es": "Henry Wadsworth Longfellow, \"A Psalm of Life\" (\"Salmo de la vida\"), en Voices of the Night, 1839 (Wikisource) (traducción fiel al español del inglés original)",
+      "quote_es": "¡No confíes en el Futuro, por agradable que sea! ¡Deja que el Pasado muerto entierre a sus muertos! ¡Actúa, actúa en el Presente vivo! ¡Corazón adentro y Dios por encima!",
+      "lesson_es": "Longfellow escribió \"A Psalm of Life\" siendo un joven profesor, de luto por la muerte de su primera esposa, y se volvió uno de los poemas más queridos de Estados Unidos. Le dice al lector que no espere un futuro agradable ni viva dentro de un pasado muerto. El único terreno donde puedes pararte es hoy. El arrepentimiento y las fantasías te apartan del trabajo que tienes delante. Aquieta el corazón, confía en Dios y muévete.",
+      "today_es": "Nombra un arrepentimiento y un plan de algún día que sigues rumiando. Déjalos a un lado y haz ahora la siguiente tarea pequeña que tienes delante."
+    },
+    {
       "date": "2026-12-14",
       "title": "Share the Action of Your Time",
       "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Oliver_Wendell_Holmes_Jr_daguerreotype_1861.jpeg",

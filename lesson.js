@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-14",
-    "title": "Share the Action of Your Time",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Oliver_Wendell_Holmes_Jr_daguerreotype_1861.jpeg",
-    "imageAlt": "Daguerreotype portrait of Oliver Wendell Holmes Jr. in 1861, the year he joined the Union Army",
+    "date": "2026-12-15",
+    "title": "Act in the Living Present",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Studio_portrait_of_Henry_Wadsworth_Longfellow%2C_1868_%28PORTRAITS_252%29.jpg",
+    "imageAlt": "Studio portrait of Henry Wadsworth Longfellow, 1868",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Oliver Wendell Holmes Jr., Memorial Day address at Keene, New Hampshire, May 30, 1884 (Speeches, 1913)",
-    "sourceUrl": "https://www.thirteen.org/wnet/supremecourt/personality/sources_document10.html",
-    "quote": "I think that, as life is action and passion, it is required of a man that he should share the passion and action of his time at peril of being judged not to have lived.",
-    "lesson": "Holmes was wounded three times as a Union officer in the Civil War. Nineteen years after it ended, he spoke to Union veterans in Keene, New Hampshire, and explained why Memorial Day matters. His answer was that a person is expected to commit to the work of their own time, without being able to see exactly where it ends. Watching from the side feels safe, but he warned it risks a life never really lived. He later served on the U.S. Supreme Court for almost thirty years.",
-    "today": "Pick the one thing in your work, family or community that you have been watching from the sidelines. Take one real step into it today.",
+    "source": "Henry Wadsworth Longfellow, \"A Psalm of Life,\" in Voices of the Night, 1839 (Wikisource)",
+    "sourceUrl": "https://en.wikisource.org/wiki/Poems_That_Every_Child_Should_Know/A_Psalm_of_Life",
+    "quote": "Trust no Future, howe'er pleasant! Let the dead Past bury its dead! Act,—act in the living Present! Heart within, and God o'erhead!",
+    "lesson": "Longfellow wrote \"A Psalm of Life\" as a young professor, grieving the death of his first wife, and it became one of the most loved poems in America. He tells the reader not to wait on a pleasant future and not to live inside a dead past. The only ground you can stand on is today. Regret and daydreams both pull you away from the work in front of you. Settle your heart, trust God, and move.",
+    "today": "Name one regret and one someday-plan you keep chewing on. Set both down and do the next small task in front of you right now.",
     "lanes": [
       "warrior",
       "builder"
     ],
-    "title_es": "Comparte la acción de tu tiempo",
-    "source_es": "Oliver Wendell Holmes Jr., discurso del Día de los Caídos en Keene, Nuevo Hampshire, 30 de mayo de 1884 (Speeches, 1913) (traducción fiel al español del inglés original)",
-    "quote_es": "Pienso que, como la vida es acción y pasión, se exige a un hombre que comparta la pasión y la acción de su tiempo, so pena de ser juzgado como alguien que no ha vivido.",
-    "lesson_es": "Holmes fue herido tres veces como oficial de la Unión en la Guerra Civil. Diecinueve años después de terminada, habló ante veteranos de la Unión en Keene, Nuevo Hampshire, y explicó por qué importa el Día de los Caídos. Su respuesta fue que se espera que cada persona se comprometa con el trabajo de su propio tiempo, sin poder ver exactamente dónde termina. Mirar desde un lado parece seguro, pero advirtió que arriesga una vida nunca vivida de verdad. Más tarde sirvió casi treinta años en la Corte Suprema de Estados Unidos.",
-    "today_es": "Elige lo único en tu trabajo, tu familia o tu comunidad que has estado mirando desde afuera. Da hoy un paso real hacia ello."
+    "title_es": "Actúa en el presente vivo",
+    "source_es": "Henry Wadsworth Longfellow, \"A Psalm of Life\" (\"Salmo de la vida\"), en Voices of the Night, 1839 (Wikisource) (traducción fiel al español del inglés original)",
+    "quote_es": "¡No confíes en el Futuro, por agradable que sea! ¡Deja que el Pasado muerto entierre a sus muertos! ¡Actúa, actúa en el Presente vivo! ¡Corazón adentro y Dios por encima!",
+    "lesson_es": "Longfellow escribió \"A Psalm of Life\" siendo un joven profesor, de luto por la muerte de su primera esposa, y se volvió uno de los poemas más queridos de Estados Unidos. Le dice al lector que no espere un futuro agradable ni viva dentro de un pasado muerto. El único terreno donde puedes pararte es hoy. El arrepentimiento y las fantasías te apartan del trabajo que tienes delante. Aquieta el corazón, confía en Dios y muévete.",
+    "today_es": "Nombra un arrepentimiento y un plan de algún día que sigues rumiando. Déjalos a un lado y haz ahora la siguiente tarea pequeña que tienes delante."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
