@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-15",
-    "title": "Act in the Living Present",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Studio_portrait_of_Henry_Wadsworth_Longfellow%2C_1868_%28PORTRAITS_252%29.jpg",
-    "imageAlt": "Studio portrait of Henry Wadsworth Longfellow, 1868",
+    "date": "2026-12-16",
+    "title": "Train the Body to Obey",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Cicero_-_Musei_Capitolini.JPG",
+    "imageAlt": "Marble bust of Cicero in the Capitoline Museums, Rome",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Henry Wadsworth Longfellow, \"A Psalm of Life,\" in Voices of the Night, 1839 (Wikisource)",
-    "sourceUrl": "https://en.wikisource.org/wiki/Poems_That_Every_Child_Should_Know/A_Psalm_of_Life",
-    "quote": "Trust no Future, howe'er pleasant! Let the dead Past bury its dead! Act,—act in the living Present! Heart within, and God o'erhead!",
-    "lesson": "Longfellow wrote \"A Psalm of Life\" as a young professor, grieving the death of his first wife, and it became one of the most loved poems in America. He tells the reader not to wait on a pleasant future and not to live inside a dead past. The only ground you can stand on is today. Regret and daydreams both pull you away from the work in front of you. Settle your heart, trust God, and move.",
-    "today": "Name one regret and one someday-plan you keep chewing on. Set both down and do the next small task in front of you right now.",
+    "source": "Marcus Tullius Cicero, De Officiis (On Duties), Book I, section 79, 44 B.C. (Walter Miller translation, 1913, Project Gutenberg)",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/47001",
+    "quote": "And yet the body must be trained and so disciplined that it can obey the dictates of judgment and reason in attending to business and in enduring toil.",
+    "lesson": "Cicero wrote On Duties in 44 B.C., the last year of his life, as advice for his son Marcus, who was studying in Athens. In this passage he says that greatness of spirit comes from character, not from muscle. Even so, he insists that the body has to be trained and disciplined so it will do what judgment and reason ask of it, both in daily business and in hard toil. A clear mind in a body that quits early cannot finish the work. Training the body is how your decisions get carried out.",
+    "today": "Pick one physical task today, like a workout, a long walk or a hard chore, and finish it before you sit down to rest.",
     "lanes": [
       "warrior",
       "builder"
     ],
-    "title_es": "Actúa en el presente vivo",
-    "source_es": "Henry Wadsworth Longfellow, \"A Psalm of Life\" (\"Salmo de la vida\"), en Voices of the Night, 1839 (Wikisource) (traducción fiel al español del inglés original)",
-    "quote_es": "¡No confíes en el Futuro, por agradable que sea! ¡Deja que el Pasado muerto entierre a sus muertos! ¡Actúa, actúa en el Presente vivo! ¡Corazón adentro y Dios por encima!",
-    "lesson_es": "Longfellow escribió \"A Psalm of Life\" siendo un joven profesor, de luto por la muerte de su primera esposa, y se volvió uno de los poemas más queridos de Estados Unidos. Le dice al lector que no espere un futuro agradable ni viva dentro de un pasado muerto. El único terreno donde puedes pararte es hoy. El arrepentimiento y las fantasías te apartan del trabajo que tienes delante. Aquieta el corazón, confía en Dios y muévete.",
-    "today_es": "Nombra un arrepentimiento y un plan de algún día que sigues rumiando. Déjalos a un lado y haz ahora la siguiente tarea pequeña que tienes delante."
+    "title_es": "Entrena el cuerpo para que obedezca",
+    "source_es": "Marco Tulio Cicerón, De Officiis (Sobre los deberes), Libro I, sección 79, 44 a.C. (traducción de Walter Miller, 1913, Project Gutenberg) (traducción fiel al español del inglés original)",
+    "quote_es": "Y sin embargo, el cuerpo debe ser entrenado y disciplinado de tal modo que pueda obedecer los dictados del juicio y la razón al atender los asuntos y al soportar el esfuerzo.",
+    "lesson_es": "Cicerón escribió Sobre los deberes en el año 44 a.C., el último de su vida, como consejo para su hijo Marco, que estudiaba en Atenas. En este pasaje dice que la grandeza de espíritu viene del carácter, no del músculo. Aun así, insiste en que el cuerpo tiene que ser entrenado y disciplinado para que haga lo que le piden el juicio y la razón, tanto en los asuntos diarios como en el trabajo duro. Una mente clara en un cuerpo que se rinde pronto no puede terminar el trabajo. Entrenar el cuerpo es la forma en que tus decisiones se llevan a cabo.",
+    "today_es": "Elige hoy una tarea física, como un entrenamiento, una caminata larga o un quehacer pesado, y termínala antes de sentarte a descansar."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};

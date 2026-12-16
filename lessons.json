@@ -1,6 +1,27 @@
 {
   "lessons": [
     {
+      "date": "2026-12-16",
+      "title": "Train the Body to Obey",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Cicero_-_Musei_Capitolini.JPG",
+      "imageAlt": "Marble bust of Cicero in the Capitoline Museums, Rome",
+      "fallback": "./images/2026-09-04.jpg",
+      "source": "Marcus Tullius Cicero, De Officiis (On Duties), Book I, section 79, 44 B.C. (Walter Miller translation, 1913, Project Gutenberg)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/47001",
+      "quote": "And yet the body must be trained and so disciplined that it can obey the dictates of judgment and reason in attending to business and in enduring toil.",
+      "lesson": "Cicero wrote On Duties in 44 B.C., the last year of his life, as advice for his son Marcus, who was studying in Athens. In this passage he says that greatness of spirit comes from character, not from muscle. Even so, he insists that the body has to be trained and disciplined so it will do what judgment and reason ask of it, both in daily business and in hard toil. A clear mind in a body that quits early cannot finish the work. Training the body is how your decisions get carried out.",
+      "today": "Pick one physical task today, like a workout, a long walk or a hard chore, and finish it before you sit down to rest.",
+      "lanes": [
+        "warrior",
+        "builder"
+      ],
+      "title_es": "Entrena el cuerpo para que obedezca",
+      "source_es": "Marco Tulio Cicerón, De Officiis (Sobre los deberes), Libro I, sección 79, 44 a.C. (traducción de Walter Miller, 1913, Project Gutenberg) (traducción fiel al español del inglés original)",
+      "quote_es": "Y sin embargo, el cuerpo debe ser entrenado y disciplinado de tal modo que pueda obedecer los dictados del juicio y la razón al atender los asuntos y al soportar el esfuerzo.",
+      "lesson_es": "Cicerón escribió Sobre los deberes en el año 44 a.C., el último de su vida, como consejo para su hijo Marco, que estudiaba en Atenas. En este pasaje dice que la grandeza de espíritu viene del carácter, no del músculo. Aun así, insiste en que el cuerpo tiene que ser entrenado y disciplinado para que haga lo que le piden el juicio y la razón, tanto en los asuntos diarios como en el trabajo duro. Una mente clara en un cuerpo que se rinde pronto no puede terminar el trabajo. Entrenar el cuerpo es la forma en que tus decisiones se llevan a cabo.",
+      "today_es": "Elige hoy una tarea física, como un entrenamiento, una caminata larga o un quehacer pesado, y termínala antes de sentarte a descansar."
+    },
+    {
       "date": "2026-12-15",
       "title": "Act in the Living Present",
       "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Studio_portrait_of_Henry_Wadsworth_Longfellow%2C_1868_%28PORTRAITS_252%29.jpg",
