@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-16",
-    "title": "Train the Body to Obey",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Cicero_-_Musei_Capitolini.JPG",
-    "imageAlt": "Marble bust of Cicero in the Capitoline Museums, Rome",
+    "date": "2026-12-17",
+    "title": "Know the Bounds of Courage",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Portrait_of_Michel_de_Montaigne%2C_circa_unknown.jpg",
+    "imageAlt": "Portrait of Michel de Montaigne in a dark coat and ruff collar",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Marcus Tullius Cicero, De Officiis (On Duties), Book I, section 79, 44 B.C. (Walter Miller translation, 1913, Project Gutenberg)",
-    "sourceUrl": "https://www.gutenberg.org/ebooks/47001",
-    "quote": "And yet the body must be trained and so disciplined that it can obey the dictates of judgment and reason in attending to business and in enduring toil.",
-    "lesson": "Cicero wrote On Duties in 44 B.C., the last year of his life, as advice for his son Marcus, who was studying in Athens. In this passage he says that greatness of spirit comes from character, not from muscle. Even so, he insists that the body has to be trained and disciplined so it will do what judgment and reason ask of it, both in daily business and in hard toil. A clear mind in a body that quits early cannot finish the work. Training the body is how your decisions get carried out.",
-    "today": "Pick one physical task today, like a workout, a long walk or a hard chore, and finish it before you sit down to rest.",
+    "source": "Michel de Montaigne, Essays, Book I, Chapter 14, \"That Men Are Justly Punished for Being Obstinate in the Defence of a Fort That Is Not in Reason to Be Defended,\" 1580 (Charles Cotton translation, Project Gutenberg)",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/3600",
+    "quote": "Valour has its bounds as well as other virtues, which, once transgressed, the next step is into the territories of vice",
+    "lesson": "Montaigne published the first two books of his Essays in 1580. In this chapter he writes about commanders who kept defending forts that could not be held, and about the custom of punishing them for it. He says courage has limits, like every other virtue. Push past those limits and courage slides into rashness, stubbornness and folly. Holding on is brave when the position can be held. When it cannot, knowing when to stop and put your strength somewhere better is part of courage too.",
+    "today": "Pick one effort you keep pushing out of stubbornness, and decide today whether it can still be won. If it can, keep at it. If it cannot, stop and move that effort to something that can.",
     "lanes": [
       "warrior",
-      "builder"
+      "thinker"
     ],
-    "title_es": "Entrena el cuerpo para que obedezca",
-    "source_es": "Marco Tulio Cicerón, De Officiis (Sobre los deberes), Libro I, sección 79, 44 a.C. (traducción de Walter Miller, 1913, Project Gutenberg) (traducción fiel al español del inglés original)",
-    "quote_es": "Y sin embargo, el cuerpo debe ser entrenado y disciplinado de tal modo que pueda obedecer los dictados del juicio y la razón al atender los asuntos y al soportar el esfuerzo.",
-    "lesson_es": "Cicerón escribió Sobre los deberes en el año 44 a.C., el último de su vida, como consejo para su hijo Marco, que estudiaba en Atenas. En este pasaje dice que la grandeza de espíritu viene del carácter, no del músculo. Aun así, insiste en que el cuerpo tiene que ser entrenado y disciplinado para que haga lo que le piden el juicio y la razón, tanto en los asuntos diarios como en el trabajo duro. Una mente clara en un cuerpo que se rinde pronto no puede terminar el trabajo. Entrenar el cuerpo es la forma en que tus decisiones se llevan a cabo.",
-    "today_es": "Elige hoy una tarea física, como un entrenamiento, una caminata larga o un quehacer pesado, y termínala antes de sentarte a descansar."
+    "title_es": "Conoce los límites del valor",
+    "source_es": "Michel de Montaigne, Ensayos, Libro I, Capítulo 14, \"Que se castiga justamente a los hombres por obstinarse en defender una plaza que no puede defenderse razonablemente\", 1580 (traducción de Charles Cotton, Project Gutenberg) (traducción fiel al español del inglés original)",
+    "quote_es": "El valor tiene sus límites, como las demás virtudes; una vez traspasados, el paso siguiente entra en los territorios del vicio",
+    "lesson_es": "Montaigne publicó los dos primeros libros de sus Ensayos en 1580. En este capítulo escribe sobre los comandantes que seguían defendiendo plazas que no podían sostenerse, y sobre la costumbre de castigarlos por ello. Dice que el valor tiene límites, como cualquier otra virtud. Si se pasan esos límites, el valor se convierte en temeridad, obstinación y locura. Resistir es valiente cuando la posición se puede sostener. Cuando no se puede, saber cuándo parar y poner tu fuerza en otro lugar también es parte del valor.",
+    "today_es": "Elige un esfuerzo que sigues empujando por terquedad y decide hoy si todavía se puede ganar. Si se puede, sigue adelante. Si no se puede, detente y lleva ese esfuerzo a algo que sí se pueda lograr."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
