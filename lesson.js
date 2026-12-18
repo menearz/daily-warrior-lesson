@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-17",
-    "title": "Know the Bounds of Courage",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Portrait_of_Michel_de_Montaigne%2C_circa_unknown.jpg",
-    "imageAlt": "Portrait of Michel de Montaigne in a dark coat and ruff collar",
+    "date": "2026-12-18",
+    "title": "Do Not Turn Back",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Ulysses_S._Grant_1870-1880.jpg",
+    "imageAlt": "Photograph of Ulysses S. Grant by Mathew Brady, circa 1870 to 1880",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Michel de Montaigne, Essays, Book I, Chapter 14, \"That Men Are Justly Punished for Being Obstinate in the Defence of a Fort That Is Not in Reason to Be Defended,\" 1580 (Charles Cotton translation, Project Gutenberg)",
-    "sourceUrl": "https://www.gutenberg.org/ebooks/3600",
-    "quote": "Valour has its bounds as well as other virtues, which, once transgressed, the next step is into the territories of vice",
-    "lesson": "Montaigne published the first two books of his Essays in 1580. In this chapter he writes about commanders who kept defending forts that could not be held, and about the custom of punishing them for it. He says courage has limits, like every other virtue. Push past those limits and courage slides into rashness, stubbornness and folly. Holding on is brave when the position can be held. When it cannot, knowing when to stop and put your strength somewhere better is part of courage too.",
-    "today": "Pick one effort you keep pushing out of stubbornness, and decide today whether it can still be won. If it can, keep at it. If it cannot, stop and move that effort to something that can.",
+    "source": "Ulysses S. Grant, Personal Memoirs of U. S. Grant, Chapter III, \"Army Life,\" 1885 (Project Gutenberg)",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/4367",
+    "quote": "One of my superstitions had always been when I started to go any where, or to do anything, not to turn back, or stop until the thing intended was accomplished.",
+    "lesson": "Grant wrote his memoirs in the last year of his life, racing to finish them before cancer killed him, and they were published after his death in 1885. In this early chapter he looks back on his first years as a young officer at Jefferson Barracks, near St. Louis. Riding out into the country one day, he reached a creek that heavy rain had filled to the banks. There was no bridge, so he stopped for a moment to decide what to do. He remembered a rule he had always kept: once he started somewhere or began something, he did not turn back or stop until it was done. So he rode into the swollen creek, let the horse swim, and came out on the far bank soaked. Then he went on to where he was going. Finishing what you start is a habit, and it holds up best when the way ahead looks harder than turning around.",
+    "today": "Pick one thing you started and have been tempted to drop. Work on it today and keep going until it is finished, even if the next step looks harder than quitting.",
     "lanes": [
       "warrior",
-      "thinker"
+      "builder"
     ],
-    "title_es": "Conoce los límites del valor",
-    "source_es": "Michel de Montaigne, Ensayos, Libro I, Capítulo 14, \"Que se castiga justamente a los hombres por obstinarse en defender una plaza que no puede defenderse razonablemente\", 1580 (traducción de Charles Cotton, Project Gutenberg) (traducción fiel al español del inglés original)",
-    "quote_es": "El valor tiene sus límites, como las demás virtudes; una vez traspasados, el paso siguiente entra en los territorios del vicio",
-    "lesson_es": "Montaigne publicó los dos primeros libros de sus Ensayos en 1580. En este capítulo escribe sobre los comandantes que seguían defendiendo plazas que no podían sostenerse, y sobre la costumbre de castigarlos por ello. Dice que el valor tiene límites, como cualquier otra virtud. Si se pasan esos límites, el valor se convierte en temeridad, obstinación y locura. Resistir es valiente cuando la posición se puede sostener. Cuando no se puede, saber cuándo parar y poner tu fuerza en otro lugar también es parte del valor.",
-    "today_es": "Elige un esfuerzo que sigues empujando por terquedad y decide hoy si todavía se puede ganar. Si se puede, sigue adelante. Si no se puede, detente y lleva ese esfuerzo a algo que sí se pueda lograr."
+    "title_es": "No vuelvas atrás",
+    "source_es": "Ulysses S. Grant, Memorias personales de U. S. Grant, Capítulo III, \"Vida militar\", 1885 (Project Gutenberg) (traducción fiel al español del inglés original)",
+    "quote_es": "Una de mis supersticiones había sido siempre, cuando empezaba a ir a cualquier parte o a hacer cualquier cosa, no volver atrás ni detenerme hasta que se cumpliera lo que me proponía.",
+    "lesson_es": "Grant escribió sus memorias en el último año de su vida, con prisa por terminarlas antes de que el cáncer lo matara, y se publicaron después de su muerte en 1885. En este capítulo temprano recuerda sus primeros años como joven oficial en Jefferson Barracks, cerca de St. Louis. Un día, mientras cabalgaba hacia el campo, llegó a un arroyo que la lluvia fuerte había llenado hasta las orillas. No había puente, así que se detuvo un momento para decidir qué hacer. Recordó una regla que siempre había seguido: una vez que empezaba a ir a algún lugar o a hacer algo, no volvía atrás ni se detenía hasta terminarlo. Así que entró a caballo en el arroyo crecido, dejó que el caballo nadara y salió empapado a la otra orilla. Luego siguió hasta donde iba. Terminar lo que empiezas es un hábito, y se mantiene mejor cuando el camino por delante parece más difícil que dar la vuelta.",
+    "today_es": "Elige algo que empezaste y que has tenido la tentación de abandonar. Trabaja en ello hoy y sigue adelante hasta terminarlo, aunque el siguiente paso parezca más difícil que rendirte."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
