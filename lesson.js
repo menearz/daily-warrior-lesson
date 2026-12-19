@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-18",
-    "title": "Do Not Turn Back",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Ulysses_S._Grant_1870-1880.jpg",
-    "imageAlt": "Photograph of Ulysses S. Grant by Mathew Brady, circa 1870 to 1880",
+    "date": "2026-12-19",
+    "title": "Doubt Makes It Harder",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Jacques-Louis_David_-_The_Death_of_Seneca_-_WGA06041.jpg/960px-Jacques-Louis_David_-_The_Death_of_Seneca_-_WGA06041.jpg",
+    "imageAlt": "Painting by Jacques-Louis David of the death of Seneca, with the old philosopher seated and dictating to friends while his wife stands nearby in grief",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Ulysses S. Grant, Personal Memoirs of U. S. Grant, Chapter III, \"Army Life,\" 1885 (Project Gutenberg)",
-    "sourceUrl": "https://www.gutenberg.org/ebooks/4367",
-    "quote": "One of my superstitions had always been when I started to go any where, or to do anything, not to turn back, or stop until the thing intended was accomplished.",
-    "lesson": "Grant wrote his memoirs in the last year of his life, racing to finish them before cancer killed him, and they were published after his death in 1885. In this early chapter he looks back on his first years as a young officer at Jefferson Barracks, near St. Louis. Riding out into the country one day, he reached a creek that heavy rain had filled to the banks. There was no bridge, so he stopped for a moment to decide what to do. He remembered a rule he had always kept: once he started somewhere or began something, he did not turn back or stop until it was done. So he rode into the swollen creek, let the horse swim, and came out on the far bank soaked. Then he went on to where he was going. Finishing what you start is a habit, and it holds up best when the way ahead looks harder than turning around.",
-    "today": "Pick one thing you started and have been tempted to drop. Work on it today and keep going until it is finished, even if the next step looks harder than quitting.",
+    "source": "Seneca, Moral Letters to Lucilius, Letter 104, section 26, written about 64 A.D. (Richard M. Gummere translation, Wikisource)",
+    "sourceUrl": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_104",
+    "quote": "Our lack of confidence is not the result of difficulty; the difficulty comes from our lack of confidence.",
+    "lesson": "Seneca wrote his letters to his friend Lucilius late in life, in the early 60s A.D. In Letter 104 he talks about fear, and about people who decide that a hard task is beyond what human nature can bear. He answers that those who actually tried such tasks found them easier once they were doing them. The order matters to him. We do not lose confidence because a thing is hard. The thing feels hard because we have already decided we cannot do it. Once you start, the work usually turns out to be smaller than the fear of it.",
+    "today": "Pick one task you have been putting off because it looks too hard. Start it today and work on it for 20 minutes before you judge how hard it is.",
     "lanes": [
       "warrior",
-      "builder"
+      "thinker"
     ],
-    "title_es": "No vuelvas atrás",
-    "source_es": "Ulysses S. Grant, Memorias personales de U. S. Grant, Capítulo III, \"Vida militar\", 1885 (Project Gutenberg) (traducción fiel al español del inglés original)",
-    "quote_es": "Una de mis supersticiones había sido siempre, cuando empezaba a ir a cualquier parte o a hacer cualquier cosa, no volver atrás ni detenerme hasta que se cumpliera lo que me proponía.",
-    "lesson_es": "Grant escribió sus memorias en el último año de su vida, con prisa por terminarlas antes de que el cáncer lo matara, y se publicaron después de su muerte en 1885. En este capítulo temprano recuerda sus primeros años como joven oficial en Jefferson Barracks, cerca de St. Louis. Un día, mientras cabalgaba hacia el campo, llegó a un arroyo que la lluvia fuerte había llenado hasta las orillas. No había puente, así que se detuvo un momento para decidir qué hacer. Recordó una regla que siempre había seguido: una vez que empezaba a ir a algún lugar o a hacer algo, no volvía atrás ni se detenía hasta terminarlo. Así que entró a caballo en el arroyo crecido, dejó que el caballo nadara y salió empapado a la otra orilla. Luego siguió hasta donde iba. Terminar lo que empiezas es un hábito, y se mantiene mejor cuando el camino por delante parece más difícil que dar la vuelta.",
-    "today_es": "Elige algo que empezaste y que has tenido la tentación de abandonar. Trabaja en ello hoy y sigue adelante hasta terminarlo, aunque el siguiente paso parezca más difícil que rendirte."
+    "title_es": "La duda lo hace más difícil",
+    "source_es": "Séneca, Cartas morales a Lucilio, Carta 104, sección 26, escrita hacia el año 64 d.C. (traducción de Richard M. Gummere, Wikisource) (traducción fiel al español del inglés original)",
+    "quote_es": "Nuestra falta de confianza no es el resultado de la dificultad; la dificultad viene de nuestra falta de confianza.",
+    "lesson_es": "Séneca escribió sus cartas a su amigo Lucilio al final de su vida, a principios de los años 60 d.C. En la Carta 104 habla del miedo y de las personas que deciden que una tarea difícil está más allá de lo que la naturaleza humana puede soportar. Él responde que quienes de verdad intentaron esas tareas las encontraron más fáciles una vez que las estaban haciendo. Para él, el orden importa. No perdemos la confianza porque algo sea difícil. Algo parece difícil porque ya hemos decidido que no podemos hacerlo. Una vez que empiezas, el trabajo suele resultar más pequeño que el miedo que le tenías.",
+    "today_es": "Elige una tarea que has estado posponiendo porque parece demasiado difícil. Empiézala hoy y trabaja en ella durante 20 minutos antes de juzgar qué tan difícil es."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
