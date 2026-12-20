@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-19",
-    "title": "Doubt Makes It Harder",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Jacques-Louis_David_-_The_Death_of_Seneca_-_WGA06041.jpg/960px-Jacques-Louis_David_-_The_Death_of_Seneca_-_WGA06041.jpg",
-    "imageAlt": "Painting by Jacques-Louis David of the death of Seneca, with the old philosopher seated and dictating to friends while his wife stands nearby in grief",
+    "date": "2026-12-20",
+    "title": "Do Your Duty Anyway",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Marcus_Aurelius_Louvre_MR561_n02.jpg/960px-Marcus_Aurelius_Louvre_MR561_n02.jpg",
+    "imageAlt": "Marble bust of the Roman emperor Marcus Aurelius in the Louvre, with a curly beard and a calm, steady gaze",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Seneca, Moral Letters to Lucilius, Letter 104, section 26, written about 64 A.D. (Richard M. Gummere translation, Wikisource)",
-    "sourceUrl": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_104",
-    "quote": "Our lack of confidence is not the result of difficulty; the difficulty comes from our lack of confidence.",
-    "lesson": "Seneca wrote his letters to his friend Lucilius late in life, in the early 60s A.D. In Letter 104 he talks about fear, and about people who decide that a hard task is beyond what human nature can bear. He answers that those who actually tried such tasks found them easier once they were doing them. The order matters to him. We do not lose confidence because a thing is hard. The thing feels hard because we have already decided we cannot do it. Once you start, the work usually turns out to be smaller than the fear of it.",
-    "today": "Pick one task you have been putting off because it looks too hard. Start it today and work on it for 20 minutes before you judge how hard it is.",
+    "source": "Marcus Aurelius, Meditations, Book 6, section 2 (George Long translation, 1862, Project Gutenberg)",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/15877",
+    "quote": "Let it make no difference to thee whether thou art cold or warm, if thou art doing thy duty; and whether thou art drowsy or satisfied with sleep; and whether ill-spoken of or praised; and whether dying or doing something else.",
+    "lesson": "Marcus Aurelius ruled Rome from 161 to 180 A.D. and wrote his Meditations as private notes to himself, often while he was away on military campaigns. In Book 6 he lists the things that usually stop people from doing what they should: being cold or warm, tired or rested, criticized or praised. His answer is that none of them should change whether you do your duty. Comfort, mood and other people's opinions come and go. The work in front of you is still the work in front of you, and it can be done well in any of those conditions.",
+    "today": "Notice one excuse you are using today, like being tired, cold, or worried about what others will say. Set it aside and finish the one duty you owe today.",
     "lanes": [
       "warrior",
       "thinker"
     ],
-    "title_es": "La duda lo hace más difícil",
-    "source_es": "Séneca, Cartas morales a Lucilio, Carta 104, sección 26, escrita hacia el año 64 d.C. (traducción de Richard M. Gummere, Wikisource) (traducción fiel al español del inglés original)",
-    "quote_es": "Nuestra falta de confianza no es el resultado de la dificultad; la dificultad viene de nuestra falta de confianza.",
-    "lesson_es": "Séneca escribió sus cartas a su amigo Lucilio al final de su vida, a principios de los años 60 d.C. En la Carta 104 habla del miedo y de las personas que deciden que una tarea difícil está más allá de lo que la naturaleza humana puede soportar. Él responde que quienes de verdad intentaron esas tareas las encontraron más fáciles una vez que las estaban haciendo. Para él, el orden importa. No perdemos la confianza porque algo sea difícil. Algo parece difícil porque ya hemos decidido que no podemos hacerlo. Una vez que empiezas, el trabajo suele resultar más pequeño que el miedo que le tenías.",
-    "today_es": "Elige una tarea que has estado posponiendo porque parece demasiado difícil. Empiézala hoy y trabaja en ella durante 20 minutos antes de juzgar qué tan difícil es."
+    "title_es": "Cumple tu deber de todos modos",
+    "source_es": "Marco Aurelio, Meditaciones, libro 6, sección 2 (traducción fiel al español de la versión inglesa de George Long, 1862, Project Gutenberg)",
+    "quote_es": "Que no te importe si tienes frío o calor, si estás cumpliendo con tu deber; ni si estás somnoliento o satisfecho de sueño; ni si hablan mal de ti o te alaban; ni si estás muriendo o haciendo otra cosa.",
+    "lesson_es": "Marco Aurelio gobernó Roma del año 161 al 180 d.C. y escribió sus Meditaciones como notas privadas para sí mismo, muchas veces mientras estaba fuera en campañas militares. En el libro 6 enumera las cosas que suelen impedir que la gente haga lo que debe: tener frío o calor, estar cansado o descansado, ser criticado o alabado. Su respuesta es que ninguna de ellas debería cambiar si cumples con tu deber. La comodidad, el ánimo y la opinión de los demás van y vienen. El trabajo que tienes delante sigue siendo el trabajo que tienes delante, y se puede hacer bien en cualquiera de esas condiciones.",
+    "today_es": "Fíjate en una excusa que estés usando hoy, como estar cansado, tener frío o preocuparte por lo que dirán otros. Déjala a un lado y termina el deber que te toca hoy."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
