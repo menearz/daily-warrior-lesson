@@ -1,6 +1,27 @@
 {
   "lessons": [
     {
+      "date": "2026-12-21",
+      "title": "The Day He Fought Back",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Frederick_Douglass_%28circa_1879%29.jpg",
+      "imageAlt": "Portrait photograph of Frederick Douglass around 1879, with gray hair and a full gray beard, wearing a dark coat and looking straight ahead",
+      "fallback": "./images/2026-09-04.jpg",
+      "source": "Frederick Douglass, Narrative of the Life of Frederick Douglass, an American Slave, Chapter X, 1845 (Project Gutenberg)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/23",
+      "quote": "You have seen how a man was made a slave; you shall see how a slave was made a man.",
+      "lesson": "Frederick Douglass wrote those words in his 1845 autobiography, at the start of the chapter about his fight with Edward Covey, a farmer known for breaking the spirit of slaves. In August 1833, after months of beatings, Douglass decided he would resist, and the two men fought for nearly two hours. Covey never had him whipped again. Douglass later called that fight the turning point in his life as a slave, because it brought back his sense of his own manhood and his resolve to be free. He was still held in slavery for four more years, but he wrote that from then on he refused to be a slave in fact. Standing up to what crushes you can change who you are, even before your circumstances change.",
+      "today": "Name one thing that has been wearing you down, and decide today on one firm, honest step you will take to stand up to it.",
+      "lanes": [
+        "warrior",
+        "thinker"
+      ],
+      "title_es": "El día que se defendió",
+      "source_es": "Frederick Douglass, Narración de la vida de Frederick Douglass, un esclavo americano, capítulo X, 1845 (Project Gutenberg)",
+      "quote_es": "Habéis visto cómo un hombre fue convertido en esclavo; veréis cómo un esclavo se convirtió en hombre.",
+      "lesson_es": "Frederick Douglass escribió esas palabras en su autobiografía de 1845, al comienzo del capítulo sobre su pelea con Edward Covey, un granjero conocido por quebrar el espíritu de los esclavos. En agosto de 1833, después de meses de golpizas, Douglass decidió resistir, y los dos hombres pelearon durante casi dos horas. Covey nunca volvió a hacer que lo azotaran. Más tarde, Douglass llamó a esa pelea el punto de inflexión de su vida como esclavo, porque le devolvió el sentido de su propia hombría y su decisión de ser libre. Siguió siendo esclavo cuatro años más, pero escribió que desde entonces se negó a ser esclavo de hecho. Enfrentarte a lo que te aplasta puede cambiar quién eres, incluso antes de que cambien tus circunstancias.",
+      "today_es": "Nombra una cosa que te ha estado desgastando y decide hoy un paso firme y honesto que darás para enfrentarte a ella."
+    },
+    {
       "date": "2026-12-20",
       "title": "Do Your Duty Anyway",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Marcus_Aurelius_Louvre_MR561_n02.jpg/960px-Marcus_Aurelius_Louvre_MR561_n02.jpg",

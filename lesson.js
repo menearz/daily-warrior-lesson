@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-20",
-    "title": "Do Your Duty Anyway",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Marcus_Aurelius_Louvre_MR561_n02.jpg/960px-Marcus_Aurelius_Louvre_MR561_n02.jpg",
-    "imageAlt": "Marble bust of the Roman emperor Marcus Aurelius in the Louvre, with a curly beard and a calm, steady gaze",
+    "date": "2026-12-21",
+    "title": "The Day He Fought Back",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Frederick_Douglass_%28circa_1879%29.jpg",
+    "imageAlt": "Portrait photograph of Frederick Douglass around 1879, with gray hair and a full gray beard, wearing a dark coat and looking straight ahead",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Marcus Aurelius, Meditations, Book 6, section 2 (George Long translation, 1862, Project Gutenberg)",
-    "sourceUrl": "https://www.gutenberg.org/ebooks/15877",
-    "quote": "Let it make no difference to thee whether thou art cold or warm, if thou art doing thy duty; and whether thou art drowsy or satisfied with sleep; and whether ill-spoken of or praised; and whether dying or doing something else.",
-    "lesson": "Marcus Aurelius ruled Rome from 161 to 180 A.D. and wrote his Meditations as private notes to himself, often while he was away on military campaigns. In Book 6 he lists the things that usually stop people from doing what they should: being cold or warm, tired or rested, criticized or praised. His answer is that none of them should change whether you do your duty. Comfort, mood and other people's opinions come and go. The work in front of you is still the work in front of you, and it can be done well in any of those conditions.",
-    "today": "Notice one excuse you are using today, like being tired, cold, or worried about what others will say. Set it aside and finish the one duty you owe today.",
+    "source": "Frederick Douglass, Narrative of the Life of Frederick Douglass, an American Slave, Chapter X, 1845 (Project Gutenberg)",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/23",
+    "quote": "You have seen how a man was made a slave; you shall see how a slave was made a man.",
+    "lesson": "Frederick Douglass wrote those words in his 1845 autobiography, at the start of the chapter about his fight with Edward Covey, a farmer known for breaking the spirit of slaves. In August 1833, after months of beatings, Douglass decided he would resist, and the two men fought for nearly two hours. Covey never had him whipped again. Douglass later called that fight the turning point in his life as a slave, because it brought back his sense of his own manhood and his resolve to be free. He was still held in slavery for four more years, but he wrote that from then on he refused to be a slave in fact. Standing up to what crushes you can change who you are, even before your circumstances change.",
+    "today": "Name one thing that has been wearing you down, and decide today on one firm, honest step you will take to stand up to it.",
     "lanes": [
       "warrior",
       "thinker"
     ],
-    "title_es": "Cumple tu deber de todos modos",
-    "source_es": "Marco Aurelio, Meditaciones, libro 6, sección 2 (traducción fiel al español de la versión inglesa de George Long, 1862, Project Gutenberg)",
-    "quote_es": "Que no te importe si tienes frío o calor, si estás cumpliendo con tu deber; ni si estás somnoliento o satisfecho de sueño; ni si hablan mal de ti o te alaban; ni si estás muriendo o haciendo otra cosa.",
-    "lesson_es": "Marco Aurelio gobernó Roma del año 161 al 180 d.C. y escribió sus Meditaciones como notas privadas para sí mismo, muchas veces mientras estaba fuera en campañas militares. En el libro 6 enumera las cosas que suelen impedir que la gente haga lo que debe: tener frío o calor, estar cansado o descansado, ser criticado o alabado. Su respuesta es que ninguna de ellas debería cambiar si cumples con tu deber. La comodidad, el ánimo y la opinión de los demás van y vienen. El trabajo que tienes delante sigue siendo el trabajo que tienes delante, y se puede hacer bien en cualquiera de esas condiciones.",
-    "today_es": "Fíjate en una excusa que estés usando hoy, como estar cansado, tener frío o preocuparte por lo que dirán otros. Déjala a un lado y termina el deber que te toca hoy."
+    "title_es": "El día que se defendió",
+    "source_es": "Frederick Douglass, Narración de la vida de Frederick Douglass, un esclavo americano, capítulo X, 1845 (Project Gutenberg)",
+    "quote_es": "Habéis visto cómo un hombre fue convertido en esclavo; veréis cómo un esclavo se convirtió en hombre.",
+    "lesson_es": "Frederick Douglass escribió esas palabras en su autobiografía de 1845, al comienzo del capítulo sobre su pelea con Edward Covey, un granjero conocido por quebrar el espíritu de los esclavos. En agosto de 1833, después de meses de golpizas, Douglass decidió resistir, y los dos hombres pelearon durante casi dos horas. Covey nunca volvió a hacer que lo azotaran. Más tarde, Douglass llamó a esa pelea el punto de inflexión de su vida como esclavo, porque le devolvió el sentido de su propia hombría y su decisión de ser libre. Siguió siendo esclavo cuatro años más, pero escribió que desde entonces se negó a ser esclavo de hecho. Enfrentarte a lo que te aplasta puede cambiar quién eres, incluso antes de que cambien tus circunstancias.",
+    "today_es": "Nombra una cosa que te ha estado desgastando y decide hoy un paso firme y honesto que darás para enfrentarte a ella."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
