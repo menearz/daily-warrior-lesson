@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-21",
-    "title": "The Day He Fought Back",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Frederick_Douglass_%28circa_1879%29.jpg",
-    "imageAlt": "Portrait photograph of Frederick Douglass around 1879, with gray hair and a full gray beard, wearing a dark coat and looking straight ahead",
+    "date": "2026-12-22",
+    "title": "Dare Mighty Things",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Theodore_Roosevelt_by_the_Pach_Bros.jpg",
+    "imageAlt": "Portrait photograph of Theodore Roosevelt by the Pach Brothers, wearing pince-nez glasses with a cord, a dark suit, a light vest and a patterned tie",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Frederick Douglass, Narrative of the Life of Frederick Douglass, an American Slave, Chapter X, 1845 (Project Gutenberg)",
-    "sourceUrl": "https://www.gutenberg.org/ebooks/23",
-    "quote": "You have seen how a man was made a slave; you shall see how a slave was made a man.",
-    "lesson": "Frederick Douglass wrote those words in his 1845 autobiography, at the start of the chapter about his fight with Edward Covey, a farmer known for breaking the spirit of slaves. In August 1833, after months of beatings, Douglass decided he would resist, and the two men fought for nearly two hours. Covey never had him whipped again. Douglass later called that fight the turning point in his life as a slave, because it brought back his sense of his own manhood and his resolve to be free. He was still held in slavery for four more years, but he wrote that from then on he refused to be a slave in fact. Standing up to what crushes you can change who you are, even before your circumstances change.",
-    "today": "Name one thing that has been wearing you down, and decide today on one firm, honest step you will take to stand up to it.",
+    "source": "Theodore Roosevelt, \"The Strenuous Life,\" speech before the Hamilton Club, Chicago, 10 April 1899 (Wikisource)",
+    "sourceUrl": "https://en.wikisource.org/wiki/The_Strenuous_Life",
+    "quote": "Far better it is to dare mighty things, to win glorious triumphs, even though checkered by failure, than to take rank with those poor spirits who neither enjoy much nor suffer much, because they live in the gray twilight that knows not victory nor defeat.",
+    "lesson": "Theodore Roosevelt gave this speech to the Hamilton Club in Chicago on April 10, 1899, while he was governor of New York. He preached what he called the strenuous life, a life of work, effort and honest struggle, against what he called the doctrine of ignoble ease. Here he compares two ways of living. One dares big things and wins, even when failure marks the road. The other stays safe and comfortable, never risking enough to win or to lose. Roosevelt says the second life is the poorer one, because it never really tests what a person can do. A failure after a real attempt still leaves you stronger than a life spent avoiding the attempt.",
+    "today": "Choose one worthwhile goal you have held back from because you might fail. Take one real step toward it today, even a small one.",
     "lanes": [
       "warrior",
-      "thinker"
+      "builder"
     ],
-    "title_es": "El día que se defendió",
-    "source_es": "Frederick Douglass, Narración de la vida de Frederick Douglass, un esclavo americano, capítulo X, 1845 (Project Gutenberg)",
-    "quote_es": "Habéis visto cómo un hombre fue convertido en esclavo; veréis cómo un esclavo se convirtió en hombre.",
-    "lesson_es": "Frederick Douglass escribió esas palabras en su autobiografía de 1845, al comienzo del capítulo sobre su pelea con Edward Covey, un granjero conocido por quebrar el espíritu de los esclavos. En agosto de 1833, después de meses de golpizas, Douglass decidió resistir, y los dos hombres pelearon durante casi dos horas. Covey nunca volvió a hacer que lo azotaran. Más tarde, Douglass llamó a esa pelea el punto de inflexión de su vida como esclavo, porque le devolvió el sentido de su propia hombría y su decisión de ser libre. Siguió siendo esclavo cuatro años más, pero escribió que desde entonces se negó a ser esclavo de hecho. Enfrentarte a lo que te aplasta puede cambiar quién eres, incluso antes de que cambien tus circunstancias.",
-    "today_es": "Nombra una cosa que te ha estado desgastando y decide hoy un paso firme y honesto que darás para enfrentarte a ella."
+    "title_es": "Atrévete a grandes cosas",
+    "source_es": "Theodore Roosevelt, \"La vida esforzada\", discurso ante el Hamilton Club, Chicago, 10 de abril de 1899 (Wikisource)",
+    "quote_es": "Mucho mejor es atreverse a grandes cosas, ganar triunfos gloriosos, aunque estén marcados por el fracaso, que contarse entre esos pobres espíritus que ni disfrutan mucho ni sufren mucho, porque viven en el gris crepúsculo que no conoce la victoria ni la derrota.",
+    "lesson_es": "Theodore Roosevelt dio este discurso ante el Hamilton Club de Chicago el 10 de abril de 1899, cuando era gobernador de Nueva York. Predicó lo que llamó la vida esforzada, una vida de trabajo, esfuerzo y lucha honesta, frente a lo que llamó la doctrina de la comodidad innoble. Aquí compara dos maneras de vivir. Una se atreve a hacer cosas grandes y triunfa, aunque el fracaso marque el camino. La otra se queda segura y cómoda, sin arriesgar nunca lo suficiente para ganar o perder. Roosevelt dice que la segunda vida es la más pobre, porque nunca pone a prueba de verdad lo que una persona puede hacer. Un fracaso después de un intento real te deja más fuerte que una vida dedicada a evitar el intento.",
+    "today_es": "Elige una meta valiosa de la que te has alejado por miedo a fracasar. Da hoy un paso real hacia ella, aunque sea pequeño."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
