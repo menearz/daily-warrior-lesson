@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-22",
-    "title": "Dare Mighty Things",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Theodore_Roosevelt_by_the_Pach_Bros.jpg",
-    "imageAlt": "Portrait photograph of Theodore Roosevelt by the Pach Brothers, wearing pince-nez glasses with a cord, a dark suit, a light vest and a patterned tie",
+    "date": "2026-12-23",
+    "title": "Rise With the Occasion",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+    "imageAlt": "Portrait photograph of Abraham Lincoln by Alexander Gardner, 1863, with a dark beard, wearing a dark suit, white shirt and black bow tie, looking straight ahead",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Theodore Roosevelt, \"The Strenuous Life,\" speech before the Hamilton Club, Chicago, 10 April 1899 (Wikisource)",
-    "sourceUrl": "https://en.wikisource.org/wiki/The_Strenuous_Life",
-    "quote": "Far better it is to dare mighty things, to win glorious triumphs, even though checkered by failure, than to take rank with those poor spirits who neither enjoy much nor suffer much, because they live in the gray twilight that knows not victory nor defeat.",
-    "lesson": "Theodore Roosevelt gave this speech to the Hamilton Club in Chicago on April 10, 1899, while he was governor of New York. He preached what he called the strenuous life, a life of work, effort and honest struggle, against what he called the doctrine of ignoble ease. Here he compares two ways of living. One dares big things and wins, even when failure marks the road. The other stays safe and comfortable, never risking enough to win or to lose. Roosevelt says the second life is the poorer one, because it never really tests what a person can do. A failure after a real attempt still leaves you stronger than a life spent avoiding the attempt.",
-    "today": "Choose one worthwhile goal you have held back from because you might fail. Take one real step toward it today, even a small one.",
+    "source": "Abraham Lincoln, Second Annual Message to Congress, 1 December 1862 (Wikisource)",
+    "sourceUrl": "https://en.wikisource.org/wiki/Abraham_Lincoln%27s_Second_State_of_the_Union_Address",
+    "quote": "The dogmas of the quiet past are inadequate to the stormy present. The occasion is piled high with difficulty, and we must rise with the occasion. As our case is new, so we must think anew and act anew. We must disenthrall ourselves, and then we shall save our country.",
+    "lesson": "Abraham Lincoln sent this message to Congress on December 1, 1862, in the middle of the Civil War. The war had dragged on longer than many expected, and he was urging Congress to support a plan for gradual, compensated emancipation. Near the end of the message, he told the lawmakers that the settled ideas of calmer times could not carry them through the crisis in front of them. The trouble was great, so their response had to be just as great. Because their situation was new, they had to think in new ways and act in new ways, and free themselves from old habits of mind. The same holds when life changes on you. Holding on to what worked in easier days can keep you stuck, while facing the new facts honestly lets you meet them.",
+    "today": "Pick one problem today where your old approach is not working. Ask what has changed, and try one new way of thinking about it or acting on it.",
     "lanes": [
       "warrior",
-      "builder"
+      "thinker"
     ],
-    "title_es": "Atrévete a grandes cosas",
-    "source_es": "Theodore Roosevelt, \"La vida esforzada\", discurso ante el Hamilton Club, Chicago, 10 de abril de 1899 (Wikisource)",
-    "quote_es": "Mucho mejor es atreverse a grandes cosas, ganar triunfos gloriosos, aunque estén marcados por el fracaso, que contarse entre esos pobres espíritus que ni disfrutan mucho ni sufren mucho, porque viven en el gris crepúsculo que no conoce la victoria ni la derrota.",
-    "lesson_es": "Theodore Roosevelt dio este discurso ante el Hamilton Club de Chicago el 10 de abril de 1899, cuando era gobernador de Nueva York. Predicó lo que llamó la vida esforzada, una vida de trabajo, esfuerzo y lucha honesta, frente a lo que llamó la doctrina de la comodidad innoble. Aquí compara dos maneras de vivir. Una se atreve a hacer cosas grandes y triunfa, aunque el fracaso marque el camino. La otra se queda segura y cómoda, sin arriesgar nunca lo suficiente para ganar o perder. Roosevelt dice que la segunda vida es la más pobre, porque nunca pone a prueba de verdad lo que una persona puede hacer. Un fracaso después de un intento real te deja más fuerte que una vida dedicada a evitar el intento.",
-    "today_es": "Elige una meta valiosa de la que te has alejado por miedo a fracasar. Da hoy un paso real hacia ella, aunque sea pequeño."
+    "title_es": "Estar a la altura de la ocasión",
+    "source_es": "Abraham Lincoln, segundo mensaje anual al Congreso, 1 de diciembre de 1862 (Wikisource)",
+    "quote_es": "Los dogmas del pasado tranquilo son inadecuados para el presente tempestuoso. La ocasión está colmada de dificultades, y debemos estar a la altura de la ocasión. Como nuestro caso es nuevo, debemos pensar de nuevo y actuar de nuevo. Debemos liberarnos de las viejas ataduras, y entonces salvaremos a nuestro país.",
+    "lesson_es": "Abraham Lincoln envió este mensaje al Congreso el 1 de diciembre de 1862, en plena Guerra Civil. La guerra se había alargado más de lo que muchos esperaban, y él pedía al Congreso que apoyara un plan de emancipación gradual e indemnizada. Cerca del final del mensaje, les dijo a los legisladores que las ideas asentadas de tiempos más tranquilos no podían llevarlos a través de la crisis que tenían delante. El problema era grande, así que su respuesta tenía que ser igual de grande. Como su situación era nueva, tenían que pensar de maneras nuevas y actuar de maneras nuevas, y liberarse de los viejos hábitos mentales. Lo mismo ocurre cuando la vida cambia. Aferrarte a lo que funcionaba en días más fáciles puede dejarte estancado, mientras que enfrentar con honestidad los nuevos hechos te permite hacerles frente.",
+    "today_es": "Elige hoy un problema en el que tu viejo enfoque no está funcionando. Pregúntate qué ha cambiado y prueba una nueva manera de pensarlo o de actuar."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
