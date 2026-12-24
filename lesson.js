@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-23",
-    "title": "Rise With the Occasion",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg",
-    "imageAlt": "Portrait photograph of Abraham Lincoln by Alexander Gardner, 1863, with a dark beard, wearing a dark suit, white shirt and black bow tie, looking straight ahead",
+    "date": "2026-12-24",
+    "title": "Something in Common",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Bruce_Bairnsfather_cph.3a03821.jpg",
+    "imageAlt": "Black and white portrait photograph of Bruce Bairnsfather by Pirie MacDonald, 1918, wearing a peaked officer's cap and uniform, with one hand raised to his mouth",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Abraham Lincoln, Second Annual Message to Congress, 1 December 1862 (Wikisource)",
-    "sourceUrl": "https://en.wikisource.org/wiki/Abraham_Lincoln%27s_Second_State_of_the_Union_Address",
-    "quote": "The dogmas of the quiet past are inadequate to the stormy present. The occasion is piled high with difficulty, and we must rise with the occasion. As our case is new, so we must think anew and act anew. We must disenthrall ourselves, and then we shall save our country.",
-    "lesson": "Abraham Lincoln sent this message to Congress on December 1, 1862, in the middle of the Civil War. The war had dragged on longer than many expected, and he was urging Congress to support a plan for gradual, compensated emancipation. Near the end of the message, he told the lawmakers that the settled ideas of calmer times could not carry them through the crisis in front of them. The trouble was great, so their response had to be just as great. Because their situation was new, they had to think in new ways and act in new ways, and free themselves from old habits of mind. The same holds when life changes on you. Holding on to what worked in easier days can keep you stuck, while facing the new facts honestly lets you meet them.",
-    "today": "Pick one problem today where your old approach is not working. Ask what has changed, and try one new way of thinking about it or acting on it.",
+    "source": "Bruce Bairnsfather, Bullets & Billets, Chapter VIII, \"Christmas Eve, A lull in hate, Briton cum Boche,\" 1916, recalling Christmas Eve 1914 in the trenches near Ploegsteert Wood, Belgium (Project Gutenberg)",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/11232",
+    "quote": "There was a kind of an invisible, intangible feeling extending across the frozen swamp between the two lines, which said \"This is Christmas Eve for both of us--something in common.\"",
+    "lesson": "Bruce Bairnsfather was a young British officer, a second lieutenant in the 1st Royal Warwickshire Regiment, who later became famous for his cartoons of trench life. In his 1916 book Bullets & Billets he described Christmas Eve 1914 near Ploegsteert Wood in Belgium. His battalion had gone back into the line on December 23, and the 24th was still, cold and frosty, with no shelling all day. Across the frozen ground, he sensed that the German soldiers facing them wanted quiet too. That night the Germans sang, a British sergeant met a German halfway along a hedge, and the two sides swapped cigars and cigarettes for tins of food. Bairnsfather wrote that the moment did not lessen their determination. It simply put a human touch into hard days. Even in the middle of a fight, you can notice what you share with the people around you, and that does not make you any weaker.",
+    "today": "Think of one person you are at odds with, or who seems very different from you. Name one thing you both care about, and let that shape how you treat them today.",
     "lanes": [
       "warrior",
       "thinker"
     ],
-    "title_es": "Estar a la altura de la ocasión",
-    "source_es": "Abraham Lincoln, segundo mensaje anual al Congreso, 1 de diciembre de 1862 (Wikisource)",
-    "quote_es": "Los dogmas del pasado tranquilo son inadecuados para el presente tempestuoso. La ocasión está colmada de dificultades, y debemos estar a la altura de la ocasión. Como nuestro caso es nuevo, debemos pensar de nuevo y actuar de nuevo. Debemos liberarnos de las viejas ataduras, y entonces salvaremos a nuestro país.",
-    "lesson_es": "Abraham Lincoln envió este mensaje al Congreso el 1 de diciembre de 1862, en plena Guerra Civil. La guerra se había alargado más de lo que muchos esperaban, y él pedía al Congreso que apoyara un plan de emancipación gradual e indemnizada. Cerca del final del mensaje, les dijo a los legisladores que las ideas asentadas de tiempos más tranquilos no podían llevarlos a través de la crisis que tenían delante. El problema era grande, así que su respuesta tenía que ser igual de grande. Como su situación era nueva, tenían que pensar de maneras nuevas y actuar de maneras nuevas, y liberarse de los viejos hábitos mentales. Lo mismo ocurre cuando la vida cambia. Aferrarte a lo que funcionaba en días más fáciles puede dejarte estancado, mientras que enfrentar con honestidad los nuevos hechos te permite hacerles frente.",
-    "today_es": "Elige hoy un problema en el que tu viejo enfoque no está funcionando. Pregúntate qué ha cambiado y prueba una nueva manera de pensarlo o de actuar."
+    "title_es": "Algo en común",
+    "source_es": "Bruce Bairnsfather, Bullets & Billets, capítulo VIII, \"Christmas Eve, A lull in hate, Briton cum Boche\", 1916, recordando la Nochebuena de 1914 en las trincheras cerca de Ploegsteert Wood, Bélgica (Project Gutenberg)",
+    "quote_es": "Había una especie de sentimiento invisible e intangible que se extendía por el pantano helado entre las dos líneas, y que decía: \"Esta es Nochebuena para los dos; algo en común\".",
+    "lesson_es": "Bruce Bairnsfather era un joven oficial británico, subteniente del 1.er Regimiento Royal Warwickshire, que más tarde se hizo famoso por sus caricaturas de la vida en las trincheras. En su libro Bullets & Billets, de 1916, describió la Nochebuena de 1914 cerca de Ploegsteert Wood, en Bélgica. Su batallón había vuelto a la línea el 23 de diciembre, y el día 24 fue tranquilo, frío y con escarcha, sin bombardeos en todo el día. Al otro lado del terreno helado, él sintió que los soldados alemanes que tenían enfrente también querían tranquilidad. Esa noche los alemanes cantaron, un sargento británico se reunió con un alemán a mitad de camino junto a un seto, y los dos bandos intercambiaron puros y cigarrillos por latas de comida. Bairnsfather escribió que ese momento no disminuyó su determinación. Simplemente puso un toque humano en días duros. Incluso en medio de una pelea, puedes notar lo que compartes con las personas que te rodean, y eso no te hace más débil.",
+    "today_es": "Piensa en una persona con la que estás en desacuerdo, o que parece muy distinta de ti. Nombra una cosa que ambos valoran y deja que eso marque cómo la tratas hoy."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
