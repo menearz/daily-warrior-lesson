@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-24",
-    "title": "Something in Common",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Bruce_Bairnsfather_cph.3a03821.jpg",
-    "imageAlt": "Black and white portrait photograph of Bruce Bairnsfather by Pirie MacDonald, 1918, wearing a peaked officer's cap and uniform, with one hand raised to his mouth",
+    "date": "2026-12-25",
+    "title": "Peace on Earth",
+    "image": "./images/2026-09-04.jpg",
+    "imageAlt": "Warrior Daily lesson artwork",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Bruce Bairnsfather, Bullets & Billets, Chapter VIII, \"Christmas Eve, A lull in hate, Briton cum Boche,\" 1916, recalling Christmas Eve 1914 in the trenches near Ploegsteert Wood, Belgium (Project Gutenberg)",
-    "sourceUrl": "https://www.gutenberg.org/ebooks/11232",
-    "quote": "There was a kind of an invisible, intangible feeling extending across the frozen swamp between the two lines, which said \"This is Christmas Eve for both of us--something in common.\"",
-    "lesson": "Bruce Bairnsfather was a young British officer, a second lieutenant in the 1st Royal Warwickshire Regiment, who later became famous for his cartoons of trench life. In his 1916 book Bullets & Billets he described Christmas Eve 1914 near Ploegsteert Wood in Belgium. His battalion had gone back into the line on December 23, and the 24th was still, cold and frosty, with no shelling all day. Across the frozen ground, he sensed that the German soldiers facing them wanted quiet too. That night the Germans sang, a British sergeant met a German halfway along a hedge, and the two sides swapped cigars and cigarettes for tins of food. Bairnsfather wrote that the moment did not lessen their determination. It simply put a human touch into hard days. Even in the middle of a fight, you can notice what you share with the people around you, and that does not make you any weaker.",
-    "today": "Think of one person you are at odds with, or who seems very different from you. Name one thing you both care about, and let that shape how you treat them today.",
+    "source": "Luke 2:14 (King James Version)",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/10",
+    "quote": "Glory to God in the highest, and on earth peace, good will toward men.",
+    "lesson": "In the Gospel of Luke, shepherds are watching their flocks at night when an angel tells them that a Savior has been born in Bethlehem. Then a multitude of the heavenly host appears with the angel, praising God. This is the line they sing. It joins glory to God with peace on earth and good will toward men. Christmas Day is a good day to hold those three together. Give thanks where it is due, keep peace with the people near you, and show them good will in something you actually do.",
+    "today": "Say thank you to God or to one person who has carried you this year. Then do one kind thing for someone in your home before the day is over.",
     "lanes": [
-      "warrior",
-      "thinker"
+      "faith",
+      "warrior"
     ],
-    "title_es": "Algo en común",
-    "source_es": "Bruce Bairnsfather, Bullets & Billets, capítulo VIII, \"Christmas Eve, A lull in hate, Briton cum Boche\", 1916, recordando la Nochebuena de 1914 en las trincheras cerca de Ploegsteert Wood, Bélgica (Project Gutenberg)",
-    "quote_es": "Había una especie de sentimiento invisible e intangible que se extendía por el pantano helado entre las dos líneas, y que decía: \"Esta es Nochebuena para los dos; algo en común\".",
-    "lesson_es": "Bruce Bairnsfather era un joven oficial británico, subteniente del 1.er Regimiento Royal Warwickshire, que más tarde se hizo famoso por sus caricaturas de la vida en las trincheras. En su libro Bullets & Billets, de 1916, describió la Nochebuena de 1914 cerca de Ploegsteert Wood, en Bélgica. Su batallón había vuelto a la línea el 23 de diciembre, y el día 24 fue tranquilo, frío y con escarcha, sin bombardeos en todo el día. Al otro lado del terreno helado, él sintió que los soldados alemanes que tenían enfrente también querían tranquilidad. Esa noche los alemanes cantaron, un sargento británico se reunió con un alemán a mitad de camino junto a un seto, y los dos bandos intercambiaron puros y cigarrillos por latas de comida. Bairnsfather escribió que ese momento no disminuyó su determinación. Simplemente puso un toque humano en días duros. Incluso en medio de una pelea, puedes notar lo que compartes con las personas que te rodean, y eso no te hace más débil.",
-    "today_es": "Piensa en una persona con la que estás en desacuerdo, o que parece muy distinta de ti. Nombra una cosa que ambos valoran y deja que eso marque cómo la tratas hoy."
+    "title_es": "Paz en la tierra",
+    "source_es": "Lucas 2:14 (Reina-Valera 1909)",
+    "quote_es": "Gloria en las alturas á Dios, y en la tierra paz, buena voluntad para con los hombres.",
+    "lesson_es": "En el Evangelio de Lucas, unos pastores cuidan sus rebaños de noche cuando un ángel les dice que ha nacido un Salvador en Belén. Entonces aparece con el ángel una multitud de los ejércitos celestiales, que alaban a Dios. Esta es la línea que cantan. Une la gloria a Dios con la paz en la tierra y la buena voluntad para con los hombres. El día de Navidad es un buen día para mantener esas tres cosas juntas. Da gracias donde corresponde, guarda la paz con las personas cercanas y muéstrales buena voluntad en algo que de verdad hagas.",
+    "today_es": "Da gracias a Dios o a una persona que te haya sostenido este año. Luego haz una cosa amable por alguien de tu casa antes de que termine el día."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};

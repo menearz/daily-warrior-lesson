@@ -1,6 +1,27 @@
 {
   "lessons": [
     {
+      "date": "2026-12-25",
+      "title": "Peace on Earth",
+      "image": "./images/2026-09-04.jpg",
+      "imageAlt": "Warrior Daily lesson artwork",
+      "fallback": "./images/2026-09-04.jpg",
+      "source": "Luke 2:14 (King James Version)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/10",
+      "quote": "Glory to God in the highest, and on earth peace, good will toward men.",
+      "lesson": "In the Gospel of Luke, shepherds are watching their flocks at night when an angel tells them that a Savior has been born in Bethlehem. Then a multitude of the heavenly host appears with the angel, praising God. This is the line they sing. It joins glory to God with peace on earth and good will toward men. Christmas Day is a good day to hold those three together. Give thanks where it is due, keep peace with the people near you, and show them good will in something you actually do.",
+      "today": "Say thank you to God or to one person who has carried you this year. Then do one kind thing for someone in your home before the day is over.",
+      "lanes": [
+        "faith",
+        "warrior"
+      ],
+      "title_es": "Paz en la tierra",
+      "source_es": "Lucas 2:14 (Reina-Valera 1909)",
+      "quote_es": "Gloria en las alturas á Dios, y en la tierra paz, buena voluntad para con los hombres.",
+      "lesson_es": "En el Evangelio de Lucas, unos pastores cuidan sus rebaños de noche cuando un ángel les dice que ha nacido un Salvador en Belén. Entonces aparece con el ángel una multitud de los ejércitos celestiales, que alaban a Dios. Esta es la línea que cantan. Une la gloria a Dios con la paz en la tierra y la buena voluntad para con los hombres. El día de Navidad es un buen día para mantener esas tres cosas juntas. Da gracias donde corresponde, guarda la paz con las personas cercanas y muéstrales buena voluntad en algo que de verdad hagas.",
+      "today_es": "Da gracias a Dios o a una persona que te haya sostenido este año. Luego haz una cosa amable por alguien de tu casa antes de que termine el día."
+    },
+    {
       "date": "2026-12-24",
       "title": "Something in Common",
       "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Bruce_Bairnsfather_cph.3a03821.jpg",
