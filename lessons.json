@@ -1,6 +1,27 @@
 {
   "lessons": [
     {
+      "date": "2026-12-26",
+      "title": "Do the Thing",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ralph_Waldo_Emerson_ca1857_retouched.jpg",
+      "imageAlt": "Portrait photograph of Ralph Waldo Emerson, circa 1857, showing him with side whiskers, wearing a dark coat and white shirt, looking slightly to the side",
+      "fallback": "./images/2026-09-04.jpg",
+      "source": "Ralph Waldo Emerson, \"Compensation,\" in Essays: First Series, 1841 (Project Gutenberg)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/16643",
+      "quote": "The law of nature is, Do the thing, and you shall have the power: but they who do not the thing have not the power.",
+      "lesson": "Ralph Waldo Emerson published \"Compensation\" in Essays: First Series in 1841. In it he says the real price of labor is knowledge and virtue. Wealth and credit are only signs of those, and signs can be faked or stolen, but the knowledge and virtue themselves cannot. They come from real effort of the mind, done for honest reasons. Then he gives the rule of nature: do the thing, and you shall have the power. People who do not do the thing do not have the power. Ability grows out of the work. If you wait until you feel strong enough, you stay where you are. Start the work, and the strength to carry it comes with the doing.",
+      "today": "Pick one task you have delayed because you do not feel ready. Do it today, and notice what you learn by doing it.",
+      "lanes": [
+        "warrior",
+        "builder"
+      ],
+      "title_es": "Haz la cosa",
+      "source_es": "Ralph Waldo Emerson, \"Compensation\" (\"Compensación\"), en Essays: First Series, 1841 (Project Gutenberg) (traducción fiel al español del inglés original)",
+      "quote_es": "La ley de la naturaleza es: haz la cosa, y tendrás el poder; pero quienes no hacen la cosa no tienen el poder.",
+      "lesson_es": "Ralph Waldo Emerson publicó \"Compensation\" en Essays: First Series en 1841. Allí dice que el verdadero precio del trabajo es el conocimiento y la virtud. La riqueza y el crédito son solo señales de eso, y las señales se pueden falsificar o robar, pero el conocimiento y la virtud mismos no. Llegan por el esfuerzo real de la mente, hecho con motivos honestos. Luego da la regla de la naturaleza: haz la cosa, y tendrás el poder. Quienes no hacen la cosa no tienen el poder. La capacidad crece a partir del trabajo. Si esperas hasta sentirte lo bastante fuerte, te quedas donde estás. Empieza el trabajo, y la fuerza para llevarlo adelante llega con el hacerlo.",
+      "today_es": "Elige una tarea que has aplazado porque no te sientes preparado. Hazla hoy y fíjate en lo que aprendes al hacerla."
+    },
+    {
       "date": "2026-12-25",
       "title": "Peace on Earth",
       "image": "./images/2026-09-04.jpg",

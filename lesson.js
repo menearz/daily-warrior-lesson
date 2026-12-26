@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-25",
-    "title": "Peace on Earth",
-    "image": "./images/2026-09-04.jpg",
-    "imageAlt": "Warrior Daily lesson artwork",
+    "date": "2026-12-26",
+    "title": "Do the Thing",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ralph_Waldo_Emerson_ca1857_retouched.jpg",
+    "imageAlt": "Portrait photograph of Ralph Waldo Emerson, circa 1857, showing him with side whiskers, wearing a dark coat and white shirt, looking slightly to the side",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Luke 2:14 (King James Version)",
-    "sourceUrl": "https://www.gutenberg.org/ebooks/10",
-    "quote": "Glory to God in the highest, and on earth peace, good will toward men.",
-    "lesson": "In the Gospel of Luke, shepherds are watching their flocks at night when an angel tells them that a Savior has been born in Bethlehem. Then a multitude of the heavenly host appears with the angel, praising God. This is the line they sing. It joins glory to God with peace on earth and good will toward men. Christmas Day is a good day to hold those three together. Give thanks where it is due, keep peace with the people near you, and show them good will in something you actually do.",
-    "today": "Say thank you to God or to one person who has carried you this year. Then do one kind thing for someone in your home before the day is over.",
+    "source": "Ralph Waldo Emerson, \"Compensation,\" in Essays: First Series, 1841 (Project Gutenberg)",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/16643",
+    "quote": "The law of nature is, Do the thing, and you shall have the power: but they who do not the thing have not the power.",
+    "lesson": "Ralph Waldo Emerson published \"Compensation\" in Essays: First Series in 1841. In it he says the real price of labor is knowledge and virtue. Wealth and credit are only signs of those, and signs can be faked or stolen, but the knowledge and virtue themselves cannot. They come from real effort of the mind, done for honest reasons. Then he gives the rule of nature: do the thing, and you shall have the power. People who do not do the thing do not have the power. Ability grows out of the work. If you wait until you feel strong enough, you stay where you are. Start the work, and the strength to carry it comes with the doing.",
+    "today": "Pick one task you have delayed because you do not feel ready. Do it today, and notice what you learn by doing it.",
     "lanes": [
-      "faith",
-      "warrior"
+      "warrior",
+      "builder"
     ],
-    "title_es": "Paz en la tierra",
-    "source_es": "Lucas 2:14 (Reina-Valera 1909)",
-    "quote_es": "Gloria en las alturas á Dios, y en la tierra paz, buena voluntad para con los hombres.",
-    "lesson_es": "En el Evangelio de Lucas, unos pastores cuidan sus rebaños de noche cuando un ángel les dice que ha nacido un Salvador en Belén. Entonces aparece con el ángel una multitud de los ejércitos celestiales, que alaban a Dios. Esta es la línea que cantan. Une la gloria a Dios con la paz en la tierra y la buena voluntad para con los hombres. El día de Navidad es un buen día para mantener esas tres cosas juntas. Da gracias donde corresponde, guarda la paz con las personas cercanas y muéstrales buena voluntad en algo que de verdad hagas.",
-    "today_es": "Da gracias a Dios o a una persona que te haya sostenido este año. Luego haz una cosa amable por alguien de tu casa antes de que termine el día."
+    "title_es": "Haz la cosa",
+    "source_es": "Ralph Waldo Emerson, \"Compensation\" (\"Compensación\"), en Essays: First Series, 1841 (Project Gutenberg) (traducción fiel al español del inglés original)",
+    "quote_es": "La ley de la naturaleza es: haz la cosa, y tendrás el poder; pero quienes no hacen la cosa no tienen el poder.",
+    "lesson_es": "Ralph Waldo Emerson publicó \"Compensation\" en Essays: First Series en 1841. Allí dice que el verdadero precio del trabajo es el conocimiento y la virtud. La riqueza y el crédito son solo señales de eso, y las señales se pueden falsificar o robar, pero el conocimiento y la virtud mismos no. Llegan por el esfuerzo real de la mente, hecho con motivos honestos. Luego da la regla de la naturaleza: haz la cosa, y tendrás el poder. Quienes no hacen la cosa no tienen el poder. La capacidad crece a partir del trabajo. Si esperas hasta sentirte lo bastante fuerte, te quedas donde estás. Empieza el trabajo, y la fuerza para llevarlo adelante llega con el hacerlo.",
+    "today_es": "Elige una tarea que has aplazado porque no te sientes preparado. Hazla hoy y fíjate en lo que aprendes al hacerla."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
