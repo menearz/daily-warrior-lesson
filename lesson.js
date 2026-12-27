@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-26",
-    "title": "Do the Thing",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ralph_Waldo_Emerson_ca1857_retouched.jpg",
-    "imageAlt": "Portrait photograph of Ralph Waldo Emerson, circa 1857, showing him with side whiskers, wearing a dark coat and white shirt, looking slightly to the side",
+    "date": "2026-12-27",
+    "title": "Seize the Occasion",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Washington_1772.jpg",
+    "imageAlt": "Charles Willson Peale, George Washington in the uniform of a colonel of the Virginia Regiment, 1772, portrait painting, public domain",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Ralph Waldo Emerson, \"Compensation,\" in Essays: First Series, 1841 (Project Gutenberg)",
-    "sourceUrl": "https://www.gutenberg.org/ebooks/16643",
-    "quote": "The law of nature is, Do the thing, and you shall have the power: but they who do not the thing have not the power.",
-    "lesson": "Ralph Waldo Emerson published \"Compensation\" in Essays: First Series in 1841. In it he says the real price of labor is knowledge and virtue. Wealth and credit are only signs of those, and signs can be faked or stolen, but the knowledge and virtue themselves cannot. They come from real effort of the mind, done for honest reasons. Then he gives the rule of nature: do the thing, and you shall have the power. People who do not do the thing do not have the power. Ability grows out of the work. If you wait until you feel strong enough, you stay where you are. Start the work, and the strength to carry it comes with the doing.",
-    "today": "Pick one task you have delayed because you do not feel ready. Do it today, and notice what you learn by doing it.",
+    "source": "George Washington, Circular Letter Addressed to the Governors of all the States, Head Quarters, Newburgh, 8 June 1783 (Wikisource)",
+    "sourceUrl": "https://en.wikisource.org/wiki/Circular_to_the_States",
+    "quote": "happiness is ours, if we have a disposition to seize the occasion and make it our own",
+    "lesson": "George Washington wrote this circular letter from headquarters at Newburgh on June 8, 1783, as he prepared to resign his command and go home. The war was ending, and he told the state governors that a chance sat in front of the country. He wrote that happiness is ours, if we have a disposition to seize the occasion and make it our own. A chance does not finish the work by itself. You still have to take hold of it. A good opening can pass while you wait to feel sure. The disposition he names is a willingness to act on the moment you have.",
+    "today": "Name one opening in front of you this week. Take the first real step on it today.",
     "lanes": [
       "warrior",
       "builder"
     ],
-    "title_es": "Haz la cosa",
-    "source_es": "Ralph Waldo Emerson, \"Compensation\" (\"Compensación\"), en Essays: First Series, 1841 (Project Gutenberg) (traducción fiel al español del inglés original)",
-    "quote_es": "La ley de la naturaleza es: haz la cosa, y tendrás el poder; pero quienes no hacen la cosa no tienen el poder.",
-    "lesson_es": "Ralph Waldo Emerson publicó \"Compensation\" en Essays: First Series en 1841. Allí dice que el verdadero precio del trabajo es el conocimiento y la virtud. La riqueza y el crédito son solo señales de eso, y las señales se pueden falsificar o robar, pero el conocimiento y la virtud mismos no. Llegan por el esfuerzo real de la mente, hecho con motivos honestos. Luego da la regla de la naturaleza: haz la cosa, y tendrás el poder. Quienes no hacen la cosa no tienen el poder. La capacidad crece a partir del trabajo. Si esperas hasta sentirte lo bastante fuerte, te quedas donde estás. Empieza el trabajo, y la fuerza para llevarlo adelante llega con el hacerlo.",
-    "today_es": "Elige una tarea que has aplazado porque no te sientes preparado. Hazla hoy y fíjate en lo que aprendes al hacerla."
+    "title_es": "Aprovecha la ocasión",
+    "source_es": "George Washington, carta circular dirigida a los gobernadores de todos los estados, Cuartel General, Newburgh, 8 de junio de 1783 (Wikisource) (traducción fiel al español del inglés original)",
+    "quote_es": "la felicidad es nuestra, si tenemos la disposición de aprovechar la ocasión y hacerla nuestra",
+    "lesson_es": "George Washington escribió esta carta circular desde el cuartel general en Newburgh el 8 de junio de 1783, cuando se preparaba para renunciar a su mando y volver a casa. La guerra estaba terminando, y les dijo a los gobernadores de los estados que el país tenía una oportunidad delante. Escribió que la felicidad es nuestra, si tenemos la disposición de aprovechar la ocasión y hacerla nuestra. Una oportunidad no termina el trabajo por sí sola. Todavía tienes que tomarla. Una buena ocasión puede pasar mientras esperas sentirte seguro. La disposición que él nombra es la voluntad de actuar en el momento que tienes.",
+    "today_es": "Nombra una oportunidad que tienes delante esta semana. Da hoy el primer paso real hacia ella."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};

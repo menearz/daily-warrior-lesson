@@ -1,6 +1,27 @@
 {
   "lessons": [
     {
+      "date": "2026-12-27",
+      "title": "Seize the Occasion",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Washington_1772.jpg",
+      "imageAlt": "Charles Willson Peale, George Washington in the uniform of a colonel of the Virginia Regiment, 1772, portrait painting, public domain",
+      "fallback": "./images/2026-09-04.jpg",
+      "source": "George Washington, Circular Letter Addressed to the Governors of all the States, Head Quarters, Newburgh, 8 June 1783 (Wikisource)",
+      "sourceUrl": "https://en.wikisource.org/wiki/Circular_to_the_States",
+      "quote": "happiness is ours, if we have a disposition to seize the occasion and make it our own",
+      "lesson": "George Washington wrote this circular letter from headquarters at Newburgh on June 8, 1783, as he prepared to resign his command and go home. The war was ending, and he told the state governors that a chance sat in front of the country. He wrote that happiness is ours, if we have a disposition to seize the occasion and make it our own. A chance does not finish the work by itself. You still have to take hold of it. A good opening can pass while you wait to feel sure. The disposition he names is a willingness to act on the moment you have.",
+      "today": "Name one opening in front of you this week. Take the first real step on it today.",
+      "lanes": [
+        "warrior",
+        "builder"
+      ],
+      "title_es": "Aprovecha la ocasión",
+      "source_es": "George Washington, carta circular dirigida a los gobernadores de todos los estados, Cuartel General, Newburgh, 8 de junio de 1783 (Wikisource) (traducción fiel al español del inglés original)",
+      "quote_es": "la felicidad es nuestra, si tenemos la disposición de aprovechar la ocasión y hacerla nuestra",
+      "lesson_es": "George Washington escribió esta carta circular desde el cuartel general en Newburgh el 8 de junio de 1783, cuando se preparaba para renunciar a su mando y volver a casa. La guerra estaba terminando, y les dijo a los gobernadores de los estados que el país tenía una oportunidad delante. Escribió que la felicidad es nuestra, si tenemos la disposición de aprovechar la ocasión y hacerla nuestra. Una oportunidad no termina el trabajo por sí sola. Todavía tienes que tomarla. Una buena ocasión puede pasar mientras esperas sentirte seguro. La disposición que él nombra es la voluntad de actuar en el momento que tienes.",
+      "today_es": "Nombra una oportunidad que tienes delante esta semana. Da hoy el primer paso real hacia ella."
+    },
+    {
       "date": "2026-12-26",
       "title": "Do the Thing",
       "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ralph_Waldo_Emerson_ca1857_retouched.jpg",
