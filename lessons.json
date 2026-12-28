@@ -1,6 +1,27 @@
 {
   "lessons": [
     {
+      "date": "2026-12-28",
+      "title": "Not Truly to Yourself",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Epiktet.png",
+      "imageAlt": "Engraving of Epictetus seated and writing at a desk, with a crutch under his arm and a Greek inscription beneath, public domain",
+      "fallback": "./images/2026-09-04.jpg",
+      "source": "Epictetus, The Enchiridion, section IX (Thomas Wentworth Higginson translation, Project Gutenberg edition)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/45109",
+      "quote": "Sickness is an impediment to the body, but not to the will unless itself pleases. Lameness is an impediment to the leg, but not to the will; and say this to yourself with regard to everything that happens. For you will find it to be an impediment to something else, but not truly to yourself.",
+      "lesson": "Epictetus was a Stoic teacher, and his student Arrian arranged this short handbook called the Enchiridion. In section IX, Epictetus says sickness is an impediment to the body, but not to the will unless itself pleases. Lameness is an impediment to the leg, but not to the will. He tells you to say this to yourself with regard to everything that happens. You will find it to be an impediment to something else, but not truly to yourself. A sore leg can slow a walk. A hard day can slow a plan. Those things can block a body or a schedule. They do not have to take your will. The choice to keep going still sits with you.",
+      "today": "Name one thing that is slowing you down today. Ask what it actually blocks, and do the part that is still yours to do.",
+      "lanes": [
+        "warrior",
+        "thinker"
+      ],
+      "title_es": "No verdaderamente a ti mismo",
+      "source_es": "Epicteto, El Enquiridión, sección IX (traducción de Thomas Wentworth Higginson, edición de Project Gutenberg) (traducción fiel al español del inglés original)",
+      "quote_es": "La enfermedad es un impedimento para el cuerpo, pero no para la voluntad, a menos que ella misma lo quiera. La cojera es un impedimento para la pierna, pero no para la voluntad; y dite esto a ti mismo respecto de todo lo que sucede. Porque encontrarás que es un impedimento para otra cosa, pero no verdaderamente para ti.",
+      "lesson_es": "Epicteto fue un maestro estoico, y su alumno Arriano ordenó este breve manual llamado el Enquiridión. En la sección IX, Epicteto dice que la enfermedad es un impedimento para el cuerpo, pero no para la voluntad, a menos que ella misma lo quiera. La cojera es un impedimento para la pierna, pero no para la voluntad. Te dice que te digas esto a ti mismo respecto de todo lo que sucede. Encontrarás que es un impedimento para otra cosa, pero no verdaderamente para ti. Una pierna dolorida puede frenar una caminata. Un día difícil puede frenar un plan. Esas cosas pueden bloquear un cuerpo o un horario. No tienen que quitarte la voluntad. La decisión de seguir adelante sigue estando contigo.",
+      "today_es": "Nombra una cosa que te está frenando hoy. Pregunta qué bloquea en realidad, y haz la parte que todavía te toca hacer."
+    },
+    {
       "date": "2026-12-27",
       "title": "Seize the Occasion",
       "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Washington_1772.jpg",
