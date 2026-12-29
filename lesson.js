@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-28",
-    "title": "Not Truly to Yourself",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Epiktet.png",
-    "imageAlt": "Engraving of Epictetus seated and writing at a desk, with a crutch under his arm and a Greek inscription beneath, public domain",
+    "date": "2026-12-29",
+    "title": "In Seasons of Danger",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Confucius_Tang_Dynasty.jpg",
+    "imageAlt": "Tang dynasty portrait of Confucius, a standing bearded figure in long robes and a cap, with Chinese calligraphy beside him",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Epictetus, The Enchiridion, section IX (Thomas Wentworth Higginson translation, Project Gutenberg edition)",
-    "sourceUrl": "https://www.gutenberg.org/ebooks/45109",
-    "quote": "Sickness is an impediment to the body, but not to the will unless itself pleases. Lameness is an impediment to the leg, but not to the will; and say this to yourself with regard to everything that happens. For you will find it to be an impediment to something else, but not truly to yourself.",
-    "lesson": "Epictetus was a Stoic teacher, and his student Arrian arranged this short handbook called the Enchiridion. In section IX, Epictetus says sickness is an impediment to the body, but not to the will unless itself pleases. Lameness is an impediment to the leg, but not to the will. He tells you to say this to yourself with regard to everything that happens. You will find it to be an impediment to something else, but not truly to yourself. A sore leg can slow a walk. A hard day can slow a plan. Those things can block a body or a schedule. They do not have to take your will. The choice to keep going still sits with you.",
-    "today": "Name one thing that is slowing you down today. Ask what it actually blocks, and do the part that is still yours to do.",
+    "source": "Confucius, Confucian Analects, Book IV, Chapter V, section 3, as recorded by his students (James Legge translation, The Chinese Classics, Volume I, 1893, Wikisource)",
+    "sourceUrl": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/Book_4",
+    "quote": "The superior man does not, even for the space of a single meal, act contrary to virtue. In moments of haste, he cleaves to it. In seasons of danger, he cleaves to it.",
+    "lesson": "Confucius taught his students, and they kept his sayings in the Analects. In Book IV, Chapter V, he speaks of the superior man. He says the superior man does not, even for the space of a single meal, act contrary to virtue. In moments of haste, he cleaves to it. In seasons of danger, he cleaves to it. A meal is a short time. Haste is a rushed moment. Danger is a hard season. None of those is a reason to drop what is right. The standard stays the same when the day is calm and when the day is hard. Holding to it for one meal is how a person holds to it for a life.",
+    "today": "Pick one right thing you might skip when you are rushed or under pressure. Do it today, even if the moment is short.",
     "lanes": [
       "warrior",
       "thinker"
     ],
-    "title_es": "No verdaderamente a ti mismo",
-    "source_es": "Epicteto, El Enquiridión, sección IX (traducción de Thomas Wentworth Higginson, edición de Project Gutenberg) (traducción fiel al español del inglés original)",
-    "quote_es": "La enfermedad es un impedimento para el cuerpo, pero no para la voluntad, a menos que ella misma lo quiera. La cojera es un impedimento para la pierna, pero no para la voluntad; y dite esto a ti mismo respecto de todo lo que sucede. Porque encontrarás que es un impedimento para otra cosa, pero no verdaderamente para ti.",
-    "lesson_es": "Epicteto fue un maestro estoico, y su alumno Arriano ordenó este breve manual llamado el Enquiridión. En la sección IX, Epicteto dice que la enfermedad es un impedimento para el cuerpo, pero no para la voluntad, a menos que ella misma lo quiera. La cojera es un impedimento para la pierna, pero no para la voluntad. Te dice que te digas esto a ti mismo respecto de todo lo que sucede. Encontrarás que es un impedimento para otra cosa, pero no verdaderamente para ti. Una pierna dolorida puede frenar una caminata. Un día difícil puede frenar un plan. Esas cosas pueden bloquear un cuerpo o un horario. No tienen que quitarte la voluntad. La decisión de seguir adelante sigue estando contigo.",
-    "today_es": "Nombra una cosa que te está frenando hoy. Pregunta qué bloquea en realidad, y haz la parte que todavía te toca hacer."
+    "title_es": "En tiempos de peligro",
+    "source_es": "Confucio, Analectas confucianas, Libro IV, Capítulo V, sección 3, según lo recogieron sus alumnos (traducción de James Legge, The Chinese Classics, Volumen I, 1893, Wikisource) (traducción fiel al español del inglés original)",
+    "quote_es": "El hombre superior no actúa contra la virtud, ni siquiera por el espacio de una sola comida. En momentos de prisa, se aferra a ella. En tiempos de peligro, se aferra a ella.",
+    "lesson_es": "Confucio enseñó a sus alumnos, y ellos guardaron sus dichos en las Analectas. En el Libro IV, Capítulo V, habla del hombre superior. Dice que el hombre superior no actúa contra la virtud, ni siquiera por el espacio de una sola comida. En momentos de prisa, se aferra a ella. En tiempos de peligro, se aferra a ella. Una comida es poco tiempo. La prisa es un momento apurado. El peligro es una temporada dura. Ninguno de esos es motivo para soltar lo que es correcto. La norma sigue igual cuando el día está tranquilo y cuando el día es duro. Mantenerla durante una comida es la forma en que una persona la mantiene durante una vida.",
+    "today_es": "Elige una cosa correcta que podrías saltarte cuando tienes prisa o estás bajo presión. Hazla hoy, aunque el momento sea corto."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
