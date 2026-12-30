@@ -1,6 +1,27 @@
 {
   "lessons": [
     {
+      "date": "2026-12-30",
+      "title": "The Readiness Is All",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Shakespeare.jpg",
+      "imageAlt": "The Chandos portrait of William Shakespeare, a man with a beard, a receding hairline, and a gold earring, wearing a dark coat and white collar",
+      "fallback": "./images/2026-09-04.jpg",
+      "source": "William Shakespeare, Hamlet, Act 5, Scene 2, about 1600, Hamlet to Horatio before the fencing match (Project Gutenberg)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/1524",
+      "quote": "The readiness is all.",
+      "lesson": "William Shakespeare wrote Hamlet around 1600. In Act 5, Scene 2, Horatio tells Hamlet he can stop the fencing match if his mind dislikes it. Hamlet will not pull back. He says there is a special providence in the fall of a sparrow. Then he says the readiness is all. He does not claim to know how the match will end. He says he will be ready for it, whether it comes now or later. Readiness is the part he can control. Waiting until you feel sure is not the same as being ready. You get ready by facing the thing in front of you.",
+      "today": "Name one thing you have put off until you feel ready. Take the first step on it today.",
+      "lanes": [
+        "warrior",
+        "thinker"
+      ],
+      "title_es": "Estar preparado lo es todo",
+      "source_es": "William Shakespeare, Hamlet, Acto 5, Escena 2, hacia 1600, Hamlet a Horacio antes del duelo de esgrima (Project Gutenberg) (traducción fiel al español del inglés original)",
+      "quote_es": "Estar preparado lo es todo.",
+      "lesson_es": "William Shakespeare escribió Hamlet hacia 1600. En el Acto 5, Escena 2, Horacio le dice a Hamlet que puede detener el duelo de esgrima si su ánimo no lo quiere. Hamlet no se echa atrás. Dice que hay una providencia especial en la caída de un gorrión. Luego dice que estar preparado lo es todo. No afirma saber cómo terminará el duelo. Dice que estará listo para ello, llegue ahora o más tarde. Estar preparado es la parte que él puede controlar. Esperar hasta sentirte seguro no es lo mismo que estar preparado. Te preparas al enfrentar lo que tienes delante.",
+      "today_es": "Nombra una cosa que has dejado para cuando te sientas preparado. Da hoy el primer paso."
+    },
+    {
       "date": "2026-12-29",
       "title": "In Seasons of Danger",
       "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Confucius_Tang_Dynasty.jpg",

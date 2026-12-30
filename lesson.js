@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-29",
-    "title": "In Seasons of Danger",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Confucius_Tang_Dynasty.jpg",
-    "imageAlt": "Tang dynasty portrait of Confucius, a standing bearded figure in long robes and a cap, with Chinese calligraphy beside him",
+    "date": "2026-12-30",
+    "title": "The Readiness Is All",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Shakespeare.jpg",
+    "imageAlt": "The Chandos portrait of William Shakespeare, a man with a beard, a receding hairline, and a gold earring, wearing a dark coat and white collar",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Confucius, Confucian Analects, Book IV, Chapter V, section 3, as recorded by his students (James Legge translation, The Chinese Classics, Volume I, 1893, Wikisource)",
-    "sourceUrl": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/Book_4",
-    "quote": "The superior man does not, even for the space of a single meal, act contrary to virtue. In moments of haste, he cleaves to it. In seasons of danger, he cleaves to it.",
-    "lesson": "Confucius taught his students, and they kept his sayings in the Analects. In Book IV, Chapter V, he speaks of the superior man. He says the superior man does not, even for the space of a single meal, act contrary to virtue. In moments of haste, he cleaves to it. In seasons of danger, he cleaves to it. A meal is a short time. Haste is a rushed moment. Danger is a hard season. None of those is a reason to drop what is right. The standard stays the same when the day is calm and when the day is hard. Holding to it for one meal is how a person holds to it for a life.",
-    "today": "Pick one right thing you might skip when you are rushed or under pressure. Do it today, even if the moment is short.",
+    "source": "William Shakespeare, Hamlet, Act 5, Scene 2, about 1600, Hamlet to Horatio before the fencing match (Project Gutenberg)",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/1524",
+    "quote": "The readiness is all.",
+    "lesson": "William Shakespeare wrote Hamlet around 1600. In Act 5, Scene 2, Horatio tells Hamlet he can stop the fencing match if his mind dislikes it. Hamlet will not pull back. He says there is a special providence in the fall of a sparrow. Then he says the readiness is all. He does not claim to know how the match will end. He says he will be ready for it, whether it comes now or later. Readiness is the part he can control. Waiting until you feel sure is not the same as being ready. You get ready by facing the thing in front of you.",
+    "today": "Name one thing you have put off until you feel ready. Take the first step on it today.",
     "lanes": [
       "warrior",
       "thinker"
     ],
-    "title_es": "En tiempos de peligro",
-    "source_es": "Confucio, Analectas confucianas, Libro IV, Capítulo V, sección 3, según lo recogieron sus alumnos (traducción de James Legge, The Chinese Classics, Volumen I, 1893, Wikisource) (traducción fiel al español del inglés original)",
-    "quote_es": "El hombre superior no actúa contra la virtud, ni siquiera por el espacio de una sola comida. En momentos de prisa, se aferra a ella. En tiempos de peligro, se aferra a ella.",
-    "lesson_es": "Confucio enseñó a sus alumnos, y ellos guardaron sus dichos en las Analectas. En el Libro IV, Capítulo V, habla del hombre superior. Dice que el hombre superior no actúa contra la virtud, ni siquiera por el espacio de una sola comida. En momentos de prisa, se aferra a ella. En tiempos de peligro, se aferra a ella. Una comida es poco tiempo. La prisa es un momento apurado. El peligro es una temporada dura. Ninguno de esos es motivo para soltar lo que es correcto. La norma sigue igual cuando el día está tranquilo y cuando el día es duro. Mantenerla durante una comida es la forma en que una persona la mantiene durante una vida.",
-    "today_es": "Elige una cosa correcta que podrías saltarte cuando tienes prisa o estás bajo presión. Hazla hoy, aunque el momento sea corto."
+    "title_es": "Estar preparado lo es todo",
+    "source_es": "William Shakespeare, Hamlet, Acto 5, Escena 2, hacia 1600, Hamlet a Horacio antes del duelo de esgrima (Project Gutenberg) (traducción fiel al español del inglés original)",
+    "quote_es": "Estar preparado lo es todo.",
+    "lesson_es": "William Shakespeare escribió Hamlet hacia 1600. En el Acto 5, Escena 2, Horacio le dice a Hamlet que puede detener el duelo de esgrima si su ánimo no lo quiere. Hamlet no se echa atrás. Dice que hay una providencia especial en la caída de un gorrión. Luego dice que estar preparado lo es todo. No afirma saber cómo terminará el duelo. Dice que estará listo para ello, llegue ahora o más tarde. Estar preparado es la parte que él puede controlar. Esperar hasta sentirte seguro no es lo mismo que estar preparado. Te preparas al enfrentar lo que tienes delante.",
+    "today_es": "Nombra una cosa que has dejado para cuando te sientas preparado. Da hoy el primer paso."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
