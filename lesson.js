@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-30",
-    "title": "The Readiness Is All",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Shakespeare.jpg",
-    "imageAlt": "The Chandos portrait of William Shakespeare, a man with a beard, a receding hairline, and a gold earring, wearing a dark coat and white collar",
+    "date": "2026-12-31",
+    "title": "Ring Out the Old",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Alfred_Tennyson_by_Lewis_Carroll.jpg",
+    "imageAlt": "A photograph by Lewis Carroll of Alfred Tennyson seated in a carved chair, wearing a wide dark hat and a cloak, with a full beard, looking to the left",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "William Shakespeare, Hamlet, Act 5, Scene 2, about 1600, Hamlet to Horatio before the fencing match (Project Gutenberg)",
-    "sourceUrl": "https://www.gutenberg.org/ebooks/1524",
-    "quote": "The readiness is all.",
-    "lesson": "William Shakespeare wrote Hamlet around 1600. In Act 5, Scene 2, Horatio tells Hamlet he can stop the fencing match if his mind dislikes it. Hamlet will not pull back. He says there is a special providence in the fall of a sparrow. Then he says the readiness is all. He does not claim to know how the match will end. He says he will be ready for it, whether it comes now or later. Readiness is the part he can control. Waiting until you feel sure is not the same as being ready. You get ready by facing the thing in front of you.",
-    "today": "Name one thing you have put off until you feel ready. Take the first step on it today.",
+    "source": "Alfred Tennyson, In Memoriam A.H.H., section CIV, 1850 (Project Gutenberg)",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/70950",
+    "quote": "Ring out the old, ring in the new, Ring, happy bells, across the snow: The year is going, let him go; Ring out the false, ring in the true.",
+    "lesson": "Alfred Tennyson published In Memoriam in 1850. Section CIV is the New Year poem that opens with the bells ringing to the wild sky. He wrote the book over many years after the death of his friend Arthur Henry Hallam in 1833. In this section the old year is dying in the night. Tennyson tells the bells to ring out the old and ring in the new. He says the year is going, and to let him go. Then he asks the bells to ring out the false and ring in the true. A new year does not clear the old one by itself. You still choose what you carry forward and what you leave behind. Let the year go, and keep what is true.",
+    "today": "Look back at this year and name one false habit you are ready to leave. Name one true thing you will carry into the new year.",
     "lanes": [
-      "warrior",
-      "thinker"
+      "thinker",
+      "builder"
     ],
-    "title_es": "Estar preparado lo es todo",
-    "source_es": "William Shakespeare, Hamlet, Acto 5, Escena 2, hacia 1600, Hamlet a Horacio antes del duelo de esgrima (Project Gutenberg) (traducción fiel al español del inglés original)",
-    "quote_es": "Estar preparado lo es todo.",
-    "lesson_es": "William Shakespeare escribió Hamlet hacia 1600. En el Acto 5, Escena 2, Horacio le dice a Hamlet que puede detener el duelo de esgrima si su ánimo no lo quiere. Hamlet no se echa atrás. Dice que hay una providencia especial en la caída de un gorrión. Luego dice que estar preparado lo es todo. No afirma saber cómo terminará el duelo. Dice que estará listo para ello, llegue ahora o más tarde. Estar preparado es la parte que él puede controlar. Esperar hasta sentirte seguro no es lo mismo que estar preparado. Te preparas al enfrentar lo que tienes delante.",
-    "today_es": "Nombra una cosa que has dejado para cuando te sientas preparado. Da hoy el primer paso."
+    "title_es": "Despide lo viejo",
+    "source_es": "Alfred Tennyson, In Memoriam A.H.H., sección CIV, 1850 (Project Gutenberg) (traducción fiel al español del inglés original)",
+    "quote_es": "Despide lo viejo, recibe lo nuevo, sonad, campanas felices, sobre la nieve: el año se va, dejadlo ir; despedid lo falso, recibid lo verdadero.",
+    "lesson_es": "Alfred Tennyson publicó In Memoriam en 1850. La sección CIV es el poema de Año Nuevo que empieza con las campanas sonando hacia el cielo salvaje. Escribió el libro durante muchos años después de la muerte de su amigo Arthur Henry Hallam en 1833. En esta sección el año viejo muere en la noche. Tennyson les dice a las campanas que despidan lo viejo y reciban lo nuevo. Dice que el año se va, y que lo dejen ir. Luego pide a las campanas que despidan lo falso y reciban lo verdadero. Un año nuevo no limpia el viejo por sí solo. Tú todavía eliges qué llevas adelante y qué dejas atrás. Deja ir el año, y quédate con lo que es verdadero.",
+    "today_es": "Mira hacia atrás este año y nombra un hábito falso que estás listo para dejar. Nombra una cosa verdadera que llevarás al año nuevo."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
