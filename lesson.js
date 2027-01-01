@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2026-12-31",
-    "title": "Ring Out the Old",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Alfred_Tennyson_by_Lewis_Carroll.jpg",
-    "imageAlt": "A photograph by Lewis Carroll of Alfred Tennyson seated in a carved chair, wearing a wide dark hat and a cloak, with a full beard, looking to the left",
+    "date": "2027-01-01",
+    "title": "Good Resolutions",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Samuel_Johnson_by_Joshua_Reynolds.jpg",
+    "imageAlt": "Samuel Johnson, portrait by Joshua Reynolds",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Alfred Tennyson, In Memoriam A.H.H., section CIV, 1850 (Project Gutenberg)",
-    "sourceUrl": "https://www.gutenberg.org/ebooks/70950",
-    "quote": "Ring out the old, ring in the new, Ring, happy bells, across the snow: The year is going, let him go; Ring out the false, ring in the true.",
-    "lesson": "Alfred Tennyson published In Memoriam in 1850. Section CIV is the New Year poem that opens with the bells ringing to the wild sky. He wrote the book over many years after the death of his friend Arthur Henry Hallam in 1833. In this section the old year is dying in the night. Tennyson tells the bells to ring out the old and ring in the new. He says the year is going, and to let him go. Then he asks the bells to ring out the false and ring in the true. A new year does not clear the old one by itself. You still choose what you carry forward and what you leave behind. Let the year go, and keep what is true.",
-    "today": "Look back at this year and name one false habit you are ready to leave. Name one true thing you will carry into the new year.",
+    "source": "Samuel Johnson, Prayers and Meditations, prayer written January 1, 1779, before 1 in the morning (The Works of Samuel Johnson, LL.D., volume 9, Oxford, 1825, Project Gutenberg)",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/80007",
+    "quote": "Excite me to amend my life; give me good resolutions, and enable me to perform them.",
+    "lesson": "Samuel Johnson wrote this prayer on New Year's Day in 1779, before one in the morning. He was 69 years old. For many years he had written resolutions, and many of them had failed. He still began the new year by asking God to stir him to amend his life. He asked for good resolutions, and for the strength to perform them. A resolution stays a wish until you do it. A new year gives you a fresh start. It does not do the work for you. Choose one good resolution, and begin it today.",
+    "today": "Write one good resolution for this year. Do the first small part of it before the day ends.",
     "lanes": [
-      "thinker",
+      "faith",
       "builder"
     ],
-    "title_es": "Despide lo viejo",
-    "source_es": "Alfred Tennyson, In Memoriam A.H.H., sección CIV, 1850 (Project Gutenberg) (traducción fiel al español del inglés original)",
-    "quote_es": "Despide lo viejo, recibe lo nuevo, sonad, campanas felices, sobre la nieve: el año se va, dejadlo ir; despedid lo falso, recibid lo verdadero.",
-    "lesson_es": "Alfred Tennyson publicó In Memoriam en 1850. La sección CIV es el poema de Año Nuevo que empieza con las campanas sonando hacia el cielo salvaje. Escribió el libro durante muchos años después de la muerte de su amigo Arthur Henry Hallam en 1833. En esta sección el año viejo muere en la noche. Tennyson les dice a las campanas que despidan lo viejo y reciban lo nuevo. Dice que el año se va, y que lo dejen ir. Luego pide a las campanas que despidan lo falso y reciban lo verdadero. Un año nuevo no limpia el viejo por sí solo. Tú todavía eliges qué llevas adelante y qué dejas atrás. Deja ir el año, y quédate con lo que es verdadero.",
-    "today_es": "Mira hacia atrás este año y nombra un hábito falso que estás listo para dejar. Nombra una cosa verdadera que llevarás al año nuevo."
+    "title_es": "Buenas resoluciones",
+    "source_es": "Samuel Johnson, Oraciones y meditaciones, oración escrita el 1 de enero de 1779, antes de la 1 de la mañana (The Works of Samuel Johnson, LL.D., volumen 9, Oxford, 1825, Project Gutenberg) (traducción fiel al español del inglés original)",
+    "quote_es": "Incítame a enmendar mi vida; dame buenas resoluciones, y hazme capaz de cumplirlas.",
+    "lesson_es": "Samuel Johnson escribió esta oración el día de Año Nuevo de 1779, antes de la una de la mañana. Tenía 69 años. Durante muchos años había escrito resoluciones, y muchas de ellas habían fallado. Aun así empezó el año nuevo pidiendo a Dios que lo moviera a enmendar su vida. Pidió buenas resoluciones, y la fuerza para cumplirlas. Una resolución sigue siendo un deseo hasta que la cumples. Un año nuevo te da un comienzo fresco. No hace el trabajo por ti. Elige una buena resolución, y empiézala hoy.",
+    "today_es": "Escribe una buena resolución para este año. Haz la primera parte pequeña antes de que termine el día."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
