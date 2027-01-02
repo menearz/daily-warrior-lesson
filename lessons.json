@@ -1,6 +1,27 @@
 {
   "lessons": [
     {
+      "date": "2027-01-02",
+      "title": "A Single Slip",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/William_James_b1842c.jpg",
+      "imageAlt": "William James, portrait photograph",
+      "fallback": "./images/2026-09-04.jpg",
+      "source": "William James, The Principles of Psychology, Volume 1, Chapter IV, \"Habit,\" 1890 (Project Gutenberg)",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/57628",
+      "quote": "Each lapse is like the letting fall of a ball of string which one is carefully winding up; a single slip undoes more than a great many turns will wind again.",
+      "lesson": "William James published The Principles of Psychology in 1890. In the chapter on habit, he writes about starting a new habit and keeping it. He says each lapse is like letting fall a ball of string that you are carefully winding up. A single slip undoes more than a great many turns will wind again. The day after a good start is easy to treat as a day off. James says that slip costs more than the work you skipped. Keep winding. Do not drop the string.",
+      "today": "If you started something good yesterday, do it again today. Do not let one skipped day unwind the work.",
+      "lanes": [
+        "warrior",
+        "builder"
+      ],
+      "title_es": "Un solo desliz",
+      "source_es": "William James, The Principles of Psychology, volumen 1, capítulo IV, \"Habit\" (El hábito), 1890 (Project Gutenberg) (traducción fiel al español del inglés original)",
+      "quote_es": "Cada recaída es como dejar caer un ovillo de hilo que uno está enrollando con cuidado; un solo desliz deshace más de lo que muchas vueltas volverán a enrollar.",
+      "lesson_es": "William James publicó The Principles of Psychology en 1890. En el capítulo sobre el hábito, escribe sobre empezar un hábito nuevo y mantenerlo. Dice que cada recaída es como dejar caer un ovillo de hilo que estás enrollando con cuidado. Un solo desliz deshace más de lo que muchas vueltas volverán a enrollar. El día después de un buen comienzo es fácil tratarlo como un día libre. James dice que ese desliz cuesta más que el trabajo que te saltaste. Sigue enrollando. No dejes caer el hilo.",
+      "today_es": "Si ayer empezaste algo bueno, hazlo otra vez hoy. No dejes que un día saltado desenrolle el trabajo."
+    },
+    {
       "date": "2027-01-01",
       "title": "Good Resolutions",
       "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Samuel_Johnson_by_Joshua_Reynolds.jpg",

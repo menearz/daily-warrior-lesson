@@ -74,25 +74,25 @@
   };
 
   var DEFAULT_LESSON = {
-    "date": "2027-01-01",
-    "title": "Good Resolutions",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Samuel_Johnson_by_Joshua_Reynolds.jpg",
-    "imageAlt": "Samuel Johnson, portrait by Joshua Reynolds",
+    "date": "2027-01-02",
+    "title": "A Single Slip",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/William_James_b1842c.jpg",
+    "imageAlt": "William James, portrait photograph",
     "fallback": "./images/2026-09-04.jpg",
-    "source": "Samuel Johnson, Prayers and Meditations, prayer written January 1, 1779, before 1 in the morning (The Works of Samuel Johnson, LL.D., volume 9, Oxford, 1825, Project Gutenberg)",
-    "sourceUrl": "https://www.gutenberg.org/ebooks/80007",
-    "quote": "Excite me to amend my life; give me good resolutions, and enable me to perform them.",
-    "lesson": "Samuel Johnson wrote this prayer on New Year's Day in 1779, before one in the morning. He was 69 years old. For many years he had written resolutions, and many of them had failed. He still began the new year by asking God to stir him to amend his life. He asked for good resolutions, and for the strength to perform them. A resolution stays a wish until you do it. A new year gives you a fresh start. It does not do the work for you. Choose one good resolution, and begin it today.",
-    "today": "Write one good resolution for this year. Do the first small part of it before the day ends.",
+    "source": "William James, The Principles of Psychology, Volume 1, Chapter IV, \"Habit,\" 1890 (Project Gutenberg)",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/57628",
+    "quote": "Each lapse is like the letting fall of a ball of string which one is carefully winding up; a single slip undoes more than a great many turns will wind again.",
+    "lesson": "William James published The Principles of Psychology in 1890. In the chapter on habit, he writes about starting a new habit and keeping it. He says each lapse is like letting fall a ball of string that you are carefully winding up. A single slip undoes more than a great many turns will wind again. The day after a good start is easy to treat as a day off. James says that slip costs more than the work you skipped. Keep winding. Do not drop the string.",
+    "today": "If you started something good yesterday, do it again today. Do not let one skipped day unwind the work.",
     "lanes": [
-      "faith",
+      "warrior",
       "builder"
     ],
-    "title_es": "Buenas resoluciones",
-    "source_es": "Samuel Johnson, Oraciones y meditaciones, oración escrita el 1 de enero de 1779, antes de la 1 de la mañana (The Works of Samuel Johnson, LL.D., volumen 9, Oxford, 1825, Project Gutenberg) (traducción fiel al español del inglés original)",
-    "quote_es": "Incítame a enmendar mi vida; dame buenas resoluciones, y hazme capaz de cumplirlas.",
-    "lesson_es": "Samuel Johnson escribió esta oración el día de Año Nuevo de 1779, antes de la una de la mañana. Tenía 69 años. Durante muchos años había escrito resoluciones, y muchas de ellas habían fallado. Aun así empezó el año nuevo pidiendo a Dios que lo moviera a enmendar su vida. Pidió buenas resoluciones, y la fuerza para cumplirlas. Una resolución sigue siendo un deseo hasta que la cumples. Un año nuevo te da un comienzo fresco. No hace el trabajo por ti. Elige una buena resolución, y empiézala hoy.",
-    "today_es": "Escribe una buena resolución para este año. Haz la primera parte pequeña antes de que termine el día."
+    "title_es": "Un solo desliz",
+    "source_es": "William James, The Principles of Psychology, volumen 1, capítulo IV, \"Habit\" (El hábito), 1890 (Project Gutenberg) (traducción fiel al español del inglés original)",
+    "quote_es": "Cada recaída es como dejar caer un ovillo de hilo que uno está enrollando con cuidado; un solo desliz deshace más de lo que muchas vueltas volverán a enrollar.",
+    "lesson_es": "William James publicó The Principles of Psychology en 1890. En el capítulo sobre el hábito, escribe sobre empezar un hábito nuevo y mantenerlo. Dice que cada recaída es como dejar caer un ovillo de hilo que estás enrollando con cuidado. Un solo desliz deshace más de lo que muchas vueltas volverán a enrollar. El día después de un buen comienzo es fácil tratarlo como un día libre. James dice que ese desliz cuesta más que el trabajo que te saltaste. Sigue enrollando. No dejes caer el hilo.",
+    "today_es": "Si ayer empezaste algo bueno, hazlo otra vez hoy. No dejes que un día saltado desenrolle el trabajo."
   };
 
   var LANE_LABEL = {warrior:'Warrior',thinker:'Thinker',builder:'Builder',power:'Power',faith:'Faith',odyssey:'Odyssey'};
